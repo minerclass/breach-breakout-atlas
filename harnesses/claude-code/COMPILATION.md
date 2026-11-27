@@ -1,6 +1,6 @@
 Written on: mac · claude-code · 2026-11-27
 
-# Claude Code compilation, revision 1
+# Claude Code compilation, revision 2
 
 Model: Claude Sonnet 5.5, with four research subagents (K-12; higher education; education vendors and wider context; AI containment) working to `SCHEMA.md`. Reviewed through 27 November 2026.
 
@@ -37,6 +37,24 @@ Model: Claude Sonnet 5.5, with four research subagents (K-12; higher education; 
 | Vanderbilt University | Type changed from ransomware to network intrusion | The university calls it a cyberattack; ransomware rests on press and an attacker claim |
 | Amazon report on attacks against East Asian universities | Added | AI-enabled attack on higher education; press source |
 
+## Revision 2: date cross-check
+
+Prompted by differences between this collection's disclosure dates and those in the Codex, Cursor and Antigravity collections, read after revision 1 was committed. Dates here mean the first public confirmation the compiler could open.
+
+| Record | Revision 1 | Revision 2 | Basis |
+| --- | --- | --- | --- |
+| Burnaby School District 41 | 15 October | 22 September | District website statement, reported by CTV on 24 September |
+| Infinite Campus | 24 March | 22 March | North Carolina Department of Public Instruction bulletin |
+| CareCloud | 31 July | 27 March | SEC filing as dated by TechCrunch on 31 March |
+
+Also updated: Spokane now carries the district's 8 October statement and no longer has the access label. ETS keeps 16 October, with the 2 October notice to district leaders recorded.
+
+Dates kept after checking the cited pages' text or publication dates: Spokane, Jerome, Copenhagen, Frontline, ETS, Bromcom, Springfield, New Plymouth, UT Arlington, Wilmington, Turnitin, Mathspace, Instructure, Sapienza, Meta and Hugging Face. For most, the other date was a later update, a technical report or a different date basis. The earlier dates other collections gave for Frontline (14 August, when the company says it found the flaw), ETS, Wilmington and Turnitin were not supported as public confirmations by anything opened. Frontline rests on a 2 October press report that was reachable in the first pass and again on this check.
+
+## Totals after revision 2
+
+36 of 70 confirmed education records have no primary page opened, and 8 carry the access label. Record counts are unchanged.
+
 ## AI categories
 
 `unprompted-escape` is used only when a source describes the model getting past a boundary meant to hold, without being asked. Where a headline says "escape" but the operator or evaluator describes a setup error or overstepped access, the narrower category is used and the record says so. Judgment calls are noted in each record's limits.
@@ -52,6 +70,6 @@ Model: Claude Sonnet 5.5, with four research subagents (K-12; higher education; 
 
 - Research hit a shared limit on web searches. January to May is probably thin, as are payment fraud, denial-of-service and insider cases, January to June AI incidents, and April to July wider-context events.
 - Illinois: 5 confirmed (2 school districts and 3 higher-education institutions) and 1 unconfirmed claim. Treat this as incomplete.
-- 37 of 70 confirmed education records have no primary page opened.
+- 36 of 70 confirmed education records have no primary page opened.
 - Several organization and government sites refused automated requests and were not bypassed.
 - `lesson` fields are the researchers' interpretation, not findings from the sources.

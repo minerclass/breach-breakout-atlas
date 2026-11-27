@@ -2,7 +2,7 @@
  "schema": "breach-breakout-atlas/1",
  "meta": {
   "asOf": "2026-11-27",
-  "revision": 1,
+  "revision": 2,
   "eyebrow": "Claude Code compilation · public sources · incidents since January 2026",
   "lede": "Confirmed cyber incidents at school districts, colleges and the vendors they depend on, set beside documented cases of AI models crossing the boundaries of their tests. Each record says who confirmed it, what is still unknown, and where to read it.",
   "scope": "A curated collection reviewed through 27 November 2026. It is not a census, so counts show what was gathered, not how often attacks happen.",
@@ -17,7 +17,7 @@
    },
    {
     "title": "School confirmations are often thin",
-    "text": "37 of 70 confirmed education records rest on press reporting with no primary page opened. In 9, the institution or a source describes an incident without establishing that anyone got into systems or data.",
+    "text": "36 of 70 confirmed education records rest on press reporting with no primary page opened. In 8, the institution or a source describes an incident without establishing that anyone got into systems or data.",
     "records": []
    },
    {
@@ -52,6 +52,11 @@
     "revision": 1,
     "date": "2026-11-27",
     "note": "First compilation."
+   },
+   {
+    "revision": 2,
+    "date": "2026-11-27",
+    "note": "Cross-checked dates that differ from the Codex, Cursor and Antigravity collections. Moved three first-confirmation dates earlier (Burnaby, Infinite Campus, CareCloud), added the Spokane district's 8 October statement on compromised data, and corrected Vanderbilt's type before first publication."
    }
   ],
   "footer": "facts belong to their publishers",
@@ -1432,7 +1437,7 @@
     "assessment participation and results"
    ],
    "summary": "ETS, notifying at the California Department of Education's direction, says an unauthorized party used a compromised login on a secure file transfer site to access and copy student records over about four months. The notice says Social Security numbers, financial data, passwords and parent information were not included.",
-   "limits": "How the credential was compromised and who used it are not stated. ETS reports no evidence of publication to date. The state was still reviewing ETS's contract compliance. The CDE incident landing page was not opened (bot check).",
+   "limits": "How the credential was compromised and who used it are not stated. ETS reports no evidence of publication to date. The state was still reviewing ETS's contract compliance. The CDE incident landing page was not opened (bot check). District leaders were told on 2 October; the Los Angeles Times, as carried by Education Week, describes 16 October as the first public notice, which is the date used.",
    "lesson": "Compiler's reading: File-transfer accounts holding statewide student data need multi-factor sign-in, expiry and alerting on bulk downloads.",
    "sources": [
     {
@@ -1448,6 +1453,14 @@
      "publisher": "Reuters (via WSAU)",
      "title": "Hacker gets data on millions of California students, state education department says",
      "date": "2026-10-16",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://www.edweek.org/technology/hackers-steal-personal-data-of-millions-of-california-students-in-massive-breach/2026/10",
+     "publisher": "Education Week (Los Angeles Times)",
+     "title": "Hackers Steal Personal Data of Millions of California Students in Massive Breach",
+     "date": "2026-10-19",
      "kind": "press",
      "read": true
     }
@@ -1720,61 +1733,6 @@
      "title": "CIAD-2026-0049: AI Agents as Attack Vectors: Unauthorized Access by Agents under Evaluation and Misuse of Open-Source Agentic AI Tools Targeting Indian ICT Assets",
      "date": "2026-10-15",
      "kind": "primary",
-     "read": true
-    }
-   ],
-   "checked": "2026-11-27"
-  },
-  {
-   "id": "burnaby-sd-41-2026-09",
-   "track": "education",
-   "sector": "k12",
-   "organization": "Burnaby School District 41",
-   "title": "Ransomware attack steals student and staff files in Burnaby, B.C.",
-   "status": "confirmed",
-   "confirmed_by": "organization",
-   "type": "ransomware",
-   "disclosed": "2026-10-15",
-   "occurred": "Came to attention September 21, 2026",
-   "occurred_start": "2026-09-21",
-   "country": "CA",
-   "state": null,
-   "people_affected": null,
-   "people_affected_note": null,
-   "actor": "Qilin (claimed, per CBC News)",
-   "data_involved": [
-    "names and contact details",
-    "dates of birth",
-    "student education numbers",
-    "registration documents",
-    "student support and assessment records"
-   ],
-   "summary": "The district confirmed a ransomware attack in which files with student, family, staff and former-employee information were copied and stolen, including some student support and assessment records. The attackers later claimed to have published files.",
-   "limits": "Number affected is not stated. The district was still confirming what was published. The disclosed date is the earliest public confirmation the compiler opened; the district likely announced the incident in September.",
-   "lesson": "Compiler's reading: Years of registration and student-support files increase harm, which argues for retention limits and tighter access.",
-   "sources": [
-    {
-     "url": "https://burnabyschools.ca/incident-impacting-operations/",
-     "publisher": "Burnaby School District",
-     "title": "Incident Impacting Operations",
-     "date": "2026-11-13",
-     "kind": "primary",
-     "read": true
-    },
-    {
-     "url": "https://www.theglobeandmail.com/canada/british-columbia/article-cyberattack-burnaby-school-district-student-parent-information/",
-     "publisher": "The Globe and Mail",
-     "title": "Cyberattack may have leaked student and parent information, Burnaby school district says",
-     "date": "2026-10-15",
-     "kind": "press",
-     "read": true
-    },
-    {
-     "url": "https://www.cbc.ca/news/canada/british-columbia/qilin-burnaby-school-ransomware-9.7409539",
-     "publisher": "CBC News",
-     "title": "Russian hacker group claims to have posted B.C. school district information on dark web",
-     "date": "2026-11-04",
-     "kind": "press",
      "read": true
     }
    ],
@@ -3037,6 +2995,77 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "burnaby-sd-41-2026-09",
+   "track": "education",
+   "sector": "k12",
+   "organization": "Burnaby School District 41",
+   "title": "Ransomware attack steals student and staff files in Burnaby, B.C.",
+   "status": "confirmed",
+   "confirmed_by": "organization",
+   "type": "ransomware",
+   "disclosed": "2026-09-22",
+   "occurred": "Came to attention September 21, 2026",
+   "occurred_start": "2026-09-21",
+   "country": "CA",
+   "state": null,
+   "people_affected": null,
+   "people_affected_note": null,
+   "actor": "Qilin (claimed, per CBC News)",
+   "data_involved": [
+    "names and contact details",
+    "dates of birth",
+    "student education numbers",
+    "registration documents",
+    "student support and assessment records"
+   ],
+   "summary": "The district confirmed a ransomware attack in which files with student, family, staff and former-employee information were copied and stolen, including some student support and assessment records. The attackers later claimed to have published files.",
+   "limits": "Number affected is not stated. The district was still confirming what was published. The disclosed date is the district's first website statement about a cyber incident, as reported by CTV on 24 September. Unauthorized activity was reported on 29 September and the data theft on 15 October.",
+   "lesson": "Compiler's reading: Years of registration and student-support files increase harm, which argues for retention limits and tighter access.",
+   "sources": [
+    {
+     "url": "https://burnabyschools.ca/incident-impacting-operations/",
+     "publisher": "Burnaby School District",
+     "title": "Incident Impacting Operations",
+     "date": "2026-11-13",
+     "kind": "primary",
+     "read": true
+    },
+    {
+     "url": "https://www.theglobeandmail.com/canada/british-columbia/article-cyberattack-burnaby-school-district-student-parent-information/",
+     "publisher": "The Globe and Mail",
+     "title": "Cyberattack may have leaked student and parent information, Burnaby school district says",
+     "date": "2026-10-15",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://www.cbc.ca/news/canada/british-columbia/qilin-burnaby-school-ransomware-9.7409539",
+     "publisher": "CBC News",
+     "title": "Russian hacker group claims to have posted B.C. school district information on dark web",
+     "date": "2026-11-04",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://www.ctvnews.ca/vancouver/article/internet-phones-down-at-burnaby-schools-due-to-cyber-incident/",
+     "publisher": "CTV News",
+     "title": "Internet, phones down at Burnaby schools due to 'cyber incident'",
+     "date": "2026-09-24",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://www.ctvnews.ca/vancouver/article/unknown-whether-personal-information-was-stolen-in-burnaby-school-district-cyber-incident/",
+     "publisher": "CTV News",
+     "title": "Burnaby schools cyber incident: Unknown if personal information taken",
+     "date": "2026-09-29",
+     "kind": "press",
+     "read": true
+    }
+   ],
+   "checked": "2026-11-27"
+  },
+  {
    "id": "spokane-public-schools-2026-09",
    "track": "education",
    "sector": "k12",
@@ -3054,8 +3083,8 @@
    "people_affected_note": null,
    "actor": "NightSpire (claimed, per Comparitech)",
    "data_involved": null,
-   "summary": "The district took its student information system access, payroll and other services offline after detecting a network security incident, and teachers used manual workarounds. Early findings indicated only district staff were affected.",
-   "limits": "Early reports did not confirm unauthorized access or data copying. Comparitech later says the district believes student and staff data was affected; the compiler did not see that district statement. Actor claim is unconfirmed.",
+   "summary": "The district took its student information system access, payroll and other services offline after detecting a network security incident, and teachers used manual workarounds. Early findings indicated only district staff were affected. On 8 October the district said it had reason to believe student and staff data were compromised.",
+   "limits": "Early reports did not confirm unauthorized access or data copying. The 8 October district statement, read through press, gives no number of people affected. Actor claim is unconfirmed.",
    "lesson": null,
    "sources": [
     {
@@ -3081,10 +3110,17 @@
      "date": "2026-10-20",
      "kind": "press",
      "read": true
+    },
+    {
+     "url": "https://www.spokesman.com/stories/2026/oct/08/spokane-public-schools-suspects-student-staff-data/",
+     "publisher": "The Spokesman-Review",
+     "title": "Spokane Public Schools suspects student, staff data compromised",
+     "date": "2026-10-08",
+     "kind": "press",
+     "read": true
     }
    ],
-   "checked": "2026-11-27",
-   "access_stated": false
+   "checked": "2026-11-27"
   },
   {
    "id": "lmu-munich-2026-09",
@@ -4477,57 +4513,6 @@
      "publisher": "Journal du Net",
      "title": "ZeroBytes revendique le piratage massif de données de l'Education nationale",
      "date": "2026-08-18",
-     "kind": "press",
-     "read": true
-    }
-   ],
-   "checked": "2026-11-27"
-  },
-  {
-   "id": "carecloud-2026-03",
-   "track": "context",
-   "sector": "health",
-   "organization": "CareCloud (health records technology)",
-   "title": "CareCloud cloud environment breach exposes patient data",
-   "status": "confirmed",
-   "confirmed_by": "organization",
-   "type": "data-theft",
-   "ai_category": null,
-   "models": null,
-   "disclosed": "2026-07-31",
-   "occurred": "10-16 March 2026",
-   "occurred_start": "2026-03-10",
-   "country": "US",
-   "state": null,
-   "people_affected": 3756469,
-   "people_affected_note": "US HHS breach tracker figure as reported by SecurityWeek on 19 August; state filings earlier summed to about 350,000.",
-   "actor": null,
-   "data_involved": [
-    "names",
-    "addresses",
-    "Social Security numbers",
-    "dates of birth",
-    "driver's license and government ID numbers",
-    "financial account and card numbers",
-    "medical and health insurance information"
-   ],
-   "summary": "An intruder accessed one of CareCloud's AWS environments for several days and likely exfiltrated data. The company's notices went out months later.",
-   "limits": "No actor identified. The HHS tracker was not opened directly. The disclosed date is the earliest report read; SecurityWeek says the company revealed the intrusion earlier in July, and any earlier filing was not checked.",
-   "lesson": "Compiler's reading: Cloud environments holding health records need monitoring that detects bulk access within hours.",
-   "sources": [
-    {
-     "url": "https://www.securityweek.com/carecloud-data-breach-impacts-over-350000/",
-     "publisher": "SecurityWeek",
-     "title": "CareCloud Data Breach Impacts Over 350,000",
-     "date": "2026-07-31",
-     "kind": "press",
-     "read": true
-    },
-    {
-     "url": "https://www.securityweek.com/carecloud-data-breach-impact-grows-to-3-7-million-individuals/",
-     "publisher": "SecurityWeek",
-     "title": "CareCloud Data Breach Impact Grows to 3.7 Million Individuals",
-     "date": "2026-08-19",
      "kind": "press",
      "read": true
     }
@@ -6426,6 +6411,65 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "carecloud-2026-03",
+   "track": "context",
+   "sector": "health",
+   "organization": "CareCloud (health records technology)",
+   "title": "CareCloud cloud environment breach exposes patient data",
+   "status": "confirmed",
+   "confirmed_by": "organization",
+   "type": "data-theft",
+   "ai_category": null,
+   "models": null,
+   "disclosed": "2026-03-27",
+   "occurred": "10-16 March 2026",
+   "occurred_start": "2026-03-10",
+   "country": "US",
+   "state": null,
+   "people_affected": 3756469,
+   "people_affected_note": "US HHS breach tracker figure as reported by SecurityWeek on 19 August; state filings earlier summed to about 350,000.",
+   "actor": null,
+   "data_involved": [
+    "names",
+    "addresses",
+    "Social Security numbers",
+    "dates of birth",
+    "driver's license and government ID numbers",
+    "financial account and card numbers",
+    "medical and health insurance information"
+   ],
+   "summary": "An intruder accessed one of CareCloud's AWS environments for several days and likely exfiltrated data. The company's notices went out months later.",
+   "limits": "No actor identified. The HHS tracker was not opened directly. The disclosed date is the company's SEC filing, which TechCrunch's 31 March report places on the previous Friday; the filing itself was not opened.",
+   "lesson": "Compiler's reading: Cloud environments holding health records need monitoring that detects bulk access within hours.",
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/carecloud-data-breach-impacts-over-350000/",
+     "publisher": "SecurityWeek",
+     "title": "CareCloud Data Breach Impacts Over 350,000",
+     "date": "2026-07-31",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://www.securityweek.com/carecloud-data-breach-impact-grows-to-3-7-million-individuals/",
+     "publisher": "SecurityWeek",
+     "title": "CareCloud Data Breach Impact Grows to 3.7 Million Individuals",
+     "date": "2026-08-19",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://techcrunch.com/2026/03/31/carecloud-breach-hackers-accessed-patients-medical-records-ehr/",
+     "publisher": "TechCrunch",
+     "title": "Health data giant CareCloud says hackers accessed patients' medical records",
+     "date": "2026-03-31",
+     "kind": "press",
+     "read": true
+    }
+   ],
+   "checked": "2026-11-27"
+  },
+  {
    "id": "alamo-heights-isd-2026-03",
    "track": "education",
    "sector": "k12",
@@ -6548,9 +6592,9 @@
    "type": "account-compromise",
    "ai_category": null,
    "models": null,
-   "disclosed": "2026-03-24",
-   "occurred": "March 2026",
-   "occurred_start": null,
+   "disclosed": "2026-03-22",
+   "occurred": "18 March 2026",
+   "occurred_start": "2026-03-18",
    "country": "US",
    "state": null,
    "people_affected": null,
@@ -6559,8 +6603,8 @@
    "data_involved": [
     "school staff names and contact information"
    ],
-   "summary": "The student information system vendor told customers an intruder accessed an employee's Salesforce account, exposing mostly directory-type contact details for school staff. It said no customer databases were accessed and that it would not engage with the attacker.",
-   "limits": "The vendor notice is known through press quotation; no public vendor statement was opened. Third-party analysis of the leaked files lists additional fields such as physical addresses and support tickets.",
+   "summary": "The student information system vendor told customers an intruder accessed an employee's Salesforce account, exposing mostly directory-type contact details for school staff. It said no customer databases were accessed and that it would not engage with the attacker. An 18 August North Carolina update said files were copied and that a small number of state and district support tickets in them contained personally identifiable information.",
+   "limits": "No public vendor statement was opened; it is known through a North Carolina Department of Public Instruction bulletin of 22 March, which sets the date here, and through press quotation. Third-party analysis of the leaked files lists additional fields such as physical addresses and support tickets.",
    "lesson": "Compiler's reading: Support and sales systems outside the student information system still hold school contact data useful for phishing.",
    "sources": [
     {
@@ -6585,6 +6629,22 @@
      "title": "Infinite Campus Data Breach",
      "date": null,
      "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://content.govdelivery.com/accounts/NCSBE/bulletins/40f84ac",
+     "publisher": "North Carolina Department of Public Instruction",
+     "title": "Infinite Campus security incident bulletin",
+     "date": "2026-03-22",
+     "kind": "primary",
+     "read": true
+    },
+    {
+     "url": "https://content.govdelivery.com/accounts/NCSBE/bulletins/425943c",
+     "publisher": "North Carolina Department of Public Instruction",
+     "title": "Update on Infinite Campus Salesforce incident",
+     "date": "2026-08-18",
+     "kind": "primary",
      "read": true
     }
    ],

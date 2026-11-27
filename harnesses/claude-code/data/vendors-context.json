@@ -153,7 +153,7 @@
    "assessment participation and results"
   ],
   "summary": "ETS, notifying at the California Department of Education's direction, says an unauthorized party used a compromised login on a secure file transfer site to access and copy student records over about four months. The notice says Social Security numbers, financial data, passwords and parent information were not included.",
-  "limits": "How the credential was compromised and who used it are not stated. ETS reports no evidence of publication to date. The state was still reviewing ETS's contract compliance. The CDE incident landing page was not opened (bot check).",
+  "limits": "How the credential was compromised and who used it are not stated. ETS reports no evidence of publication to date. The state was still reviewing ETS's contract compliance. The CDE incident landing page was not opened (bot check). District leaders were told on 2 October; the Los Angeles Times, as carried by Education Week, describes 16 October as the first public notice, which is the date used.",
   "lesson": "Compiler's reading: File-transfer accounts holding statewide student data need multi-factor sign-in, expiry and alerting on bulk downloads.",
   "sources": [
    {
@@ -169,6 +169,14 @@
     "publisher": "Reuters (via WSAU)",
     "title": "Hacker gets data on millions of California students, state education department says",
     "date": "2026-10-16",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.edweek.org/technology/hackers-steal-personal-data-of-millions-of-california-students-in-massive-breach/2026/10",
+    "publisher": "Education Week (Los Angeles Times)",
+    "title": "Hackers Steal Personal Data of Millions of California Students in Massive Breach",
+    "date": "2026-10-19",
     "kind": "press",
     "read": true
    }
@@ -328,9 +336,9 @@
   "type": "account-compromise",
   "ai_category": null,
   "models": null,
-  "disclosed": "2026-03-24",
-  "occurred": "March 2026",
-  "occurred_start": null,
+  "disclosed": "2026-03-22",
+  "occurred": "18 March 2026",
+  "occurred_start": "2026-03-18",
   "country": "US",
   "state": null,
   "people_affected": null,
@@ -339,8 +347,8 @@
   "data_involved": [
    "school staff names and contact information"
   ],
-  "summary": "The student information system vendor told customers an intruder accessed an employee's Salesforce account, exposing mostly directory-type contact details for school staff. It said no customer databases were accessed and that it would not engage with the attacker.",
-  "limits": "The vendor notice is known through press quotation; no public vendor statement was opened. Third-party analysis of the leaked files lists additional fields such as physical addresses and support tickets.",
+  "summary": "The student information system vendor told customers an intruder accessed an employee's Salesforce account, exposing mostly directory-type contact details for school staff. It said no customer databases were accessed and that it would not engage with the attacker. An 18 August North Carolina update said files were copied and that a small number of state and district support tickets in them contained personally identifiable information.",
+  "limits": "No public vendor statement was opened; it is known through a North Carolina Department of Public Instruction bulletin of 22 March, which sets the date here, and through press quotation. Third-party analysis of the leaked files lists additional fields such as physical addresses and support tickets.",
   "lesson": "Compiler's reading: Support and sales systems outside the student information system still hold school contact data useful for phishing.",
   "sources": [
    {
@@ -365,6 +373,22 @@
     "title": "Infinite Campus Data Breach",
     "date": null,
     "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://content.govdelivery.com/accounts/NCSBE/bulletins/40f84ac",
+    "publisher": "North Carolina Department of Public Instruction",
+    "title": "Infinite Campus security incident bulletin",
+    "date": "2026-03-22",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://content.govdelivery.com/accounts/NCSBE/bulletins/425943c",
+    "publisher": "North Carolina Department of Public Instruction",
+    "title": "Update on Infinite Campus Salesforce incident",
+    "date": "2026-08-18",
+    "kind": "primary",
     "read": true
    }
   ],
@@ -851,7 +875,7 @@
   "type": "data-theft",
   "ai_category": null,
   "models": null,
-  "disclosed": "2026-07-31",
+  "disclosed": "2026-03-27",
   "occurred": "10-16 March 2026",
   "occurred_start": "2026-03-10",
   "country": "US",
@@ -869,7 +893,7 @@
    "medical and health insurance information"
   ],
   "summary": "An intruder accessed one of CareCloud's AWS environments for several days and likely exfiltrated data. The company's notices went out months later.",
-  "limits": "No actor identified. The HHS tracker was not opened directly. The disclosed date is the earliest report read; SecurityWeek says the company revealed the intrusion earlier in July, and any earlier filing was not checked.",
+  "limits": "No actor identified. The HHS tracker was not opened directly. The disclosed date is the company's SEC filing, which TechCrunch's 31 March report places on the previous Friday; the filing itself was not opened.",
   "lesson": "Compiler's reading: Cloud environments holding health records need monitoring that detects bulk access within hours.",
   "sources": [
    {
@@ -885,6 +909,14 @@
     "publisher": "SecurityWeek",
     "title": "CareCloud Data Breach Impact Grows to 3.7 Million Individuals",
     "date": "2026-08-19",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://techcrunch.com/2026/03/31/carecloud-breach-hackers-accessed-patients-medical-records-ehr/",
+    "publisher": "TechCrunch",
+    "title": "Health data giant CareCloud says hackers accessed patients' medical records",
+    "date": "2026-03-31",
     "kind": "press",
     "read": true
    }

@@ -832,8 +832,8 @@
   "people_affected_note": null,
   "actor": "NightSpire (claimed, per Comparitech)",
   "data_involved": null,
-  "summary": "The district took its student information system access, payroll and other services offline after detecting a network security incident, and teachers used manual workarounds. Early findings indicated only district staff were affected.",
-  "limits": "Early reports did not confirm unauthorized access or data copying. Comparitech later says the district believes student and staff data was affected; the compiler did not see that district statement. Actor claim is unconfirmed.",
+  "summary": "The district took its student information system access, payroll and other services offline after detecting a network security incident, and teachers used manual workarounds. Early findings indicated only district staff were affected. On 8 October the district said it had reason to believe student and staff data were compromised.",
+  "limits": "Early reports did not confirm unauthorized access or data copying. The 8 October district statement, read through press, gives no number of people affected. Actor claim is unconfirmed.",
   "lesson": null,
   "sources": [
    {
@@ -859,10 +859,17 @@
     "date": "2026-10-20",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.spokesman.com/stories/2026/oct/08/spokane-public-schools-suspects-student-staff-data/",
+    "publisher": "The Spokesman-Review",
+    "title": "Spokane Public Schools suspects student, staff data compromised",
+    "date": "2026-10-08",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27",
-  "access_stated": false
+  "checked": "2026-11-27"
  },
  {
   "id": "burnaby-sd-41-2026-09",
@@ -873,7 +880,7 @@
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "ransomware",
-  "disclosed": "2026-10-15",
+  "disclosed": "2026-09-22",
   "occurred": "Came to attention September 21, 2026",
   "occurred_start": "2026-09-21",
   "country": "CA",
@@ -889,7 +896,7 @@
    "student support and assessment records"
   ],
   "summary": "The district confirmed a ransomware attack in which files with student, family, staff and former-employee information were copied and stolen, including some student support and assessment records. The attackers later claimed to have published files.",
-  "limits": "Number affected is not stated. The district was still confirming what was published. The disclosed date is the earliest public confirmation the compiler opened; the district likely announced the incident in September.",
+  "limits": "Number affected is not stated. The district was still confirming what was published. The disclosed date is the district's first website statement about a cyber incident, as reported by CTV on 24 September. Unauthorized activity was reported on 29 September and the data theft on 15 October.",
   "lesson": "Compiler's reading: Years of registration and student-support files increase harm, which argues for retention limits and tighter access.",
   "sources": [
    {
@@ -913,6 +920,22 @@
     "publisher": "CBC News",
     "title": "Russian hacker group claims to have posted B.C. school district information on dark web",
     "date": "2026-11-04",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.ctvnews.ca/vancouver/article/internet-phones-down-at-burnaby-schools-due-to-cyber-incident/",
+    "publisher": "CTV News",
+    "title": "Internet, phones down at Burnaby schools due to 'cyber incident'",
+    "date": "2026-09-24",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.ctvnews.ca/vancouver/article/unknown-whether-personal-information-was-stolen-in-burnaby-school-district-cyber-incident/",
+    "publisher": "CTV News",
+    "title": "Burnaby schools cyber incident: Unknown if personal information taken",
+    "date": "2026-09-29",
     "kind": "press",
     "read": true
    }

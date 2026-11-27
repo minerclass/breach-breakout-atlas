@@ -34,6 +34,7 @@ Model: Claude Sonnet 5.5, with four research subagents (K-12; higher education; 
 | 4 system-card or safety-report records | Marked as summaries | Each covers several incidents |
 | OpenAI research cluster | Date moved to 26 August | The earlier date relied on a talk nobody opened |
 | Moody Bible Institute | Date moved to 23 July | First explicit statement that data was acquired |
+| Vanderbilt University | Type changed from ransomware to network intrusion | The university calls it a cyberattack; ransomware rests on press and an attacker claim |
 | Amazon report on attacks against East Asian universities | Added | AI-enabled attack on higher education; press source |
 
 ## AI categories

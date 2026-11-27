@@ -1435,7 +1435,7 @@
   "title": "Cyberattack takes Vanderbilt systems offline for weeks",
   "status": "confirmed",
   "confirmed_by": "organization",
-  "type": "ransomware",
+  "type": "network-intrusion",
   "disclosed": "2026-11-09",
   "occurred": "Detected November 9, 2026",
   "occurred_start": "2026-11-09",

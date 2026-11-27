@@ -4,6 +4,11 @@ Confirmed cyber incidents since January 2026, with a focus on school districts, 
 
 Each AI agent harness (Claude Code, Codex, Cursor, Antigravity, Grok Bot) gets the same request, compiles on its own and publishes its own page. The hub at `index.html` combines them: it loads each compilation's data, matches the incidents, and shows what all of them found, what only one found, and where their facts disagree. It follows the pattern of the [Frontier Benchmark Atlas](https://github.com/minerclass/frontier-benchmark-atlas).
 
+Live pages:
+
+- Dashboard: https://minerclass.github.io/breach-breakout-atlas/harnesses/claude-code/
+- Hub: https://minerclass.github.io/breach-breakout-atlas/
+
 ## Layout
 
 | Path | Purpose |

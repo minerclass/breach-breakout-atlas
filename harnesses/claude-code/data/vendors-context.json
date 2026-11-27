@@ -1,0 +1,1504 @@
+[
+ {
+  "id": "instructure-canvas-2026-04",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Instructure (Canvas)",
+  "title": "Canvas LMS breached twice; user data taken and login pages defaced",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "extortion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-05-01",
+  "occurred": "Unauthorized activity detected 29 April 2026; second intrusion and login-page changes 7 May 2026. The federal alert asked schools to review logs from 25 April to 8 May.",
+  "occurred_start": "2026-04-29",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "No all-institution total from Instructure or a US regulator was found. Local figures: New York City Public Schools reports about 740 students and 48,000 staff; RTHK reports Hong Kong's privacy commissioner found more than 150,000 students and staff at four institutions. Attacker totals are excluded.",
+  "actor": "ShinyHunters (claimed responsibility; named in the Federal Student Aid alert and FBI PSA)",
+  "data_involved": [
+   "usernames",
+   "names",
+   "email addresses",
+   "student ID numbers",
+   "course names",
+   "enrollment information",
+   "messages"
+  ],
+  "summary": "Instructure says a criminal group got into Canvas through Free-For-Teacher accounts, took user data, and on 7 May altered pages some users saw at login; Canvas was briefly taken offline and Free-For-Teacher was permanently discontinued. Instructure announced an agreement with the actor on 11 May, and ED's privacy office, Federal Student Aid, the FBI and House and Senate committee chairs issued letters or alerts. The vendor reported its forensic data review complete on 29 September and was delivering data to remaining affected institutions.",
+  "limits": "Instructure's statements read here do not say money was paid; ED's 12 May letter cites its 'understanding' that the company agreed to pay a ransom and says FERPA violations likely occurred (not a final finding). Data destruction rests on the actor's assurances. Message data was still under review in the vendor FAQ. Instructure says Parchment was not affected. The FBI PSA does not name Canvas. Outcomes of the ED inquiry and congressional requests were not found. 1 May as first disclosure is taken from a college notice quoting Instructure. 29 April is the detection date, not necessarily first access.",
+  "lesson": "Compiler's reading: Free or self-registered accounts that share a production platform need the same identity controls and monitoring as paid tenants, and the federal alert urged multi-factor authentication on all accounts.",
+  "sources": [
+   {
+    "url": "https://www.instructure.com/incident_update",
+    "publisher": "Instructure",
+    "title": "Security Incident Update & FAQs",
+    "date": "2026-09-29",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.instructure.com/incident-update/customers",
+    "publisher": "Instructure",
+    "title": "For Customers: Security Incident Update & FAQs",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-05-12/technology-security-alert-ongoing-cybersecurity-incident-involving-canvas-learning-management-system-updated-may-29-2026",
+    "publisher": "US Department of Education, Federal Student Aid",
+    "title": "Technology Security Alert – Ongoing Cybersecurity Incident Involving the Canvas Learning Management System (Updated May 29, 2026)",
+    "date": "2026-05-12",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://studentprivacy.ed.gov/sites/default/files/resource_document/file/Instructure%20Follow%20Up%20Letter_SPPO_v_5.12.2026%20%28002%29_Redacted_1_0.pdf",
+    "publisher": "US Department of Education, Student Privacy Policy Office",
+    "title": "Letter to Instructure from the Student Privacy Policy Office, May 12, 2026",
+    "date": "2026-05-12",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://homeland.house.gov/2026/05/11/chairman-garbarino-seeks-information-from-canvas-developer-after-cyberattacks-impact-schools-and-universities-nationwide/",
+    "publisher": "House Committee on Homeland Security",
+    "title": "Chairman Garbarino Seeks Information From Canvas Developer After Cyberattacks Impact Schools and Universities Nationwide",
+    "date": "2026-05-11",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.help.senate.gov/rep/newsroom/press/chairman-cassidy-tuberville-seek-answers-on-canvas-cybersecurity-incident-calls-for-more-safeguards-to-protect-students",
+    "publisher": "Senate HELP Committee",
+    "title": "Chairman Cassidy, Tuberville Seek Answers on Canvas Cybersecurity Incident, Calls for More Safeguards to Protect Students",
+    "date": "2026-05-13",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.ic3.gov/PSA/2026/PSA260515",
+    "publisher": "FBI Internet Crime Complaint Center",
+    "title": "ShinyHunters: Cyber Criminal Group Attacks Learning Management System",
+    "date": "2026-05-15",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/data-security-incidents",
+    "publisher": "New York City Public Schools",
+    "title": "Data Security Incidents",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.carrollcc.edu/about/college-policies/privacy-policy/instructure-cybersecurity-incident-052026/",
+    "publisher": "Carroll Community College",
+    "title": "Instructure Cybersecurity Incident Update",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://news.rthk.hk/rthk/en/component/k2/1866848-20260820.htm",
+    "publisher": "RTHK",
+    "title": "150k people affected by Canvas data breach",
+    "date": "2026-08-20",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://techcrunch.com/2026/05/12/instructure-strikes-deal-with-hackers-who-breached-it-twice/",
+    "publisher": "TechCrunch",
+    "title": "Instructure strikes deal with hackers who breached it twice",
+    "date": "2026-05-12",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "ets-california-2026-05",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Educational Testing Service (California statewide testing contractor)",
+  "title": "Stolen login used to copy California student data from ETS file site",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-10-16",
+  "occurred": "At various times from 22 May to 18 September 2026; identified 25 September",
+  "occurred_start": "2026-05-22",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": "No affected count in the notice. The notice says all students enrolled in the three previous school years are included, among others; Reuters notes the department reported more than 5.7 million enrolled in 2025-26, which is not an affected total.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "dates of birth",
+   "addresses",
+   "school, district and grade",
+   "student identifiers",
+   "gender, race or ethnicity, language, country of origin",
+   "disability and Section 504 status",
+   "program eligibility",
+   "assessment participation and results"
+  ],
+  "summary": "ETS, notifying at the California Department of Education's direction, says an unauthorized party used a compromised login on a secure file transfer site to access and copy student records over about four months. The notice says Social Security numbers, financial data, passwords and parent information were not included.",
+  "limits": "How the credential was compromised and who used it are not stated. ETS reports no evidence of publication to date. The state was still reviewing ETS's contract compliance. The CDE incident landing page was not opened (bot check).",
+  "lesson": "Compiler's reading: File-transfer accounts holding statewide student data need multi-factor sign-in, expiry and alerting on bulk downloads.",
+  "sources": [
+   {
+    "url": "https://www.cde.ca.gov/nr/in/ets-notification.asp",
+    "publisher": "California Department of Education / ETS",
+    "title": "Educational Testing Service (ETS) Notification",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://wsau.com/2026/10/16/hacker-gets-data-on-millions-of-california-students-state-education-department-says/",
+    "publisher": "Reuters (via WSAU)",
+    "title": "Hacker gets data on millions of California students, state education department says",
+    "date": "2026-10-16",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "frontline-education-2026-08",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Frontline Education",
+  "title": "Frontline Education breach exposes school employee and student data",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-10-02",
+  "occurred": "Access began 14 August 2026; company says contained the next day",
+  "occurred_start": "2026-08-14",
+  "country": "US",
+  "state": null,
+  "people_affected": 3085266,
+  "people_affected_note": "Total Frontline reported to the Indiana Attorney General, as reported by SecurityWeek (9 November). Earlier filings in other states summed to roughly 1.3 million.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "Social Security numbers",
+   "dates of birth",
+   "driver's license, passport and government ID numbers",
+   "health insurance information including Medicaid IDs",
+   "student IDs",
+   "email and home addresses"
+  ],
+  "summary": "Attackers exploited a flaw in third-party software to reach part of Frontline's environment holding data for its Frontline Central and School Health Management products. The company offered to notify individuals on behalf of districts.",
+  "limits": "The third-party product and the attacker are not named. Data types vary by person and district. The Indiana filing itself was not opened. The California AG copy of the individual notice is a sample marked Draft. First public date rests on press reporting of a district notice.",
+  "lesson": "Compiler's reading: Districts should know which vendor modules hold staff and student identifiers, how long they are kept, and who notifies families when the vendor is breached.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach/",
+    "publisher": "SecurityWeek",
+    "title": "Over 3 Million People Hit by Frontline Education Data Breach",
+    "date": "2026-11-09",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/",
+    "publisher": "BleepingComputer",
+    "title": "Frontline Education breach exposes school district employee data",
+    "date": "2026-10-02",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.govtech.com/education/k-12/frontline-education-data-breach-impacts-school-employees",
+    "publisher": "Government Technology (Eagle-Tribune)",
+    "title": "Frontline Education Data Breach Impacts School Employees",
+    "date": "2026-10-16",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/system/files/2026.10.26_EX%20A_Frontline%20-%20Sample%20Adult%20Individual%20Notification_0.pdf",
+    "publisher": "Frontline Education (filed with California Attorney General)",
+    "title": "Notice of Data Breach (sample adult notification)",
+    "date": "2026-10-26",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "florida-doe-student-aid-2026-10",
+  "track": "education",
+  "sector": "ed-agency",
+  "organization": "Florida Department of Education",
+  "title": "Florida student financial aid website breached",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-10-29",
+  "occurred": "Discovered 19 October 2026; start date not disclosed",
+  "occurred_start": null,
+  "country": "US",
+  "state": "FL",
+  "people_affected": 4900000,
+  "people_affected_note": "Department statement quoted by press: approximately 4.9 million individuals may have been impacted; not all necessarily affected.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "Social Security numbers",
+   "dates of birth",
+   "home addresses",
+   "phone numbers",
+   "email addresses",
+   "gender codes"
+  ],
+  "summary": "The department reported unauthorized criminal access to information tied to its Florida Student Financial Aid website. It said current aid disbursements and eligibility were not affected.",
+  "limits": "Entry method, duration, actor and whether data was copied are not stated. The department's own breach page refused automated access, so this rests on two press reports quoting it.",
+  "lesson": "Compiler's reading: Old applicant records on public-facing aid systems widen exposure, so retention limits matter.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/florida-student-aid-website-hack-puts-data-of-4-9-million-people-at-risk/",
+    "publisher": "SecurityWeek",
+    "title": "Florida Student Aid Website Hack Puts Data of 4.9 Million People at Risk",
+    "date": "2026-11-02",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.wcjb.com/2026/10/29/around-49-million-people-possibly-impacted-by-florida-student-financial-aid-data-breach-fldoe-says/",
+    "publisher": "WCJB / WCTV",
+    "title": "Around 4.9 million people possibly impacted by Florida Student Financial Aid data breach, FLDOE says",
+    "date": "2026-10-29",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.govtech.com/education/k-12/4-9m-students-potentially-affected-by-florida-student-aid-portal-hack",
+    "publisher": "Government Technology (Miami Herald)",
+    "title": "4.9M Students Potentially Affected by Florida Student Aid Portal Hack",
+    "date": "2026-10-29",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.fox13news.com/news/florida-department-education-warns-data-breach-affecting-nearly-5-million-people",
+    "publisher": "FOX 13 Tampa Bay",
+    "title": "Florida Department of Education warns of data breach affecting nearly 5 million people",
+    "date": "2026-10-29",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://dysruptionhub.com/florida-education-financial-aid-cyberattack/",
+    "publisher": "DysruptionHub",
+    "title": "Florida Department of Education breach leaves financial-aid website offline",
+    "date": "2026-10-29",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "infinite-campus-2026-03",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Infinite Campus",
+  "title": "Infinite Campus employee Salesforce account accessed",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "account-compromise",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-03-24",
+  "occurred": "March 2026",
+  "occurred_start": null,
+  "country": "US",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "The company gave no count. Have I Been Pwned, a third party, counted about 137,000 unique email addresses in data the attackers published.",
+  "actor": "ShinyHunters (claimed; the company described a group known for targeting Salesforce accounts without naming it)",
+  "data_involved": [
+   "school staff names and contact information"
+  ],
+  "summary": "The student information system vendor told customers an intruder accessed an employee's Salesforce account, exposing mostly directory-type contact details for school staff. It said no customer databases were accessed and that it would not engage with the attacker.",
+  "limits": "The vendor notice is known through press quotation; no public vendor statement was opened. Third-party analysis of the leaked files lists additional fields such as physical addresses and support tickets.",
+  "lesson": "Compiler's reading: Support and sales systems outside the student information system still hold school contact data useful for phishing.",
+  "sources": [
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/infinite-campus-warns-of-breach-after-shinyhunters-claims-data-theft/",
+    "publisher": "BleepingComputer",
+    "title": "Infinite Campus warns of breach after ShinyHunters claims data theft",
+    "date": "2026-03-24",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/infinite-campus-data-breach-affects-137-000-school-staff-accounts/",
+    "publisher": "BleepingComputer",
+    "title": "Infinite Campus data breach affects 137,000 school staff accounts",
+    "date": "2026-06-15",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://haveibeenpwned.com/Breach/InfiniteCampus",
+    "publisher": "Have I Been Pwned",
+    "title": "Infinite Campus Data Breach",
+    "date": null,
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "mcgraw-hill-2026-04",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "McGraw Hill",
+  "title": "McGraw Hill data accessed through Salesforce-hosted webpage",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-04-14",
+  "occurred": "April 2026 or earlier; access dates not disclosed",
+  "occurred_start": null,
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "The company gave no count. Have I Been Pwned, a third party, reported 13.5 million unique email addresses in leaked files. Attacker record claims are excluded.",
+  "actor": "ShinyHunters (claimed)",
+  "data_involved": [
+   "limited data per company; third-party analysis of leaked files lists names, email addresses, phone numbers and physical addresses"
+  ],
+  "summary": "McGraw Hill confirmed unauthorized access to a limited set of data from a webpage Salesforce hosted for it, which it linked to a broader misconfiguration issue. It said its Salesforce accounts, customer databases, courseware and internal systems were not accessed and that no Social Security numbers, financial data or platform student data were involved.",
+  "limits": "The company's 'limited and non-sensitive' description conflicts with the attacker's claims and has not been independently resolved. It is not established from these sources which school customers, if any, appear in the data. Statement known through press.",
+  "lesson": "Compiler's reading: Public web pages built on a customer relationship platform need access settings reviewed as if they were databases.",
+  "sources": [
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/mcgraw-hill-confirms-data-breach-following-extortion-threat/",
+    "publisher": "BleepingComputer",
+    "title": "McGraw-Hill confirms data breach following extortion threat",
+    "date": "2026-04-14",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/data-breach-at-edtech-giant-mcgraw-hill-affects-135-million-accounts/",
+    "publisher": "BleepingComputer",
+    "title": "Data breach at edtech giant McGraw Hill affects 13.5 million accounts",
+    "date": "2026-04-16",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "mathspace-2026-08",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Mathspace",
+  "title": "Unpatched reporting tool exposes data on Mathspace users",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-09-05",
+  "occurred": "Unauthorized access from 10 August 2026; data downloaded 27 August",
+  "occurred_start": "2026-08-10",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": 1079819,
+  "people_affected_note": "Company notice: students, staff, and parents or guardians in Australia and New Zealand only.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "usernames and user IDs",
+   "email addresses",
+   "user type",
+   "country and time zone",
+   "account activity dates"
+  ],
+  "summary": "Attackers used a known vulnerability in Mathspace's self-hosted Metabase reporting system to gain administrator access and download user records. The company says the critical advisory was not escalated and the system was patched only on 29 August; academic records and passwords were not exposed.",
+  "limits": "Attacker identity unknown in the company notice; no evidence of publication or misuse at the time of the notice.",
+  "lesson": "Compiler's reading: Internet-facing internal tools need an owner who acts on critical advisories and checks for compromise after patching.",
+  "sources": [
+   {
+    "url": "https://blog.mathspace.co/mathspace-data-breach-what-happened-and-what-affected-users-should-know/",
+    "publisher": "Mathspace",
+    "title": "Mathspace data breach: what happened and what affected users should know",
+    "date": "2026-09-05",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/mathspace-data-breach-exposes-over-1-million-people/",
+    "publisher": "SecurityWeek",
+    "title": "Mathspace Data Breach Exposes Over 1 Million People",
+    "date": "2026-09-08",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "oracle-peoplesoft-campaign-2026-05",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Oracle PeopleSoft customers, mostly colleges (University of Nottingham confirmed)",
+  "title": "PeopleSoft zero-day used for data theft, with colleges the main target",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-06-10",
+  "occurred": "27 May to 9 June 2026; Mandiant reported a renewed wave later, including September intrusions",
+  "occurred_start": "2026-05-27",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "No confirmed total. Mandiant says it notified over 100 organizations with potentially vulnerable endpoints, 68 percent in higher education; that is not a victim count.",
+  "actor": "ShinyHunters / UNC6240 (attributed by Google Threat Intelligence and Mandiant)",
+  "data_involved": null,
+  "summary": "Google's Mandiant reported that the group exploited a critical PeopleSoft flaw (CVE-2026-35273) before Oracle's 10 June alert, with higher education the main target, followed by data posted on a leak site. The University of Nottingham acknowledged a cybersecurity incident.",
+  "limits": "This is a campaign against software that institutions run, not a reported breach of Oracle's own systems, and Oracle is a general enterprise vendor. The Nottingham statement is known through press and was not opened. Number of schools that lost data is not confirmed. Individual university records elsewhere may overlap.",
+  "lesson": "Compiler's reading: Administrative interfaces of campus ERP systems should not be reachable from the public internet, and emergency patches need same-week handling.",
+  "sources": [
+   {
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-targets-education-sector-oracle-exploit",
+    "publisher": "Google Cloud (Mandiant)",
+    "title": "ShinyHunters Targets Education Sector with Oracle PeopleSoft Exploit",
+    "date": "2026-06-11",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft",
+    "publisher": "Google Cloud (Mandiant)",
+    "title": "ShinyHunters Renewed Mass Exploitation Campaign Targeting Oracle PeopleSoft",
+    "date": "2026-09-25",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/oracle-peoplesoft-servers-hacked-in-shinyhunters-data-theft-attacks/",
+    "publisher": "BleepingComputer",
+    "title": "Oracle PeopleSoft servers hacked in ShinyHunters data theft attacks",
+    "date": "2026-06-10",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/06/16/canvas-hackers-target-dozens-more-colleges",
+    "publisher": "Inside Higher Ed",
+    "title": "Canvas Hackers Target Dozens More Colleges",
+    "date": "2026-06-16",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "education-authority-ni-c2k-2026-04",
+  "track": "education",
+  "sector": "ed-agency",
+  "organization": "Education Authority Northern Ireland (C2k schools network)",
+  "title": "Cyberattack on Northern Ireland schools network locks out pupils",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-04-03",
+  "occurred": "Early April 2026; police received a report on 2 April",
+  "occurred_start": null,
+  "country": "GB",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "No count of people published in the sources read. In June the authority wrote to 23 schools, 16 not previously notified, about possible access to pupil data.",
+  "actor": null,
+  "data_involved": [
+   "personal data of pupils at some schools (categories not confirmed)"
+  ],
+  "summary": "The authority reset all passwords on the network that provides IT to Northern Ireland schools, locking users out ahead of exams, and later said a targeted attack on a small number of schools was believed to have compromised personal data. Police arrested a 16-year-old on suspicion of Computer Misuse Act offences, and the youth was released on bail.",
+  "limits": "An arrest is not a charge or conviction. The authority could not yet say what data was accessed as of late June. Its own update page refused automated access, so this rests on BBC reporting.",
+  "lesson": "Compiler's reading: A shared schools network needs a recovery plan that keeps learning materials available during exam periods.",
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cnv8mn91drlo",
+    "publisher": "BBC News",
+    "title": "C2K: School IT system targeted in a cyber attack ahead of exam season",
+    "date": "2026-04-03",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cwyxxje39gyo",
+    "publisher": "BBC News",
+    "title": "Boy arrested following NI school IT system cyber attack",
+    "date": "2026-04-15",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cjrg0gl03n1o",
+    "publisher": "BBC News",
+    "title": "C2K: New warning to parents over schools cyber attack",
+    "date": "2026-06-26",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.irishnews.com/news/northern-ireland/no-evidence-of-data-theft-in-ni-schools-cyber-attack-as-easter-break-disruption-continues-P7JALYJMZFGULH5WEA72J2AHJA/",
+    "publisher": "The Irish News",
+    "title": "'No evidence' of data theft in NI schools cyber attack as Easter break disruption continues",
+    "date": "2026-04-07",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41827799.html",
+    "publisher": "Irish Examiner (PA)",
+    "title": "Boy, 16, arrested over cyber attack on schools’ IT system",
+    "date": "2026-04-15",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://therecord.media/northern-ireland-cyberattack-arrest",
+    "publisher": "The Record",
+    "title": "Teen arrested in Northern Ireland over cyberattack on school network",
+    "date": "2026-04-15",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://rte.ie/news/ulster/2026/0415/1568363-psni-school-hack/",
+    "publisher": "RTE News",
+    "title": "Teenager arrested after several school IT systems hacked",
+    "date": "2026-04-15",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.silicon.co.uk/security/cyberwar/northern-ireland-schools-hack-630537",
+    "publisher": "Silicon UK",
+    "title": "More NI Schools Warned After C2K Network Hack",
+    "date": "2026-06-30",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "france-education-ministry-2026-07",
+  "track": "education",
+  "sector": "ed-agency",
+  "organization": "Ministry of National Education (France)",
+  "title": "Intrusion into French education ministry staff training system",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-07-31",
+  "occurred": "Night of 25 July 2026; detected the next day",
+  "occurred_start": "2026-07-25",
+  "country": "FR",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "The ministry described a significant number of staff; no figure in the source read. Attacker figures are excluded.",
+  "actor": "ZeroBytes (claimed a wider theft in August; the ministry had not confirmed the group or scale)",
+  "data_involved": [
+   "staff personal data, possibly exfiltrated"
+  ],
+  "summary": "The ministry announced a fraudulent intrusion into one of its information systems, dedicated to staff training, that may have led to personal data on many employees being taken. It cut external access, filed a complaint and notified France's cybersecurity and data protection agencies.",
+  "limits": "In August a group claimed data on pupils, parents and staff; that claim and its link to this intrusion were unconfirmed in the source read, and the ministry had earlier said the affected system held no pupil data. Ministry pages refused automated access, and later ministry updates were not read.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://www.journaldunet.com/business/1553799-zerobytes-revendique-le-piratage-massif-de-donnees-de-l-education-nationale/",
+    "publisher": "Journal du Net",
+    "title": "ZeroBytes revendique le piratage massif de données de l'Education nationale",
+    "date": "2026-08-18",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "bromcom-2026-09",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Bromcom",
+  "title": "Legacy sign-on component at UK school software supplier accessed",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-09-24",
+  "occurred": "Identified 6 September 2026; first access date not stated",
+  "occurred_start": null,
+  "country": "GB",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "The company gave no count in sources read. Have I Been Pwned, a third party, listed 355,051 unique email addresses.",
+  "actor": null,
+  "data_involved": [
+   "email addresses",
+   "sign-on provider",
+   "registration and last sign-in dates",
+   "internal user and registration reference numbers"
+  ],
+  "summary": "Bromcom told customers an unauthorized party retrieved email addresses and limited sign-on registration data from a superseded component that was still running. It says its school management information system showed no evidence of compromise and no passwords or tokens were held in the affected component.",
+  "limits": "Number of schools affected not disclosed. Bromcom's FAQ page could not be opened; its statements are known through The Register. The company said it left regulator reporting to schools as data controllers.",
+  "lesson": "Compiler's reading: Retired features should be switched off, and contracts should say who reports a processor's breach.",
+  "sources": [
+   {
+    "url": "https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156",
+    "publisher": "The Register",
+    "title": "Legacy sign-on service comes back to bite school software provider Bromcom",
+    "date": "2026-10-06",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.theregister.com/cyber-crime/2026/11/24/education-software-suppliers-legacy-login-system-left-355000-school-email-addresses-exposed/5311622",
+    "publisher": "The Register",
+    "title": "Education software supplier's legacy login system left 355,000 school email addresses exposed",
+    "date": "2026-11-24",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "turnitin-2026-11",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "Turnitin",
+  "title": "Turnitin investigates unauthorized activity on customer-facing systems",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-11-23",
+  "occurred": "Announced 23 November 2026; activity dates not disclosed",
+  "occurred_start": null,
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "Turnitin's chief executive wrote that the company identified unauthorized activity involving certain customer-facing systems, opened an investigation and notified authorities. It said systems are operational and do not collect government ID credentials or institutional financial information.",
+  "limits": "Whether any data was accessed, which systems, how many institutions, and even the activity dates (assumed in scope as a newly identified event) are unknown. The company letter refused automated access and is quoted via press. The University of Colorado Boulder reported no indication its data was exposed.",
+  "lesson": "Compiler's reading: Schools can review and monitor learning-platform integrations while a connected vendor investigates.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
+    "publisher": "SecurityWeek",
+    "title": "Plagiarism Checker Turnitin Investigating Cyberattack",
+    "date": "2026-11-25",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://oit.colorado.edu/news/turnitin-security-incident",
+    "publisher": "University of Colorado Boulder",
+    "title": "Turnitin Security Incident",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "odido-2026-02",
+  "track": "context",
+  "sector": "infrastructure",
+  "organization": "Odido (Dutch telecom)",
+  "title": "Customer contact system breach at Dutch telecom Odido",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-02-12",
+  "occurred": "5-6 February 2026",
+  "occurred_start": "2026-02-05",
+  "country": "NL",
+  "state": null,
+  "people_affected": 6200000,
+  "people_affected_note": "Odido figure as told to Dutch outlet Nu.nl and reported by BleepingComputer on 12 February; later revisions not checked.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "addresses",
+   "mobile numbers",
+   "customer numbers",
+   "email addresses",
+   "bank account numbers (IBAN)",
+   "dates of birth",
+   "passport or driver's license numbers and validity"
+  ],
+  "summary": "Attackers got into a customer contact system and downloaded personal data on millions of customers. Odido reported the breach to the Dutch data protection authority and said passwords, call records and billing data were not affected.",
+  "limits": "Actor not identified in the sources read, and developments after the first announcement were not checked. Which fields apply varies by customer.",
+  "lesson": "Compiler's reading: Customer service systems should not hold full identity document numbers longer than needed.",
+  "sources": [
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/odido-data-breach-exposes-personal-info-of-62-million-customers/",
+    "publisher": "BleepingComputer",
+    "title": "Odido data breach exposes personal info of 6.2 million customers",
+    "date": "2026-02-12",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.odido.nl/veiligheid",
+    "publisher": "Odido",
+    "title": "Alles over digitale veiligheid",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "stryker-2026-03",
+  "track": "context",
+  "sector": "health",
+  "organization": "Stryker (medical technology)",
+  "title": "Destructive cyberattack disrupts Stryker's global Microsoft environment",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-03-11",
+  "occurred": "11 March 2026",
+  "occurred_start": "2026-03-11",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Handala, an Iran-linked group (claimed)",
+  "data_involved": null,
+  "summary": "Stryker reported a cyberattack that disrupted its internal Microsoft environment worldwide, affecting ordering, manufacturing and shipping; an employee told BleepingComputer enrolled devices were remotely wiped. The company said it was not ransomware and its products were not affected.",
+  "limits": "Early company statements said no malware was indicated; it later said the intruder used a malicious file to run commands and hide activity. The wipe and data volumes claimed by the group are not confirmed by the company.",
+  "lesson": "Compiler's reading: Device-management administrator access can erase an entire fleet, so it needs the strongest sign-in controls and approval for bulk actions.",
+  "sources": [
+   {
+    "url": "https://www.stryker.com/us/en/about/news/2026/a-message-to-our-customers-03-2026.html",
+    "publisher": "Stryker",
+    "title": "Customer Updates: Stryker Network Disruption",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/medtech-giant-stryker-offline-after-iran-linked-wiper-malware-attack/",
+    "publisher": "BleepingComputer",
+    "title": "Medtech giant Stryker offline after Iran-linked wiper malware attack",
+    "date": "2026-03-11",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "carecloud-2026-03",
+  "track": "context",
+  "sector": "health",
+  "organization": "CareCloud (health records technology)",
+  "title": "CareCloud cloud environment breach exposes patient data",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-07-31",
+  "occurred": "10-16 March 2026",
+  "occurred_start": "2026-03-10",
+  "country": "US",
+  "state": null,
+  "people_affected": 3756469,
+  "people_affected_note": "US HHS breach tracker figure as reported by SecurityWeek on 19 August; state filings earlier summed to about 350,000.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "addresses",
+   "Social Security numbers",
+   "dates of birth",
+   "driver's license and government ID numbers",
+   "financial account and card numbers",
+   "medical and health insurance information"
+  ],
+  "summary": "An intruder accessed one of CareCloud's AWS environments for several days and likely exfiltrated data. The company's notices went out months later.",
+  "limits": "No actor identified. The HHS tracker was not opened directly. The disclosed date is the earliest report read; SecurityWeek says the company revealed the intrusion earlier in July, and any earlier filing was not checked.",
+  "lesson": "Compiler's reading: Cloud environments holding health records need monitoring that detects bulk access within hours.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/carecloud-data-breach-impacts-over-350000/",
+    "publisher": "SecurityWeek",
+    "title": "CareCloud Data Breach Impacts Over 350,000",
+    "date": "2026-07-31",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/carecloud-data-breach-impact-grows-to-3-7-million-individuals/",
+    "publisher": "SecurityWeek",
+    "title": "CareCloud Data Breach Impact Grows to 3.7 Million Individuals",
+    "date": "2026-08-19",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "european-commission-cloud-2026-03",
+  "track": "context",
+  "sector": "government",
+  "organization": "European Commission",
+  "title": "Supply-chain compromise leads to European Commission cloud data theft",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-03-27",
+  "occurred": "From 19 March 2026; detected 24 March",
+  "occurred_start": "2026-03-19",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Initial access attributed with high confidence by CERT-EU to the Trivy supply-chain compromise linked to TeamPCP; ShinyHunters published the data",
+  "data_involved": [
+   "names",
+   "usernames",
+   "email addresses",
+   "email content"
+  ],
+  "summary": "An AWS key obtained through a compromised version of the Trivy security scanner was used to take about 92 GB (compressed) from the cloud account behind Europa.eu websites. CERT-EU said at least 29 other EU entities may be affected.",
+  "limits": "Number of people not stated; database analysis was ongoing. BleepingComputer's 3 April summary gives 10 March for the intrusion, which differs from CERT-EU's 19 March.",
+  "lesson": "Compiler's reading: A compromised build or scanning tool can hand over cloud keys, so keys used by pipelines should be narrow and short-lived.",
+  "sources": [
+   {
+    "url": "https://cert.europa.eu/blog/european-commission-cloud-breach-trivy-supply-chain",
+    "publisher": "CERT-EU",
+    "title": "European Commission cloud breach: a supply-chain compromise",
+    "date": "2026-04-02",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-breach-after-europaeu-hack/",
+    "publisher": "BleepingComputer",
+    "title": "European Commission confirms data breach after Europa.eu hack",
+    "date": "2026-03-30",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/cert-eu-european-commission-hack-exposes-data-of-30-eu-entities/",
+    "publisher": "BleepingComputer",
+    "title": "CERT-EU: European Commission hack exposes data of 30 EU entities",
+    "date": "2026-04-03",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "us-plc-iran-campaign-2026-03",
+  "track": "context",
+  "sector": "infrastructure",
+  "organization": "US water, energy and local government operators",
+  "title": "Iran-linked actors disrupt industrial controllers at US infrastructure",
+  "status": "confirmed",
+  "confirmed_by": "law-enforcement",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-04-07",
+  "occurred": "Since at least March 2026; advisory updated 22 July",
+  "occurred_start": null,
+  "country": "US",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Iranian-affiliated APT actors (assessed by FBI, CISA, NSA and partner agencies)",
+  "data_involved": [
+   "controller project files"
+  ],
+  "summary": "US agencies warned that Iranian-affiliated actors accessed internet-exposed programmable logic controllers, altered project logic and operator displays, and caused operational disruption and financial loss for some victims. The July update says some changes disabled shutdown and alarm logic.",
+  "limits": "Victims are unnamed and not counted. The advisory covers an ongoing campaign, not a single incident.",
+  "lesson": "Compiler's reading: Industrial controllers should not be directly reachable from the internet.",
+  "sources": [
+   {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+    "publisher": "CISA and partner agencies",
+    "title": "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure | CISA",
+    "date": "2026-04-07",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "berlin-senate-network-2026-08",
+  "track": "context",
+  "sector": "government",
+  "organization": "State of Berlin (Senate administration network)",
+  "title": "Berlin government network data theft followed by extortion demand",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "extortion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-08-28",
+  "occurred": "Data taken between 7 and 12 August 2026; networks disconnected 14 August",
+  "occurred_start": "2026-08-07",
+  "country": "DE",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Rhysida (claimed)",
+  "data_involved": [
+   "possibly personal and other non-public data (under review)"
+  ],
+  "summary": "Berlin said data was taken from its state network, including from the mobility and environment department, and that it would not pay the extortion demand. Police, prosecutors and federal security agencies are investigating.",
+  "limits": "Scope and content of the data were still under review; attacker figures are excluded. The incident became known in mid-August; the date here is the 28 August statement read.",
+  "lesson": "Compiler's reading: Segmenting department networks and being able to disconnect them quickly limits what an intruder can reach.",
+  "sources": [
+   {
+    "url": "https://www.berlin.de/en/news/10598900-5559700-wegner-and-spranger-berlin-will-not-give.en.html",
+    "publisher": "State of Berlin",
+    "title": "Wegner and Spranger: “Berlin will not give in to blackmail”",
+    "date": "2026-08-28",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1708208.php",
+    "publisher": "Senate Chancellery Berlin",
+    "title": "Der Regierende Bürgermeister Kai Wegner und Innensenatorin Iris Spranger: „Das Land Berlin lässt sich nicht erpressen“",
+    "date": "2026-08-28",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/berlin-wont-pay-extortion-group-claiming-data-theft/",
+    "publisher": "SecurityWeek",
+    "title": "Berlin Won’t Pay Extortion Group Claiming Data Theft",
+    "date": "2026-08-31",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "norway-digdir-ddos-2026-08",
+  "track": "context",
+  "sector": "government",
+  "organization": "Norwegian Digitalisation Agency (Digdir)",
+  "title": "Denial-of-service attack hits Norway's public digital services",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "disruption",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-08-27",
+  "occurred": "From 24 August 2026, ongoing at the time of reporting",
+  "occurred_start": "2026-08-24",
+  "country": "NO",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Server Killers, pro-Russian group (claimed)",
+  "data_involved": null,
+  "summary": "Large traffic floods targeted the agency's services, including the shared public login, over several days. A spokesperson called it the largest attack its services had faced and said they stayed available almost all the time.",
+  "limits": "Attribution rests on the group's claim. Duration and end date not established. Disclosed date is the report read.",
+  "lesson": "Compiler's reading: Shared login services are a single point of pressure and need denial-of-service protection.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/pro-russian-hackers-claim-responsibility-for-major-cyberattack-on-norways-public-digital-services/",
+    "publisher": "SecurityWeek (AP)",
+    "title": "Pro-Russian Hackers Claim Responsibility for Major Cyberattack on Norway’s Public Digital Services",
+    "date": "2026-08-27",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "manchester-airports-group-2026-08",
+  "track": "context",
+  "sector": "infrastructure",
+  "organization": "Manchester Airports Group",
+  "title": "UK airport group customer data stolen and ransom demanded",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-08-27",
+  "occurred": "August 2026",
+  "occurred_start": null,
+  "country": "GB",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "The company gave no count. Higher figures come from reports, the attackers and Have I Been Pwned.",
+  "actor": "FulcrumSec (claimed)",
+  "data_involved": [
+   "email addresses",
+   "phone numbers",
+   "vehicle registrations",
+   "postcodes"
+  ],
+  "summary": "An unauthorized party took customer data tied to parking, lounge and Fast Track bookings and airport Wi-Fi sign-ups at Manchester, Stansted and East Midlands airports. The company said operations, safety and payment data were not affected; press reports say it received a ransom demand and the data was later published.",
+  "limits": "Entry method not confirmed by the company; the attackers' account is unverified.",
+  "lesson": "Compiler's reading: Booking and Wi-Fi marketing databases hosted by third parties need the same access control as core systems.",
+  "sources": [
+   {
+    "url": "https://www.manchesterairport.co.uk/help/data-security-incident/",
+    "publisher": "Manchester Airports Group",
+    "title": "Manchester Airport Data Security Incident - Update & FAQs",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/extortion-group-claims-manchester-airports-group-data-breach/",
+    "publisher": "SecurityWeek",
+    "title": "Extortion Group Claims Manchester Airports Group Data Breach",
+    "date": "2026-08-31",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/manchester-airports-group-data-on-8-8-million-people-leaked-after-ransom-refusal/",
+    "publisher": "SecurityWeek",
+    "title": "Manchester Airports Group Data on 8.8 Million People Leaked After Ransom Refusal",
+    "date": "2026-09-03",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "mckesson-2026-08",
+  "track": "context",
+  "sector": "health",
+  "organization": "McKesson",
+  "title": "McKesson confirms data theft from third-party applications",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-08-28",
+  "occurred": "Discovered 25 August 2026",
+  "occurred_start": null,
+  "country": "US",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "ShinyHunters (claimed)",
+  "data_involved": [
+   "customer data from two business units; primarily business contact and order data for the medical-surgical unit"
+  ],
+  "summary": "The drug and medical supply distributor said unauthorized access to certain third-party applications led to data theft affecting some oncology and medical-surgical customers, while operations continued.",
+  "limits": "Number of people and the full data types were not given in the sources read; attacker figures are excluded. The securities filing refused automated access and the substitute notice was not opened.",
+  "lesson": "Compiler's reading: Third-party applications that hold customer and patient data need the same monitoring as in-house systems.",
+  "sources": [
+   {
+    "url": "https://www.mckesson.com/utility/cybersecurity/customer-cybersecurity-information-center/",
+    "publisher": "McKesson",
+    "title": "Customer Cybersecurity Information Center",
+    "date": "2026-08-28",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/mckesson-confirms-data-breach-as-attacker-deadline-looms/",
+    "publisher": "SecurityWeek",
+    "title": "McKesson Confirms Data Breach as Attacker Deadline Looms",
+    "date": "2026-08-31",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "burger-king-japan-2026-10",
+  "track": "context",
+  "sector": "business",
+  "organization": "Burger King Japan",
+  "title": "Burger King Japan app member records leaked",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-10-15",
+  "occurred": "2-7 October 2026",
+  "occurred_start": "2026-10-02",
+  "country": "JP",
+  "state": null,
+  "people_affected": 11180000,
+  "people_affected_note": "Company notice: about 11.18 million app member records (records, not necessarily unique people).",
+  "actor": null,
+  "data_involved": [
+   "member IDs",
+   "names",
+   "email addresses",
+   "phone numbers",
+   "dates of birth",
+   "gender",
+   "prefecture",
+   "registration type and order-history flags"
+  ],
+  "summary": "Unauthorized access to the system managing official app membership exposed member records. The company reported it to Japan's privacy commission and said it does not hold card numbers and had found no password leak.",
+  "limits": "Entry method and actor were still under investigation.",
+  "lesson": "Compiler's reading: Large consumer app databases need limits and alerts on bulk export.",
+  "sources": [
+   {
+    "url": "https://www.burgerking.co.jp/images/notice/2026/10/15/d4d114ca-ebd7-4f3d-94ef-c4ea7a84a139.pdf",
+    "publisher": "Burger King Japan (B.K. Japan)",
+    "title": "不正アクセスによる公式アプリ会員情報漏えいに関するお詫びとお知らせ",
+    "date": "2026-10-15",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/burger-king-japan-data-breach-exposes-11-million-customer-records/",
+    "publisher": "BleepingComputer",
+    "title": "Burger King Japan data breach exposes 11 million customer records",
+    "date": "2026-10-16",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "france-supermarket-refrigeration-2026-10",
+  "track": "context",
+  "sector": "infrastructure",
+  "organization": "French and other European supermarkets",
+  "title": "Hack of refrigeration controllers spoils food at supermarkets",
+  "status": "confirmed",
+  "confirmed_by": "law-enforcement",
+  "type": "disruption",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-10-13",
+  "occurred": "Night of 12 October 2026",
+  "occurred_start": "2026-10-12",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Shahid Kaveh group, linked to Iran's Revolutionary Guard (attributed by France's ANSSI and Paris prosecutors, November)",
+  "data_involved": null,
+  "summary": "Attackers remotely took control of refrigeration systems and drove temperatures up, forcing stores to discard food; AP reporting puts the effect at about 700 French supermarkets. France formally blamed Iran in November and opened a judicial investigation.",
+  "limits": "Early reports of damage in other countries and of the exploited controller and flaw are press accounts. Iran's response was not checked. First disclosed date is the earliest report read.",
+  "lesson": "Compiler's reading: Building and refrigeration controllers need patching and no public internet exposure.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/refrigeration-controller-hack-spoils-food-across-european-supermarkets/",
+    "publisher": "SecurityWeek",
+    "title": "Refrigeration Controller Hack Spoils Food Across European Supermarkets",
+    "date": "2026-10-13",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/",
+    "publisher": "SecurityWeek (AP)",
+    "title": "France Blames Iran for a Cyberattack That Heated Supermarket Refrigerators",
+    "date": "2026-11-10",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "connectwise-cloud-backup-2026-10",
+  "track": "context",
+  "sector": "business",
+  "organization": "ConnectWise",
+  "title": "Stolen app credentials used against Microsoft 365 via ConnectWise backup",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "account-compromise",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-10-16",
+  "occurred": "Discovered 14 October 2026",
+  "occurred_start": null,
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "No people count. Huntress, a security firm, reported at least 162 compromised Microsoft 365 tenants among those it monitors.",
+  "actor": "China state-aligned group (ConnectWise, citing threat intelligence shared by Microsoft)",
+  "data_involved": null,
+  "summary": "Intruders used ConnectWise Cloud Backup application credentials to reach customer Microsoft 365 tenants, and the service was shut off and rebuilt. ConnectWise says the group used an openly available agentic AI framework to automate and speed up the operation.",
+  "limits": "ConnectWise could not say which customer tenants were compromised and had no indication stored backups were accessed. How credentials were first obtained is not stated. The AI element may overlap another researcher's AI-enabled attack records.",
+  "lesson": "Compiler's reading: Third-party apps granted broad tenant permissions bypass user multi-factor checks, so their permissions and sign-ins need regular review.",
+  "sources": [
+   {
+    "url": "https://www.connectwise.com/company/trust/advisories",
+    "publisher": "ConnectWise",
+    "title": "Trust Center: Advisories (Cloud Backup updates from October 16, 2026)",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack/",
+    "publisher": "BleepingComputer",
+    "title": "Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack",
+    "date": "2026-10-17",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "european-commission-ai-assisted-2026-10",
+  "track": "context",
+  "sector": "government",
+  "organization": "European Commission",
+  "title": "AI-assisted attack disrupts European Commission systems",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-11-19",
+  "occurred": "Detected 22 October 2026",
+  "occurred_start": null,
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names and email addresses of EU Academy users"
+  ],
+  "summary": "The Commission took several applications offline after an intrusion that its spokesperson said involved an AI tool. It later confirmed a data leak affecting users of its EU Academy learning platform.",
+  "limits": "Scale under investigation and no attribution. SecurityWeek says the Commission did not name the tool, while BleepingComputer ties the disclosure to the ARTEX framework. May overlap another researcher's AI-enabled attack records.",
+  "lesson": "Compiler's reading: Public learning platforms run by an agency belong in the same incident monitoring as its internal systems.",
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
+    "publisher": "SecurityWeek",
+    "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
+    "date": "2026-11-20",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
+    "publisher": "BleepingComputer",
+    "title": "European Commission confirms data theft in EU Academy breach",
+    "date": "2026-11-24",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
+    "publisher": "SecurityWeek",
+    "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
+    "date": "2026-11-24",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "kepco-2026-11",
+  "track": "context",
+  "sector": "infrastructure",
+  "organization": "Korea Electric Power Corporation (KEPCO)",
+  "title": "South Korean power company reports customer and supplier data theft",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-11-22",
+  "occurred": "Confirmed 20 November 2026; start date not disclosed",
+  "occurred_start": null,
+  "country": "KR",
+  "state": null,
+  "people_affected": 1500000,
+  "people_affected_note": "Approximately 1.5 million, as reported from KEPCO's announcement; reported parts are 650,487 billing-portal customers, 426,827 company representatives and 442,934 listed as employees (SecurityWeek says staff and partner employees).",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "identification numbers",
+   "phone numbers and addresses",
+   "email addresses",
+   "bank account and card details",
+   "billing information",
+   "employee IDs"
+  ],
+  "summary": "An external attacker took data from KEPCO's customer billing portal and procurement system. KEPCO blocked access, suspended the services and reported to authorities, and the privacy commission opened an investigation.",
+  "limits": "Entry method not disclosed. KEPCO referred to advanced AI-driven threats, but SecurityWeek notes it did not confirm AI was used. A forum claimant has not been confirmed as responsible.",
+  "lesson": "Compiler's reading: Customer and supplier portals holding bank details need separation and export monitoring.",
+  "sources": [
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
+    "publisher": "BleepingComputer",
+    "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
+    "date": "2026-11-23",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
+    "publisher": "SecurityWeek",
+    "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
+    "date": "2026-11-24",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "peninsula-energy-lance-2026-11",
+  "track": "context",
+  "sector": "infrastructure",
+  "organization": "Peninsula Energy (Lance uranium project)",
+  "title": "Cyber incident halts operations at Wyoming uranium project",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-11-23",
+  "occurred": "Identified 20 November 2026",
+  "occurred_start": "2026-11-20",
+  "country": "US",
+  "state": "WY",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The company reported an incident affecting plant and wellfield operating and control systems, shut down operations as a precaution and sought a trading halt. Corporate systems were reported unaffected.",
+  "limits": "Method, actor and any data impact were under investigation, and no restart date had been given.",
+  "lesson": "Compiler's reading: Operating-control networks need isolation and a tested restart plan.",
+  "sources": [
+   {
+    "url": "https://wcsecure.weblink.com.au/pdf/PEN/03166214.pdf",
+    "publisher": "Peninsula Energy (ASX announcement)",
+    "title": "Peninsula Provides Update on Lance Cyber Security Incident and Recovery Program",
+    "date": "2026-11-25",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+    "publisher": "SecurityWeek",
+    "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+    "date": "2026-11-24",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "fincen-2026-11",
+  "track": "context",
+  "sector": "government",
+  "organization": "US Treasury Financial Crimes Enforcement Network (FinCEN)",
+  "title": "FinCEN takes systems offline after unauthorized access",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "ai_category": null,
+  "models": null,
+  "disclosed": "2026-11-24",
+  "occurred": "Not disclosed; filing relief covers deadlines from 18 November 2026",
+  "occurred_start": null,
+  "country": "US",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "FinCEN posted that it was investigating a cybersecurity incident with unauthorized access to a limited subset of its systems and took some offline. It extended filing deadlines for affected filers.",
+  "limits": "No data theft or actor confirmed, and no link to other late-November federal incidents established. The notice is quoted via press; the order read mentions a service disruption but not the cause.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
+    "publisher": "SecurityWeek",
+    "title": "US Treasury's FinCEN Disconnects Systems Following Cyber Incident",
+    "date": "2026-11-25",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+    "publisher": "FinCEN",
+    "title": "FIN-2026-R002: Temporary, limited exceptive relief for certain BSA and CTA submissions",
+    "date": "2026-11-24",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ }
+]

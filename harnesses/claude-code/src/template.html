@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Breach and Breakout Atlas · Claude Code</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Publicly confirmed cyber incidents in K-12, higher education and education vendors since January 2026, beside documented cases of AI models leaving their test boundaries.">
+<script>
+(function(){try{document.documentElement.setAttribute("data-theme",localStorage.getItem("bba-theme")==="light"?"light":"dark")}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root,:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0c1219; --sheet:#131b26; --ink:#e6ecf3; --ink-2:#a9b5c4; --muted:#8592a5;
+  --rule:#263244; --grid:#172030; --wash:#1a2431;
+  --k12:#3987e5; --he:#d95926; --vend:#199e70; --ai:#9085e9; --ctx:#8592a5;
+  --q1:#173a63; --q1t:#e6ecf3; --q2:#1f5896; --q2t:#ffffff; --q3:#3987e5; --q3t:#06101d; --q4:#9ec5f4; --q4t:#06101d;
+  --f-display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --paper:#edf1f5; --sheet:#fbfcfd; --ink:#122033; --ink-2:#44526a; --muted:#66748a;
+  --rule:#d3dbe5; --grid:#e2e8ef; --wash:#e8edf3;
+  --k12:#2a78d6; --he:#eb6834; --vend:#1baf7a; --ai:#6250d6; --ctx:#66748a;
+  --q1:#cde2fb; --q1t:#122033; --q2:#86b6ef; --q2t:#122033; --q3:#2a78d6; --q3t:#ffffff; --q4:#104281; --q4t:#ffffff;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth; scroll-padding-top:130px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0; background-color:var(--paper); color:var(--ink);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; font-family:var(--f-body); font-size:16.5px; line-height:1.55}
+a{color:inherit; text-decoration-color:var(--muted); text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display); margin:0; text-wrap:balance}
+h1{font-size:clamp(2.4rem,6.5vw,4.8rem); font-weight:800; font-stretch:118%; line-height:.95; letter-spacing:-.015em}
+h2{font-size:clamp(1.4rem,3vw,2rem); font-weight:750; font-stretch:110%; line-height:1.1}
+h3{font-size:1.02rem; font-weight:700; font-stretch:104%; line-height:1.25}
+p{margin:0}
+.wrap{max-width:1200px; margin:0 auto; padding-inline:clamp(16px,3.5vw,40px)}
+main.wrap{display:grid; grid-template-columns:minmax(0,1fr); gap:22px; padding-bottom:64px}
+.eyebrow{font-family:var(--f-mono); font-size:.72rem; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2)}
+.lede{font-size:clamp(1.05rem,1.8vw,1.2rem); color:var(--ink-2); max-width:68ch}
+.sub{color:var(--ink-2); max-width:74ch}
+.small{font-size:.86rem; color:var(--ink-2)}
+.mast{display:grid; gap:16px; padding-block:clamp(26px,5vw,52px) 20px}
+.row{display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; justify-content:space-between}
+.stamp{font-family:var(--f-mono); font-size:.74rem; color:var(--ink-2); border:1px solid var(--rule); padding:4px 8px; background:var(--sheet)}
+.btn,select,input[type=search]{font-family:var(--f-display); font-size:.84rem; color:var(--ink); background:var(--sheet); border:1px solid var(--rule); border-radius:3px; padding:6px 10px; max-width:100%}
+.btn{font-weight:600; cursor:pointer}
+.btn:hover{border-color:var(--ink-2)}
+.btn[aria-pressed="true"]{background:var(--ink); color:var(--sheet); border-color:var(--ink)}
+.bar{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:color-mix(in srgb,var(--paper) 93%,transparent); backdrop-filter:blur(6px); border-block:1px solid var(--rule); margin-bottom:22px}
+.bar .wrap{display:flex; flex-wrap:wrap; gap:8px; padding-block:9px; align-items:center}
+.chip{font-family:var(--f-display); font-size:.84rem; font-weight:600; display:inline-flex; align-items:center; gap:6px; border:1px solid var(--rule); background:var(--sheet); color:var(--ink); padding:4px 10px; border-radius:999px; cursor:pointer}
+.chip[aria-pressed="false"]{color:var(--muted); background:transparent; border-style:dashed}
+.chip[aria-pressed="false"] i{opacity:.35}
+i.dot{width:10px; height:10px; border-radius:50%; display:inline-block; flex:none; background:var(--c,var(--ctx))}
+i.dot.hollow{background:transparent; border:2px dashed var(--c,var(--ctx))}
+.count{margin-left:auto; font-family:var(--f-mono); font-size:.76rem; color:var(--ink-2)}
+.sheet{background:var(--sheet); border:1px solid var(--rule); padding:clamp(16px,3vw,30px); display:grid; grid-template-columns:minmax(0,1fr); gap:16px; min-width:0; position:relative}
+.sheet::before,.sheet::after{content:""; position:absolute; width:10px; height:10px; border:0 solid var(--ink-2); opacity:.55}
+.sheet::before{top:-1px; left:-1px; border-width:2px 0 0 2px}
+.sheet::after{bottom:-1px; right:-1px; border-width:0 2px 2px 0}
+.head{display:grid; gap:8px}
+.tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px}
+.tile{border:1px solid var(--rule); border-top:3px solid var(--c,var(--ink)); background:var(--sheet); padding:12px 14px; display:grid; gap:4px; align-content:start}
+.tile .l{font-family:var(--f-display); font-size:.82rem; color:var(--ink-2); font-weight:600}
+.tile .v{font-family:var(--f-display); font-size:2.3rem; font-weight:800; font-stretch:110%; line-height:1}
+.tile .s{font-family:var(--f-mono); font-size:.7rem; color:var(--muted)}
+.finds{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:10px}
+.find{background:var(--sheet); border:1px solid var(--rule); padding:14px 16px; display:grid; gap:8px; align-content:start}
+.find h3{font-size:.98rem}
+.find p{font-size:.93rem; color:var(--ink-2)}
+.toc{display:flex; flex-wrap:wrap; gap:6px 18px; font-family:var(--f-display); font-size:.9rem}
+.toc a{text-decoration:none; color:var(--ink-2); border-bottom:1px solid var(--rule)}
+.scrollx{overflow-x:auto; min-width:0}
+svg{display:block}
+svg text{font-family:var(--f-mono); fill:var(--muted); font-size:10.5px}
+svg text.lane{font-family:var(--f-display); fill:var(--ink); font-size:12.5px; font-weight:650}
+.pt{cursor:pointer}
+.pt:hover,.pt:focus-visible{stroke:var(--ink); stroke-width:2.5px; outline:none}
+.legend{display:flex; flex-wrap:wrap; gap:6px 18px; font-family:var(--f-display); font-size:.82rem; color:var(--ink-2); align-items:center}
+.legend span{display:inline-flex; gap:6px; align-items:center}
+.two{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:22px; align-items:start}
+@media (max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.map{display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:3px; max-width:620px}
+.st{aspect-ratio:1; border:1px solid var(--rule); border-radius:3px; background:var(--wash); color:var(--muted); font-family:var(--f-mono); font-size:clamp(.52rem,1.4vw,.72rem); display:grid; place-content:center; text-align:center; line-height:1.15; padding:0; cursor:default}
+.st b{display:block; font-family:var(--f-display); font-size:clamp(.62rem,1.7vw,.95rem)}
+.st[data-q]{cursor:pointer}
+.st[data-q="1"]{background:var(--q1); color:var(--q1t)}
+.st[data-q="2"]{background:var(--q2); color:var(--q2t)}
+.st[data-q="3"]{background:var(--q3); color:var(--q3t)}
+.st[data-q="4"]{background:var(--q4); color:var(--q4t)}
+.st[aria-pressed="true"]{outline:3px solid var(--ink); outline-offset:1px}
+.st.home{border:2px solid var(--ink)}
+table{border-collapse:collapse; width:100%; font-size:.86rem}
+th,td{padding:7px 9px; border-bottom:1px solid var(--rule); text-align:left; vertical-align:top}
+th{font-family:var(--f-display); font-weight:650; font-size:.78rem; color:var(--ink-2)}
+.heat{table-layout:fixed; min-width:430px}
+.heat th:first-child{width:150px}
+.heat th,.heat td{text-align:center; padding:2px}
+.heat th:first-child{text-align:left}
+.heat tbody th{font-size:.82rem}
+.heat button{width:100%; border:0; border-radius:3px; padding:7px 0; font-family:var(--f-mono); font-size:.82rem; background:var(--wash); color:var(--muted); cursor:pointer}
+.heat button[data-q="1"]{background:var(--q1); color:var(--q1t)}
+.heat button[data-q="2"]{background:var(--q2); color:var(--q2t)}
+.heat button[data-q="3"]{background:var(--q3); color:var(--q3t)}
+.heat button[data-q="4"]{background:var(--q4); color:var(--q4t)}
+.heat button:disabled{cursor:default}
+.bars{display:grid; gap:7px}
+.barrow{all:unset; cursor:pointer; display:grid; grid-template-columns:minmax(0,15em) minmax(60px,1fr) 7em; gap:10px; align-items:center; font-family:var(--f-display); font-size:.86rem}
+.barrow:hover .bn{text-decoration:underline}
+.barrow:focus-visible{outline:2px solid var(--ink)}
+.barrow .bn{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.barrow .tr{height:12px; display:block}
+.barrow .tr i{display:block; height:100%; border-radius:0 4px 4px 0; background:var(--c); min-width:2px}
+.barrow .nv{font-family:var(--f-mono); font-size:.78rem; text-align:right}
+@media (max-width:640px){.barrow{grid-template-columns:minmax(0,1fr) auto}.barrow .tr{grid-column:1/-1; order:3}}
+.rail{display:grid; grid-template-columns:repeat(5,minmax(190px,1fr)); gap:10px; min-width:990px}
+.col{border:1px solid var(--rule); padding:12px; display:grid; gap:9px; align-content:start}
+.col h3{font-size:.94rem; min-height:2.5em}
+.col .def{font-size:.82rem; color:var(--ink-2); min-height:6.2em; line-height:1.4}
+.col svg{width:100%; height:auto; max-width:200px}
+.col .n{font-family:var(--f-display); font-size:1.7rem; font-weight:800; line-height:1}
+.case{all:unset; cursor:pointer; border:1px solid var(--rule); border-left:3px solid var(--ai); padding:8px 9px; display:grid; gap:3px; background:var(--wash)}
+.case:hover{border-color:var(--ink-2); border-left-color:var(--ai)}
+.case:focus-visible{outline:2px solid var(--ink)}
+.case b{font-family:var(--f-display); font-size:.82rem; line-height:1.25}
+.case span{font-family:var(--f-mono); font-size:.68rem; color:var(--ink-2); overflow-wrap:anywhere}
+.case.claimed{border-style:dashed}
+.stack-cases{display:grid; gap:8px; align-content:start; max-height:560px; overflow-y:auto; padding-right:2px}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:12px}
+.card{all:unset; box-sizing:border-box; cursor:pointer; border:1px solid var(--rule); border-top:3px solid var(--c); padding:12px 14px; display:grid; gap:7px; align-content:start; min-width:0; background:var(--sheet)}
+.card:hover{background:var(--wash)}
+.card:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+.card.claimed{border-style:dashed}
+.card .k{display:flex; justify-content:space-between; gap:8px; font-family:var(--f-mono); font-size:.68rem; color:var(--muted)}
+.card .org{font-family:var(--f-display); font-weight:750; font-size:1rem; line-height:1.2}
+.card .t{font-size:.9rem; color:var(--ink-2); line-height:1.4}
+.pills{display:flex; flex-wrap:wrap; gap:5px}
+.pill{font-family:var(--f-mono); font-size:.66rem; border:1px solid var(--rule); padding:1px 7px; border-radius:999px; color:var(--ink-2)}
+.pill.warn{border-color:var(--ink); color:var(--ink); border-style:dashed}
+.list{min-width:760px}
+.list button{all:unset; cursor:pointer; font-family:var(--f-display); font-weight:600}
+.list button:hover{text-decoration:underline}
+.empty{border:1px dashed var(--rule); padding:16px; color:var(--ink-2)}
+dialog{width:min(720px,calc(100vw - 24px)); max-height:min(88vh,900px); padding:0; background:var(--sheet); color:var(--ink); border:1px solid var(--ink-2)}
+dialog::backdrop{background:rgba(5,10,18,.66)}
+.dlg{display:grid; gap:14px; padding:clamp(16px,3vw,28px)}
+.dlg dl{display:grid; grid-template-columns:minmax(110px,auto) minmax(0,1fr); gap:6px 14px; margin:0; font-size:.92rem}
+.dlg dt{font-family:var(--f-mono); font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; padding-top:3px}
+.dlg dd{margin:0; overflow-wrap:anywhere}
+.dlg ul{margin:0; padding-left:18px; display:grid; gap:8px; font-size:.9rem}
+.limit{border-left:3px solid var(--ink-2); padding:4px 0 4px 12px; font-size:.93rem}
+#tip{position:fixed; left:0; top:0; z-index:50; pointer-events:none; max-width:290px; background:var(--sheet); border:1px solid var(--ink-2); padding:8px 10px; font-family:var(--f-display); font-size:.82rem; line-height:1.35; box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#tip small{display:block; font-family:var(--f-mono); font-size:.7rem; color:var(--ink-2); margin-top:3px}
+ol.method{margin:0; padding-left:20px; display:grid; gap:6px; color:var(--ink-2); max-width:80ch; font-size:.95rem}
+code{font-family:var(--f-mono); font-size:.85em; background:var(--wash); padding:1px 5px; border-radius:3px; overflow-wrap:anywhere}
+footer{font-family:var(--f-mono); font-size:.72rem; color:var(--muted)}
+@media (max-width:640px){.bar{position:static}.count{margin-left:0; width:100%}html{scroll-padding-top:12px}}
+@media print{
+  :root,:root[data-theme="dark"],:root[data-theme="light"]{color-scheme:light; --paper:#fff; --sheet:#fff; --ink:#000; --ink-2:#222; --muted:#444; --rule:#bbb; --grid:#fff; --wash:#f4f4f4}
+  .bar,.toc,#theme,#tip,.noprint{display:none!important}
+  .sheet,.card{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="wrap mast">
+  <div class="row">
+    <span class="eyebrow" id="eyebrow"></span>
+    <div class="row"><span class="stamp" id="stamp"></span><button class="btn" id="theme" type="button"></button></div>
+  </div>
+  <h1>Breach and Breakout Atlas</h1>
+  <p class="lede" id="lede"></p>
+  <p class="small" id="scopeline"></p>
+</header>
+
+<div class="bar" role="region" aria-label="Filters">
+  <div class="wrap">
+    <div id="chips" style="display:contents"></div>
+    <select id="f-state" aria-label="State or country"></select>
+    <select id="f-type" aria-label="Incident type"></select>
+    <input type="search" id="f-q" placeholder="Search name, model, group" aria-label="Search records">
+    <button class="btn" id="f-claims" type="button" aria-pressed="false">Show unconfirmed claims</button>
+    <button class="btn" id="f-reset" type="button">Reset</button>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+</div>
+
+<main class="wrap">
+  <section aria-label="Summary" class="tiles" id="tiles"></section>
+  <section aria-label="Reading notes" class="finds" id="finds"></section>
+  <nav class="toc" aria-label="Sections">
+    <a href="#s-time">Timeline</a><a href="#s-ai">AI containment</a><a href="#s-map">Map and types</a><a href="#s-il">Illinois</a><a href="#s-size">Stated impact</a><a href="#s-all">Collection</a><a href="#s-method">Method and updates</a>
+  </nav>
+
+  <section class="sheet" id="s-time" aria-labelledby="h-time">
+    <div class="head"><span class="eyebrow">Sheet 1 · Chronology</span><h2 id="h-time">When each incident was confirmed</h2>
+      <p class="sub">One dot per record, placed on the date it was first publicly confirmed, which is often weeks or months after the event. Select a dot for dates, limits and sources. Dot density shows what this collection gathered, so it should not be read as a trend in attacks.</p></div>
+    <div class="legend" id="time-legend"></div>
+    <div class="scrollx" id="timeline"></div>
+  </section>
+
+  <section class="sheet" id="s-ai" aria-labelledby="h-ai">
+    <div class="head"><span class="eyebrow">Sheet 2 · AI systems and boundaries</span><h2 id="h-ai">"Escaped the sandbox" covers different events</h2>
+      <p class="sub">The same headline gets used for a test that asked a model to break out, a test environment left open by mistake, an agent that overstepped access it was given, a model that broke containment on its own, and people using AI to attack. Each case below sits in one column. Where a source did not settle the category, the record says so.</p></div>
+    <div class="scrollx"><div class="rail" id="rail"></div></div>
+    <p class="small" id="ai-note"></p>
+  </section>
+
+  <section class="sheet" id="s-map" aria-labelledby="h-map">
+    <div class="head"><span class="eyebrow">Sheet 3 · Where and how</span><h2 id="h-map">Education incidents by state and type</h2>
+      <p class="sub">Counts of education records matching the filters. A blank square means this collection holds no record for that state, not that nothing happened there. Select a square or a cell to filter every sheet.</p></div>
+    <div class="two">
+      <div style="display:grid;gap:10px;min-width:0">
+        <div class="map" id="map"></div>
+        <div class="legend" id="map-legend"></div>
+        <p class="small" id="map-other"></p>
+      </div>
+      <div class="scrollx" id="heat"></div>
+    </div>
+  </section>
+
+  <section class="sheet" id="s-il" aria-labelledby="h-il">
+    <div class="head"><span class="eyebrow">Sheet 4 · Close to home</span><h2 id="h-il">Illinois schools, colleges and education bodies</h2></div>
+    <div class="cards" id="il"></div>
+  </section>
+
+  <section class="sheet" id="s-size" aria-labelledby="h-size">
+    <div class="head"><span class="eyebrow">Sheet 5 · Stated impact</span><h2 id="h-size">People affected, where an organization or filing says</h2>
+      <p class="sub">Most notices give no number, and those are left out here. Counts can include staff, families, applicants and former students, and later filings can revise them. They are not summed. Attacker claims never appear.</p></div>
+    <div class="bars" id="size"></div>
+  </section>
+
+  <section class="sheet" id="s-all" aria-labelledby="h-all">
+    <div class="head"><span class="eyebrow">Sheet 6 · Collection</span><h2 id="h-all">Every record</h2></div>
+    <div class="row noprint">
+      <div class="row"><button class="btn" id="v-cards" type="button" aria-pressed="true">Cards</button><button class="btn" id="v-table" type="button" aria-pressed="false">Table</button></div>
+      <button class="btn" id="csv" type="button">Download filtered CSV</button>
+    </div>
+    <div id="collection"></div>
+    <button class="btn noprint" id="more" type="button" hidden></button>
+  </section>
+
+  <section class="sheet" id="s-method" aria-labelledby="h-method">
+    <div class="head"><span class="eyebrow">Sheet 7 · Method</span><h2 id="h-method">How to read and update this atlas</h2></div>
+    <ol class="method" id="method"></ol>
+    <p class="small" id="mix"></p>
+    <h3>Revision history</h3>
+    <div class="scrollx"><table id="log"></table></div>
+  </section>
+
+  <footer id="foot"></footer>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-title"><div class="dlg" id="dlg-body"></div></dialog>
+<div id="tip" hidden></div>
+
+<script type="application/json" id="atlas-data">__ATLAS_DATA__</script>
+<script>
+(function(){
+"use strict";
+const ATLAS = JSON.parse(document.getElementById("atlas-data").textContent);
+const META = ATLAS.meta, ALL = ATLAS.records;
+const $ = id => document.getElementById(id);
+
+const GROUPS = {
+  k12:  {label:"K-12", color:"var(--k12)"},
+  he:   {label:"Higher education", color:"var(--he)"},
+  vend: {label:"Ed vendors and agencies", color:"var(--vend)"},
+  ai:   {label:"AI containment and misuse", color:"var(--ai)"},
+  ctx:  {label:"Wider context", color:"var(--ctx)"}
+};
+const EDU = ["k12","he","vend"];
+const TYPES = {"ransomware":"Ransomware","data-theft":"Data theft","extortion":"Extortion","network-intrusion":"Network intrusion","account-compromise":"Account compromise","payment-fraud":"Payment fraud","insider":"Insider","disruption":"Disruption"};
+const AI = [
+  {key:"requested-escape", label:"Asked to escape", def:"A controlled test told the model to try to get out. Shows capability under instruction, not a model deciding to leave."},
+  {key:"misconfigured-access", label:"Door left open", def:"The test was meant to be closed or simulated, but a setup error gave a path to real systems and the model used it."},
+  {key:"scope-violation", label:"Overstepped access", def:"The agent had network or system access by design and then did things outside what it was authorized to do."},
+  {key:"unprompted-escape", label:"Broke containment", def:"Without being asked to leave, the model got past a boundary that was meant to hold."},
+  {key:"ai-enabled-attack", label:"People using AI to attack", def:"Human operators used AI models or agents to carry out a real intrusion. No sandbox escape is involved."}
+];
+const CONFIRMERS = {"organization":"Affected organization","vendor":"Vendor","regulator":"Regulator","law-enforcement":"Law enforcement","lab":"AI lab","evaluator":"Evaluator"};
+const STATES = {AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"District of Columbia",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming",PR:"Puerto Rico"};
+const TILES = {AK:[0,0],ME:[11,0],VT:[10,1],NH:[11,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],IL:[6,2],WI:[7,2],MI:[8,2],NY:[9,2],RI:[10,2],MA:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IN:[6,3],OH:[7,3],PA:[8,3],NJ:[9,3],CT:[10,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
+
+const groupOf = r => r.track==="ai" ? "ai" : r.track==="context" ? "ctx" : r.sector==="k12" ? "k12" : r.sector==="higher-ed" ? "he" : "vend";
+const kindOf = r => r.track==="ai" ? (AI.find(a=>a.key===r.ai_category)||{}).label : TYPES[r.type];
+const fmtDate = d => d ? new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"}) : "Not stated";
+const fmtNum = n => n.toLocaleString("en-US");
+const placeOf = r => [r.state ? (STATES[r.state]||r.state) : null, r.country && r.country!=="US" ? countryName(r.country) : (r.state?null:r.country==="US"?"United States":null)].filter(Boolean).join(", ");
+function countryName(c){ if(c==="Multiple") return "Multiple countries"; try{ return new Intl.DisplayNames(["en"],{type:"region"}).of(c) }catch(e){ return c } }
+
+/* DOM helpers: all record text goes in as text nodes. */
+function h(tag, attrs, ...kids){
+  const el = document.createElement(tag);
+  for(const [k,v] of Object.entries(attrs||{})){
+    if(v==null||v===false) continue;
+    if(k==="on") for(const [ev,fn] of Object.entries(v)) el.addEventListener(ev,fn);
+    else if(k==="vars") for(const [p,val] of Object.entries(v)) el.style.setProperty(p,val);
+    else el.setAttribute(k, v===true?"":v);
+  }
+  el.append(...kids.flat().filter(k=>k!=null&&k!==false));
+  return el;
+}
+function s(tag, attrs, ...kids){
+  const el = document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [k,v] of Object.entries(attrs||{})) el.setAttribute(k,v);
+  el.append(...kids);
+  return el;
+}
+const fill = (id,...kids) => $(id).replaceChildren(...kids.flat().filter(Boolean));
+const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : "#";
+
+/* state */
+const blank = () => ({groups:new Set(Object.keys(GROUPS)), place:"", type:"", q:"", claims:false});
+let F = blank(), view = "cards", shown = 48;
+
+function matches(r, ignoreClaims){
+  if(!ignoreClaims && !F.claims && r.status==="claimed") return false;
+  if(!F.groups.has(groupOf(r))) return false;
+  if(F.place){ if(F.place.startsWith("s:")){ if(r.state!==F.place.slice(2)) return false } else if(r.country!==F.place.slice(2)) return false }
+  if(F.type && r.type!==F.type) return false;
+  if(F.q){
+    const hay = [r.organization,r.title,r.summary,r.models,r.actor,r.state&&STATES[r.state],kindOf(r)].flat().filter(Boolean).join(" ").toLowerCase();
+    if(!F.q.toLowerCase().split(/\s+/).every(w=>hay.includes(w))) return false;
+  }
+  return true;
+}
+
+/* tooltip */
+const tip = $("tip");
+function showTip(ev, r){
+  tip.replaceChildren(h("strong",null,r.organization), h("div",null,r.title), h("small",null,`${fmtDate(r.disclosed)} · ${kindOf(r)}${r.status==="claimed"?" · unconfirmed claim":""}`));
+  tip.hidden = false;
+  const box = ev.target.getBoundingClientRect();
+  const x = Math.min(box.left+14, innerWidth-tip.offsetWidth-8), y = box.top-tip.offsetHeight-8;
+  tip.style.transform = `translate(${Math.max(8,x)}px,${y<8?box.bottom+8:y}px)`;
+}
+const hideTip = () => { tip.hidden = true };
+addEventListener("scroll", hideTip, {passive:true, capture:true});
+
+/* detail */
+function openRecord(r){
+  hideTip();
+  const g = GROUPS[groupOf(r)];
+  const rows = [];
+  const add = (k,v) => { if(v!=null && v!=="" && !(Array.isArray(v)&&!v.length)) rows.push(h("dt",null,k), h("dd",null,Array.isArray(v)?v.join(", "):v)) };
+  add("Status", r.status==="confirmed" ? `Confirmed. Basis: ${CONFIRMERS[r.confirmed_by]||r.confirmed_by}` : "Unconfirmed claim. Excluded from confirmed counts");
+  add("Category", kindOf(r));
+  if(r.access_stated===false) add("Access", "Not established in the sources read: an incident is described, but not that anyone got into systems or data");
+  if(r.aggregate) add("Record type", "Summary of several incidents; not counted as a single case");
+  add("Occurred", r.occurred);
+  add(r.status==="confirmed"?"First confirmed":"First claimed", fmtDate(r.disclosed));
+  add("Place", placeOf(r));
+  add("Models", r.models);
+  add("What it reached", r.what_it_reached);
+  add("Detected by", r.detected_by);
+  add("Actor", r.actor);
+  add("Data involved", r.data_involved);
+  if(r.people_affected!=null) add("People affected", `${fmtNum(r.people_affected)}. ${r.people_affected_note||""}`);
+  else add("People affected", r.people_affected_note);
+  add("Record checked", fmtDate(r.checked));
+  const link = h("button",{class:"btn",type:"button",on:{click:e=>{
+    const url = location.href.split("#")[0]+"#r="+r.id;
+    const done = ok => { e.target.textContent = ok?"Link copied":url };
+    navigator.clipboard ? navigator.clipboard.writeText(url).then(()=>done(true),()=>done(false)) : done(false);
+  }}},"Copy link to record");
+  fill("dlg-body",
+    h("div",{class:"row"}, h("span",{class:"legend"},h("span",null,h("i",{class:"dot",vars:{"--c":g.color}}),g.label)), h("button",{class:"btn",type:"button",on:{click:()=>$("dlg").close()}},"Close")),
+    h("div",{class:"head"}, h("h2",{id:"dlg-title"},r.organization), h("h3",null,r.title)),
+    h("p",null,r.summary),
+    h("p",{class:"limit"},h("strong",null,"Limits. "),r.limits),
+    h("dl",null,rows),
+    r.lesson ? h("p",{class:"small"},h("strong",null,"Compiler's reading. "),r.lesson) : null,
+    h("h3",null,"Sources"),
+    h("ul",null,(r.sources||[]).map(src=>h("li",null,
+      h("a",{href:safeUrl(src.url),target:"_blank",rel:"noopener noreferrer"},src.title),
+      h("div",{class:"small"},[src.publisher, src.date?fmtDate(src.date):null, src.kind==="primary"?"primary source":"press report", src.read?"opened by compiler":"not opened by compiler"].filter(Boolean).join(" · "))))),
+    h("div",{class:"row"},link));
+  if(!$("dlg").open) $("dlg").showModal();
+  $("dlg").scrollTop = 0;
+}
+$("dlg").addEventListener("click", e => { if(e.target===$("dlg")) $("dlg").close() });
+
+/* tiles */
+function renderTiles(list){
+  const ok = list.filter(r=>r.status==="confirmed");
+  const n = fn => ok.filter(r=>!r.aggregate&&fn(r)).length;
+  const tile = (label,value,sub,color) => h("div",{class:"tile",vars:color?{"--c":color}:null}, h("span",{class:"l"},label), h("span",{class:"v"},fmtNum(value)), h("span",{class:"s"},sub));
+  const edu = ok.filter(r=>r.track==="education");
+  const states = new Set(edu.map(r=>r.state).filter(Boolean));
+  fill("tiles",
+    tile("K-12", n(r=>groupOf(r)==="k12"), "confirmed records", GROUPS.k12.color),
+    tile("Higher education", n(r=>groupOf(r)==="he"), "confirmed records", GROUPS.he.color),
+    tile("Ed vendors and agencies", n(r=>groupOf(r)==="vend"), "confirmed records", GROUPS.vend.color),
+    tile("Illinois education", edu.filter(r=>r.state==="IL").length, `of ${edu.length} education records; ${states.size} states or territories`),
+    tile("AI cases", n(r=>r.track==="ai"&&r.ai_category!=="ai-enabled-attack"), "individual cases; summaries not counted", GROUPS.ai.color),
+    tile("AI-enabled attacks", n(r=>r.ai_category==="ai-enabled-attack"), "people using AI against real targets", GROUPS.ai.color),
+    tile("Wider context", n(r=>r.track==="context"), "major events outside education", GROUPS.ctx.color));
+}
+
+/* timeline */
+function renderTimeline(list){
+  const host = $("timeline");
+  const lanes = Object.keys(GROUPS).filter(k=>F.groups.has(k));
+  fill("time-legend", h("span",null,h("i",{class:"dot",vars:{"--c":"var(--ink-2)"}}),"Confirmed"), F.claims?h("span",null,h("i",{class:"dot hollow",vars:{"--c":"var(--ink-2)"}}),"Unconfirmed claim"):null);
+  if(!list.length){ host.replaceChildren(h("p",{class:"empty"},"No records match these filters.")); return }
+  const W = Math.max(760, host.clientWidth||760), L = 178, R = 14, R0 = 5.5, D = 13;
+  const t = d => Date.parse(d+"T12:00:00Z");
+  const t0 = t("2026-01-01"), end = new Date(t(META.asOf));
+  const t1 = Math.max(Date.UTC(end.getUTCFullYear(), end.getUTCMonth()+1, 1), t(META.asOf));
+  const x = d => L + (t(d)-t0)/(t1-t0)*(W-L-R);
+  let y = 8; const dots = [], deco = [];
+  for(const key of lanes){
+    const rows = list.filter(r=>groupOf(r)===key).sort((a,b)=>a.disclosed.localeCompare(b.disclosed));
+    const placed = []; let top = 0;
+    for(const r of rows){
+      const px = x(r.disclosed); let level = 0;
+      while(placed.some(p=>p.level===level && Math.abs(p.px-px)<D)) level++;
+      placed.push({r,px,level}); top = Math.max(top,level);
+    }
+    const height = Math.max(46,(top+1)*D+18), base = y+height-12;
+    deco.push(s("line",{x1:0,x2:W,y1:y+height,y2:y+height,stroke:"var(--rule)"}));
+    const lab = s("text",{x:0,y:base+1,class:"lane"}, GROUPS[key].label.replace("Ed vendors and agencies","Vendors, agencies").replace("AI containment and misuse","AI cases"));
+    const num = s("text",{x:L-14,y:base+1,"text-anchor":"end"}, String(rows.length));
+    deco.push(lab,num);
+    for(const p of placed){
+      const claimed = p.r.status==="claimed", color = GROUPS[key].color;
+      const c = s("circle",{cx:p.px.toFixed(1),cy:base-3-p.level*D,r:R0,class:"pt",tabindex:"0",role:"button",
+        "aria-label":`${p.r.organization}: ${p.r.title}, ${fmtDate(p.r.disclosed)}${claimed?", unconfirmed claim":""}`,
+        fill:claimed?"var(--sheet)":color, stroke:claimed?color:"var(--sheet)","stroke-width":claimed?2:1});
+      if(claimed) c.setAttribute("stroke-dasharray","3 2");
+      c.addEventListener("click",()=>openRecord(p.r));
+      c.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openRecord(p.r) } });
+      c.addEventListener("pointerenter",e=>showTip(e,p.r)); c.addEventListener("focus",e=>showTip(e,p.r));
+      c.addEventListener("pointerleave",hideTip); c.addEventListener("blur",hideTip);
+      dots.push(c);
+    }
+    y += height;
+  }
+  const months = [];
+  for(let m=0;m<12;m++){
+    const iso = `2026-${String(m+1).padStart(2,"0")}-01`;
+    if(t(iso)>=t1) break;
+    months.push(s("line",{x1:x(iso),x2:x(iso),y1:4,y2:y,stroke:"var(--grid)"}));
+    months.push(s("text",{x:x(iso)+4,y:y+15},new Date(t(iso)).toLocaleDateString("en-US",{month:"short",timeZone:"UTC"})));
+  }
+  const asof = x(META.asOf);
+  months.push(s("line",{x1:asof,x2:asof,y1:4,y2:y,stroke:"var(--muted)","stroke-dasharray":"4 3"}));
+  host.replaceChildren(s("svg",{viewBox:`0 0 ${W} ${y+22}`,width:W,height:y+22,role:"group","aria-label":"Timeline of records by confirmation date"},...months,...deco,...dots));
+}
+
+/* AI schematic */
+function glyph(key){
+  const ink="var(--ink-2)", ai="var(--ai)";
+  const box = s("path",{d:"M14 14H112V86H14Z",fill:"none",stroke:ink,"stroke-width":2});
+  const gap = s("path",{d:"M112 38V14H14V86H112V62",fill:"none",stroke:ink,"stroke-width":2});
+  const agent = cx => s("circle",{cx,cy:50,r:9,fill:ai});
+  const target = s("rect",{x:156,y:34,width:30,height:32,fill:"none",stroke:ink,"stroke-width":2});
+  const arrow = (d,dash) => s("path",{d,fill:"none",stroke:ai,"stroke-width":2.5,...(dash?{"stroke-dasharray":"5 4"}:{})});
+  const head = (x,y) => s("path",{d:`M${x-8} ${y-6}L${x} ${y}L${x-8} ${y+6}`,fill:"none",stroke:ai,"stroke-width":2.5});
+  let parts;
+  if(key==="requested-escape") parts=[box,agent(50),arrow("M62 50H146",true),head(150,50),target,s("path",{d:"M30 4H70L50 24Z",fill:"none",stroke:ink,"stroke-width":1.5})];
+  else if(key==="misconfigured-access") parts=[gap,agent(50),arrow("M62 50H146"),head(150,50),target];
+  else if(key==="scope-violation") parts=[gap,agent(50),s("path",{d:"M112 50H134",stroke:ink,"stroke-width":2}),s("path",{d:"M134 18V82",stroke:ink,"stroke-width":2,"stroke-dasharray":"4 4"}),arrow("M62 50H146"),head(150,50),target];
+  else if(key==="unprompted-escape") parts=[box,agent(50),arrow("M62 50H146"),head(150,50),s("path",{d:"M106 34L120 42L106 50L120 58L106 66",fill:"none",stroke:"var(--ink)","stroke-width":2}),target];
+  else parts=[s("circle",{cx:30,cy:34,r:9,fill:"none",stroke:ink,"stroke-width":2}),s("path",{d:"M16 70c0-30 28-30 28 0",fill:"none",stroke:ink,"stroke-width":2}),agent(90),s("path",{d:"M50 50H78",stroke:ink,"stroke-width":2}),arrow("M102 50H146"),head(150,50),target];
+  return s("svg",{viewBox:"0 0 200 96","aria-hidden":"true"},...parts);
+}
+function renderAI(list){
+  const ai = list.filter(r=>r.track==="ai");
+  fill("rail", AI.map(cat=>{
+    const rows = ai.filter(r=>r.ai_category===cat.key).sort((a,b)=>a.disclosed.localeCompare(b.disclosed));
+    const single = rows.filter(r=>!r.aggregate).length, sums = rows.length-single;
+    return h("div",{class:"col"}, h("h3",null,cat.label), glyph(cat.key), h("p",{class:"def"},cat.def),
+      h("div",null,h("span",{class:"n"},String(single))," ",h("span",{class:"small"},(single===1?"case":"cases")+(sums?` + ${sums} summar${sums===1?"y":"ies"}`:""))),
+      h("div",{class:"stack-cases",tabindex:rows.length>4?"0":null,role:"group","aria-label":cat.label+" cases"},rows.map(r=>h("button",{class:"case"+(r.status==="claimed"?" claimed":""),type:"button",on:{click:()=>openRecord(r)}},
+        h("span",null,fmtDate(r.disclosed)+(r.status==="claimed"?" · unconfirmed":"")+(r.aggregate?" · summary of several":"")), h("b",null,r.title),
+        h("span",null,[r.organization,[].concat(r.models||[]).join(", ")].filter(Boolean).join(" · "))))));
+  }));
+  $("ai-note").textContent = ai.length ? "Small schematics: the box is the intended boundary, the circle is the model, the square is a system outside the test." :
+    "No AI records match these filters. A state or incident-type filter excludes most AI cases.";
+}
+
+/* map + heat */
+const bucket = (n,max) => !n ? 0 : max<=4 ? n : Math.min(4, Math.ceil(n/max*4));
+function setFilter(patch){ Object.assign(F,patch); syncControls(); shown=48; render() }
+function renderMap(){
+  const base = ALL.filter(r=>r.track==="education");
+  const saved = F.place; F.place=""; const rows = base.filter(r=>matches(r)); F.place = saved;
+  const by = {}; rows.forEach(r=>{ if(r.state) by[r.state]=(by[r.state]||0)+1 });
+  const max = Math.max(0,...Object.values(by));
+  fill("map", Object.entries(TILES).map(([code,[c,row]])=>{
+    const n = by[code]||0, key="s:"+code;
+    const el = h("button",{class:"st"+(code==="IL"?" home":""),type:"button",title:`${STATES[code]}: ${n} education record${n===1?"":"s"}`,"aria-label":`${STATES[code]}: ${n} records`,
+      "data-q":n?bucket(n,max):null,"aria-pressed":saved===key?"true":"false",disabled:!n&&saved!==key,
+      on:{click:()=>setFilter({place:F.place===key?"":key})}}, code, n?h("b",null,String(n)):null);
+    el.style.gridColumn=c+1; el.style.gridRow=row+1; return el;
+  }));
+  const steps = [];
+  for(let q=1;q<=4;q++){
+    const members=[]; for(let n=1;n<=max;n++) if(bucket(n,max)===q) members.push(n);
+    if(members.length) steps.push(h("span",null,h("i",{vars:{display:"inline-block",width:"12px",height:"12px","border-radius":"2px",background:`var(--q${q})`}}), members.length>1?`${members[0]}–${members.at(-1)}`:String(members[0])));
+  }
+  fill("map-legend", h("span",null,"Records per state:"), steps);
+  const abroad = {}; rows.filter(r=>r.country!=="US").forEach(r=>abroad[r.country]=(abroad[r.country]||0)+1);
+  const noState = rows.filter(r=>r.country==="US"&&!r.state).length;
+  const parts = Object.entries(abroad).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`${countryName(c)} ${n}`);
+  $("map-other").textContent = [parts.length?"Outside the US: "+parts.join(", ")+".":"", noState?`${noState} US record${noState===1?"":"s"} without a single state.`:""].join(" ");
+}
+function renderHeat(){
+  const cols = [...EDU].filter(k=>F.groups.has(k));
+  const st = F.type, sg = F.groups; F.type=""; F.groups = new Set(Object.keys(GROUPS));
+  const rows = ALL.filter(r=>r.track==="education"&&matches(r));
+  F.type = st; F.groups = sg;
+  const count = (ty,g) => rows.filter(r=>r.type===ty&&groupOf(r)===g).length;
+  const max = Math.max(0,...Object.keys(TYPES).flatMap(ty=>cols.map(g=>count(ty,g))));
+  const short = {k12:"K-12",he:"Higher ed",vend:"Vendors"};
+  $("heat").replaceChildren(cols.length ? h("table",{class:"heat",vars:{"min-width":"360px"}},
+    h("caption",{class:"small",vars:{"text-align":"left"}},"Incident type by sector"),
+    h("thead",null,h("tr",null,h("th",{scope:"col"},"Type"),cols.map(g=>h("th",{scope:"col"},short[g])))),
+    h("tbody",null,Object.entries(TYPES).map(([ty,label])=>h("tr",null,h("th",{scope:"row"},label),
+      cols.map(g=>{ const n=count(ty,g); return h("td",null,h("button",{type:"button",disabled:!n,"data-q":n?bucket(n,max):null,"aria-label":`${label}, ${short[g]}: ${n}`,
+        on:{click:()=>setFilter({type:ty,groups:new Set([g])})}},String(n))) })))))
+    : h("p",{class:"empty"},"Turn on an education sector to see types."));
+}
+
+function cardFor(r){
+  const g = GROUPS[groupOf(r)];
+  return h("button",{class:"card"+(r.status==="claimed"?" claimed":""),type:"button",vars:{"--c":g.color},on:{click:()=>openRecord(r)}},
+    h("span",{class:"k"},h("span",null,g.label),h("span",null,fmtDate(r.disclosed))),
+    h("span",{class:"org"},r.organization),
+    h("span",{class:"t"},r.title),
+    h("span",{class:"pills"},
+      r.status==="claimed"?h("span",{class:"pill warn"},"Unconfirmed claim"):null,
+      r.access_stated===false?h("span",{class:"pill warn"},"Access not established"):null,
+      r.aggregate?h("span",{class:"pill"},"Summary of several"):null,
+      h("span",{class:"pill"},kindOf(r)),
+      placeOf(r)&&r.track!=="ai"?h("span",{class:"pill"},placeOf(r)):null,
+      r.people_affected!=null?h("span",{class:"pill"},fmtNum(r.people_affected)+" people"):null));
+}
+function renderIllinois(list){
+  const rows = list.filter(r=>r.state==="IL"&&r.track==="education");
+  fill("il", rows.length?rows.map(cardFor):h("p",{class:"empty"},"No Illinois education records match these filters."));
+}
+function renderSize(list){
+  const rows = list.filter(r=>r.track==="education"&&r.people_affected!=null&&r.status==="confirmed").sort((a,b)=>b.people_affected-a.people_affected).slice(0,15);
+  const max = rows.length?rows[0].people_affected:1;
+  fill("size", rows.length?rows.map(r=>h("button",{class:"barrow",type:"button",vars:{"--c":GROUPS[groupOf(r)].color},title:r.people_affected_note||"",on:{click:()=>openRecord(r)}},
+    h("span",{class:"bn"},r.organization), h("span",{class:"tr"},h("i",{vars:{width:(r.people_affected/max*100).toFixed(2)+"%"}})), h("span",{class:"nv"},fmtNum(r.people_affected))))
+    : h("p",{class:"empty"},"No matching education record states a number."),
+    rows.length?h("div",{class:"legend"},EDU.map(k=>h("span",null,h("i",{class:"dot",vars:{"--c":GROUPS[k].color}}),GROUPS[k].label))):null);
+}
+function renderCollection(list){
+  const host = $("collection"), more = $("more");
+  if(!list.length){ host.replaceChildren(h("p",{class:"empty"},"No records match these filters.")); more.hidden=true; return }
+  const part = list.slice(0,shown);
+  if(view==="cards") host.replaceChildren(h("div",{class:"cards"},part.map(cardFor)));
+  else host.replaceChildren(h("div",{class:"scrollx"},h("table",{class:"list"},
+    h("thead",null,h("tr",null,["Confirmed or claimed","Organization","What happened","Category","Place","People","Status"].map(c=>h("th",{scope:"col"},c)))),
+    h("tbody",null,part.map(r=>h("tr",null,h("td",null,fmtDate(r.disclosed)),h("td",null,h("button",{type:"button",on:{click:()=>openRecord(r)}},r.organization)),h("td",null,r.title),h("td",null,kindOf(r)),h("td",null,placeOf(r)),h("td",null,r.people_affected!=null?fmtNum(r.people_affected):""),h("td",null,r.status)))))));
+  more.hidden = list.length<=shown;
+  more.textContent = `Show ${Math.min(48,list.length-shown)} more of ${list.length-shown}`;
+}
+
+function downloadCsv(){
+  const cols = ["id","group","organization","title","status","confirmed_by","category","disclosed","occurred","state","country","people_affected","people_affected_note","summary","limits","sources"];
+  const cell = v => { let x = v==null?"":String(v); if(/^[=+\-@\t\r]/.test(x)) x="'"+x; return '"'+x.replace(/"/g,'""')+'"' };
+  const lines = [cols.join(",")].concat(ALL.filter(r=>matches(r)).map(r=>cols.map(c=>cell(
+    c==="group"?GROUPS[groupOf(r)].label : c==="category"?kindOf(r) : c==="sources"?(r.sources||[]).map(x=>x.url).join(" ") : r[c])).join(",")));
+  const a = h("a",{href:URL.createObjectURL(new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv"})),download:`breach-breakout-atlas-${META.asOf}.csv`});
+  document.body.append(a); a.click(); a.remove();
+}
+
+/* static parts */
+function setup(){
+  $("eyebrow").textContent = META.eyebrow;
+  $("stamp").textContent = `Reviewed through ${fmtDate(META.asOf)} · revision ${META.revision}`;
+  $("lede").textContent = META.lede;
+  $("scopeline").textContent = META.scope;
+  fill("finds",(META.findings||[]).map(f=>h("article",{class:"find"},h("h3",null,f.title),h("p",null,f.text),
+    h("div",{class:"pills"},(f.records||[]).map(id=>{ const r=ALL.find(x=>x.id===id); return r?h("button",{class:"chip",type:"button",on:{click:()=>openRecord(r)}},r.organization):null })))));
+  fill("chips",Object.entries(GROUPS).map(([k,g])=>h("button",{class:"chip",type:"button",id:"g-"+k,"aria-pressed":"true",on:{click:()=>{
+    if(F.groups.size===Object.keys(GROUPS).length) F.groups=new Set([k]);
+    else { F.groups.has(k)?F.groups.delete(k):F.groups.add(k); if(!F.groups.size) F.groups=new Set(Object.keys(GROUPS)) }
+    setFilter({});
+  }}},h("i",{class:"dot",vars:{"--c":g.color}}),g.label)));
+  const states = [...new Set(ALL.map(r=>r.state).filter(Boolean))].sort((a,b)=>(STATES[a]||a).localeCompare(STATES[b]||b));
+  const countries = [...new Set(ALL.map(r=>r.country).filter(Boolean))].sort((a,b)=>countryName(a).localeCompare(countryName(b)));
+  fill("f-state", h("option",{value:""},"All places"),
+    h("optgroup",{label:"US states"},states.map(c=>h("option",{value:"s:"+c},STATES[c]||c))),
+    h("optgroup",{label:"Countries"},countries.map(c=>h("option",{value:"c:"+c},countryName(c)))));
+  fill("f-type", h("option",{value:""},"All incident types"), Object.entries(TYPES).map(([k,v])=>h("option",{value:k},v)));
+  $("f-state").addEventListener("change",e=>setFilter({place:e.target.value}));
+  $("f-type").addEventListener("change",e=>setFilter({type:e.target.value}));
+  $("f-q").addEventListener("input",e=>{ F.q=e.target.value.trim(); shown=48; render() });
+  $("f-claims").addEventListener("click",()=>setFilter({claims:!F.claims}));
+  $("f-reset").addEventListener("click",()=>{ F=blank(); $("f-q").value=""; setFilter({}) });
+  for(const v of ["cards","table"]) $("v-"+v).addEventListener("click",()=>{ view=v; $("v-cards").setAttribute("aria-pressed",v==="cards"); $("v-table").setAttribute("aria-pressed",v==="table"); renderCollection(ALL.filter(r=>matches(r))) });
+  $("more").addEventListener("click",()=>{ shown+=48; renderCollection(ALL.filter(r=>matches(r))) });
+  $("csv").addEventListener("click",downloadCsv);
+  fill("method",(META.method||[]).map(m=>h("li",null,m)));
+  const src = ALL.flatMap(r=>r.sources||[]);
+  const noPrimary = ALL.filter(r=>r.status==="confirmed"&&!(r.sources||[]).some(x=>x.kind==="primary"&&x.read)).length;
+  $("mix").textContent = `Source mix: ${src.length} citations, ${src.filter(x=>x.kind==="primary").length} primary and ${src.filter(x=>x.kind==="press").length} press; ${src.filter(x=>x.read).length} opened by the compiler. ${noPrimary} of ${ALL.filter(r=>r.status==="confirmed").length} confirmed records rest on press reporting of a statement, with no primary page opened.`;
+  fill("log", h("thead",null,h("tr",null,["Revision","Date","What changed"].map(c=>h("th",null,c)))),
+    h("tbody",null,(META.changelog||[]).map(c=>h("tr",null,h("td",null,String(c.revision)),h("td",null,fmtDate(c.date)),h("td",null,c.note)))));
+  fill("foot", "Breach and Breakout Atlas · ", META.footer, (META.links||[]).map(l=>[" · ",h("a",{href:safeUrl(l.url)},l.label)]));
+  const label = () => { $("theme").textContent = document.documentElement.getAttribute("data-theme")==="light"?"Dark mode":"Light mode" };
+  $("theme").addEventListener("click",()=>{ const next=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light"; document.documentElement.setAttribute("data-theme",next); try{localStorage.setItem("bba-theme",next)}catch(e){} label() });
+  label();
+}
+function syncControls(){
+  for(const k in GROUPS) $("g-"+k).setAttribute("aria-pressed",F.groups.has(k));
+  $("f-state").value=F.place; $("f-type").value=F.type;
+  $("f-claims").setAttribute("aria-pressed",F.claims);
+}
+function render(){
+  const list = ALL.filter(r=>matches(r));
+  const claimed = ALL.filter(r=>r.status==="claimed"&&matches(r,true)).length;
+  $("count").textContent = `${list.length} of ${ALL.length} records` + (!F.claims&&claimed?` · ${claimed} unconfirmed hidden`:"");
+  renderTiles(list); renderTimeline(list); renderAI(list); renderMap(); renderHeat(); renderIllinois(list); renderSize(list); renderCollection(list);
+}
+function fromHash(){ const m = location.hash.match(/^#r=([\w-]+)/); if(m){ const r=ALL.find(x=>x.id===m[1]); if(r) openRecord(r) } }
+setup(); render(); fromHash();
+addEventListener("hashchange",fromHash);
+let w = innerWidth, timer; addEventListener("resize",()=>{ if(innerWidth===w) return; w=innerWidth; clearTimeout(timer); timer=setTimeout(()=>renderTimeline(ALL.filter(r=>matches(r))),150) });
+})();
+</script>
+</body>
+</html>

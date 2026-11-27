@@ -1,0 +1,1517 @@
+[
+ {
+  "id": "tu-wien-2026-01",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "TU Wien",
+  "title": "Attacker gains access to TU Wien administrator accounts",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "account-compromise",
+  "disclosed": "2026-01-30",
+  "occurred": "On or before January 21, 2026; detected January 23",
+  "occurred_start": "2026-01-21",
+  "country": "AT",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names and usernames",
+   "email addresses",
+   "password hashes",
+   "staff job and work contact details"
+  ],
+  "summary": "An attacker gained unauthorized access to administrative Active Directory accounts. The university reset all central staff and student passwords on January 30.",
+  "limits": "The investigation found no indication of large-scale data access but could not rule it out. No actor was named. The disclosure date is the earliest dated entry on the notice page.",
+  "lesson": "Compiler's reading: Administrator accounts in the directory service need separate, strongly authenticated access and monitoring.",
+  "sources": [
+   {
+    "url": "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security/security-incident-jaenner-2026",
+    "publisher": "TU Wien",
+    "title": "Security Incident - January 2026",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "sapienza-rome-2026-02",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Sapienza University of Rome",
+  "title": "Ransomware knocks Sapienza University systems offline",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-02-05",
+  "occurred": "Attack of February 1, 2026",
+  "occurred_start": "2026-02-01",
+  "country": "IT",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Femwar02 (reported by Corriere della Sera, as cited by BleepingComputer; not confirmed by the university)",
+  "data_involved": [
+   "personal and contact data (potentially)",
+   "login and identification data",
+   "payment data",
+   "identity documents",
+   "health and criminal-record data (potentially)"
+  ],
+  "summary": "Sapienza's closing notice describes a ransomware incident from unauthorized access that compromised about 400 servers, encrypted data and interrupted key services, including institutional portals and the student platform.",
+  "limits": "The university reported no evidence that certain sensitive data categories were taken and published. The disclosure date is that of the earliest report read; the university posted on social media earlier that week.",
+  "lesson": "Compiler's reading: Administrative file shares and staff workstations belong inside segmentation and backup plans.",
+  "sources": [
+   {
+    "url": "https://www.uniroma1.it/it/node/538826",
+    "publisher": "Sapienza University of Rome",
+    "title": "Chiusura dell'incidente informatico dello scorso febbraio",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/italian-university-la-sapienza-goes-offline-after-cyberattack/",
+    "publisher": "BleepingComputer",
+    "title": "Italian university La Sapienza goes offline after cyberattack",
+    "date": "2026-02-05",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "ummc-2026-02",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of Mississippi Medical Center",
+  "title": "Ransomware closes UMMC clinics statewide; files accessed or taken",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-02-19",
+  "occurred": "Unauthorized access between February 11 and February 19, 2026",
+  "occurred_start": "2026-02-11",
+  "country": "US",
+  "state": "MS",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Medusa (claimed)",
+  "data_involved": [
+   "personal information",
+   "protected health information"
+  ],
+  "summary": "The academic medical center confirmed a ransomware attack that took down its electronic health record and phones and closed clinics for more than a week. November notice letters say files with personal or health information may have been accessed or acquired.",
+  "limits": "The sample letter redacts the data elements and no total of affected people was found. Medusa claimed the attack; UMMC's statements read here do not name an actor. This is an academic medical center, so much of the impact was on patient care.",
+  "lesson": "Compiler's reading: Paper downtime procedures and recovery order should be rehearsed before systems are lost.",
+  "sources": [
+   {
+    "url": "https://umc.edu/news/VCNotes/2026/02/20.html",
+    "publisher": "University of Mississippi Medical Center",
+    "title": "We Press On - VC Notes",
+    "date": "2026-02-20",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/system/files/UMMC_Notice_Letter_Example_%28Redacted%29_40414800v1.pdf",
+    "publisher": "California Attorney General (UMMC notice letter)",
+    "title": "UMMC sample notice letter",
+    "date": "2026-11-02",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-632265",
+    "publisher": "California Attorney General",
+    "title": "Submitted breach notification: University of Mississippi Medical Center",
+    "date": "2026-11-02",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/mississippi-hospital-system-closes-all-clinics-after-ransomware-attack/",
+    "publisher": "SecurityWeek",
+    "title": "Mississippi Hospital System Closes All Clinics After Ransomware Attack",
+    "date": "2026-02-23",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://therecord.media/medusa-ransomware-mississippi-cyber",
+    "publisher": "The Record",
+    "title": "Medusa ransomware gang claims attacks on prominent Mississippi hospital, New Jersey county",
+    "date": "2026-03-17",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/university-of-mississippi-medical-center-closes-clinics-after-ransomware-attack/",
+    "publisher": "BleepingComputer",
+    "title": "Mississippi medical center closes all clinics after ransomware attack",
+    "date": "2026-02-20",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "ccbc-2026-03",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Community College of Beaver County",
+  "title": "Beaver County college data encrypted and information obtained",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-03-10",
+  "occurred": "Unauthorized access January 16 to March 9, 2026",
+  "occurred_start": "2026-01-16",
+  "country": "US",
+  "state": "PA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names",
+   "Social Security numbers",
+   "passport and driver's license numbers",
+   "financial account or card information",
+   "medical, biometric and genetic data",
+   "usernames and passwords",
+   "dates of birth"
+  ],
+  "summary": "The college found its data had been encrypted on March 9, closed the campus during spring break and restored from backups. Its notice says an unauthorized party obtained information over a period of nearly eight weeks.",
+  "limits": "The college was still determining which individuals' data was affected; the listed categories describe what was present in affected systems. No actor is named in the pages read and no total was found.",
+  "lesson": "Compiler's reading: Backups restored operations, but long attacker dwell time shows the need to detect intrusions before encryption.",
+  "sources": [
+   {
+    "url": "https://ccbc.edu/notice-of-data-incident/",
+    "publisher": "Community College of Beaver County",
+    "title": "Notice of Data Incident",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.wpxi.com/news/local/cyberattack-impacts-community-college-beaver-county-during-spring-break/AHOIK4ZXGBHORIYGMC2QM22TOY/",
+    "publisher": "WPXI",
+    "title": "Cyberattack impacts Community College of Beaver County during spring break",
+    "date": "2026-03-10",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "lehigh-carbon-cc-2026-03",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Lehigh Carbon Community College",
+  "title": "Data breach closes Lehigh Carbon Community College for over a week",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-03-10",
+  "occurred": "IT disruption beginning about March 4, 2026",
+  "occurred_start": null,
+  "country": "US",
+  "state": "PA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The college closed its sites and moved classes online during an IT disruption. A trustee told a school board a data breach caused it, and the college cited an ongoing forensic investigation with cyber specialists.",
+  "limits": "The word breach comes from a trustee's remarks reported by local television; the college's quoted statements say IT disruption. Whether data was lost was unknown, and no actor was confirmed.",
+  "lesson": "Compiler's reading: Cloud tools that stay available can keep instruction going while campus systems are rebuilt.",
+  "sources": [
+   {
+    "url": "https://www.wfmz.com/news/area/lehighvalley/lehigh-county/allentown-area/it-disruption-closes-lehigh-carbon-community-college-for-rest-of-the-week/article_e46843b8-400f-478a-af0c-543e2037ac5f.html",
+    "publisher": "WFMZ",
+    "title": "IT disruption closes Lehigh Carbon Community College for rest of the week",
+    "date": "2026-03-04",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.wfmz.com/news/area/lehighvalley/data-breach-caused-it-issues-in-lccc-that-led-to-temporary-campus-closures-school-trustee/article_b1444dce-d21d-454b-aeda-e3d25c37b731.html",
+    "publisher": "WFMZ",
+    "title": "Data breach caused IT issues in LCCC that led to temporary campus closures, school trustee says",
+    "date": "2026-03-11",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27",
+  "access_stated": false
+ },
+ {
+  "id": "belhaven-university-2026-03",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Belhaven University",
+  "title": "Cyberattack takes Belhaven University network systems offline",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-03-18",
+  "occurred": "Identified March 6, 2026",
+  "occurred_start": "2026-03-06",
+  "country": "US",
+  "state": "MS",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "Belhaven suspended access to parts of its internal network after identifying a cybersecurity incident and engaged specialists and law enforcement. Some services were still unavailable on March 18, when online classes were set to resume the next day.",
+  "limits": "The university reported no evidence at that stage that personal information was compromised. Attack type and actor were not confirmed. An earlier public notice may predate the March 18 report.",
+  "lesson": "Compiler's reading: Online course delivery needs a fallback that does not depend on the campus network.",
+  "sources": [
+   {
+    "url": "https://www.wlbt.com/2026/03/18/belhaven-university-subject-cyberattack/",
+    "publisher": "WLBT",
+    "title": "Belhaven University subject of cyberattack",
+    "date": "2026-03-18",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27",
+  "access_stated": false
+ },
+ {
+  "id": "monmouth-university-2026-02",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Monmouth University",
+  "title": "Unauthorized party acquired files from Monmouth University",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-03-26",
+  "occurred": "Beginning about February 5, 2026; discovered March 3",
+  "occurred_start": "2026-02-05",
+  "country": "US",
+  "state": "NJ",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "PEAR (claimed)",
+  "data_involved": [
+   "names",
+   "dates of birth",
+   "Social Security numbers",
+   "driver's license and passport numbers",
+   "financial account and payment card numbers",
+   "medical and health insurance information",
+   "usernames or passwords"
+  ],
+  "summary": "Monmouth said an unauthorized third party acquired files from its network that could contain identity, financial and medical information. The PEAR group claimed responsibility.",
+  "limits": "No total was found and PEAR's 16 TB claim is unverified. The disclosure date is that of the earliest report read quoting the president; emails to students went out the week before.",
+  "lesson": "Compiler's reading: Monitoring outbound data volume helps catch theft that never involves encryption.",
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/system/files/Monmouth%20-%20Adult%201%20Year%20CM%20Proof%20%28FINAL%29.pdf",
+    "publisher": "California Attorney General (university notice letter)",
+    "title": "Notice of Data Breach",
+    "date": "2026-06-30",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-625770",
+    "publisher": "California Attorney General",
+    "title": "Submitted breach notification: Monmouth University",
+    "date": "2026-06-30",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://edscoop.com/monmouth-university-ransomware-pear/",
+    "publisher": "EdScoop",
+    "title": "Ransomware group claims it stole data from Monmouth University",
+    "date": "2026-03-26",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "sdccd-2026-05",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "San Diego Community College District",
+  "title": "Cyberattack forces San Diego colleges to shut down network",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-05-04",
+  "occurred": "Began May 2, 2026; resumed May 4",
+  "occurred_start": "2026-05-02",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The district disabled its network after attacks that it believes entered through a vendor, during finals week. Network access was restored in phases starting May 13.",
+  "limits": "The district said no personal information was accessed. The vendor and actor were not named. It is separate from the Canvas vendor breach the same week.",
+  "lesson": "Compiler's reading: Vendor connections into the district network need segmentation and monitoring, and a first containment should be verified before reconnecting.",
+  "sources": [
+   {
+    "url": "https://timesofsandiego.com/education/2026/05/06/san-diego-community-college-district-cyberattack/",
+    "publisher": "Times of San Diego",
+    "title": "San Diego Community College District fends off cyberattack",
+    "date": "2026-05-06",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://sdcitytimes.com/campus-life/2026/05/18/city-college-network-website-restored/",
+    "publisher": "City Times (San Diego City College)",
+    "title": "City College network, website active after a cyberattack forced SDCCD offline",
+    "date": "2026-05-18",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "southern-california-uhs-2026-03",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Southern California University of Health Sciences",
+  "title": "Files viewed and copied at Southern California health sciences university",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-05-19",
+  "occurred": "March 23 to 24, 2026",
+  "occurred_start": "2026-03-23",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names",
+   "other data elements not shown in sample"
+  ],
+  "summary": "The university found unauthorized activity on its network and determined that an unauthorized actor viewed and copied certain files. It notified affected people and offered credit monitoring.",
+  "limits": "The sample letter does not list the data elements, a total or an actor.",
+  "lesson": "Compiler's reading: Alerting on bulk file access can shorten the window for copying.",
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/system/files/Southern%20California%20University%20of%20Health%20Sciences%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf",
+    "publisher": "California Attorney General (university notice letter)",
+    "title": "Notice of Data Event",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-623665",
+    "publisher": "California Attorney General",
+    "title": "Submitted breach notification: Southern California University of Health Sciences",
+    "date": "2026-05-19",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "strategic-education-2026-02",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Strategic Education Inc. (Strayer and Capella Universities)",
+  "title": "Files with ID numbers copied from Strayer and Capella parent company",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-06-01",
+  "occurred": "February 23 to 25, 2026",
+  "occurred_start": "2026-02-23",
+  "country": "US",
+  "state": "VA",
+  "people_affected": null,
+  "people_affected_note": "No single total published. teiss reported at least 176,043 across five state filings; the Washington listing shows 14,112 Washington residents.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "Social Security numbers",
+   "driver's license numbers",
+   "passport numbers"
+  ],
+  "summary": "The parent company of Strayer and Capella universities said an unauthorized actor accessed its servers and copied files. The files held names with Social Security, driver's license or passport numbers.",
+  "limits": "No actor was named. No nationwide total comes from a single company or regulator statement; the larger figure in press is a sum of state filings.",
+  "lesson": "Compiler's reading: Limiting stored identity numbers reduces what copied files can expose.",
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/system/files/SEI%20-%20California%20Notification.pdf",
+    "publisher": "California Attorney General (company notice letter)",
+    "title": "Notice of Data Breach",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-624231",
+    "publisher": "California Attorney General",
+    "title": "Submitted breach notification: Strategic Education Inc.",
+    "date": "2026-06-01",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.atg.wa.gov/data-breach-notifications?page=2",
+    "publisher": "Washington Attorney General",
+    "title": "Data Breach Notifications (listing)",
+    "date": "2026-06-01",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.teiss.co.uk/news/strategic-education-data-breach-exposes-social-security-numbers-of-more-than-176000-people-17615",
+    "publisher": "teiss",
+    "title": "Strategic Education data breach exposes social security numbers of more than 176,000 people",
+    "date": "2026-06-08",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "university-of-nottingham-2026-06",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of Nottingham",
+  "title": "Student records system breached at University of Nottingham",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-06-10",
+  "occurred": "Unauthorized activity identified June 9, 2026",
+  "occurred_start": "2026-06-09",
+  "country": "GB",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "No university total. Have I Been Pwned reported 454,600.",
+  "actor": "ShinyHunters (claimed)",
+  "data_involved": [
+   "contact details",
+   "course and ID information",
+   "financial information",
+   "date of birth, nationality, photographs, National Insurance numbers",
+   "disability, health, religion and sexual orientation"
+  ],
+  "summary": "An external party exploited an Oracle WebLogic vulnerability supporting the university's PeopleSoft student records platform and accessed a significant amount of student, alumni and applicant data. ShinyHunters claimed the attack as part of a wider PeopleSoft campaign.",
+  "limits": "The university was still verifying scope and did not name the group. Have I Been Pwned's count of about 455,000 email addresses is a third-party figure.",
+  "lesson": "Compiler's reading: Third-party-maintained records systems need clear patching responsibility and old applicant data limits.",
+  "sources": [
+   {
+    "url": "https://www.nottingham.ac.uk/home/alerts/cyber-attack-incident.aspx",
+    "publisher": "University of Nottingham",
+    "title": "Cyber attack incident",
+    "date": "2026-09-20",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/nottingham-university-data-breach-affects-over-450-000-students/",
+    "publisher": "BleepingComputer",
+    "title": "Nottingham University data breach affects over 450,000 students",
+    "date": "2026-06-11",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.highereddive.com/news/colleges-hit-in-cyberattack-by-group-behind-canvas-breach-google-says/822831/",
+    "publisher": "Higher Ed Dive",
+    "title": "Colleges hit in cyberattack by group behind Canvas breach, Google says",
+    "date": "2026-06-12",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "houston-city-college-2026-06",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Houston City College",
+  "title": "ShinyHunters claims Houston City College data (not confirmed)",
+  "status": "claimed",
+  "type": "extortion",
+  "disclosed": "2026-06-16",
+  "occurred": "June 2026 (claimed)",
+  "occurred_start": null,
+  "country": "US",
+  "state": "TX",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "ShinyHunters (claimed)",
+  "data_involved": null,
+  "summary": "ShinyHunters named the college among new victims, and Have I Been Pwned later reported that data said to come from the college had been published.",
+  "limits": "No statement from the college or a regulator filing was found. Have I Been Pwned's count of 832,000 email addresses describes attacker-published data and is not a confirmed number of affected people.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://haveibeenpwned.com/Breach/HoustonCityCollege",
+    "publisher": "Have I Been Pwned",
+    "title": "Houston City College Data Breach",
+    "date": "2026-07-28",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://securityaffairs.com/193777/data-breach/edtech-faces-a-cybersecurity-crisis-data-breaches-surge.html",
+    "publisher": "Security Affairs",
+    "title": "EdTech Faces a Cybersecurity Crisis: Data Breaches Surge",
+    "date": "2026-06-17",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "illinois-central-college-2026-06",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Illinois Central College",
+  "title": "ShinyHunters names Illinois Central College (claim only)",
+  "status": "claimed",
+  "type": "extortion",
+  "disclosed": "2026-06-16",
+  "occurred": "June 2026 (claimed)",
+  "occurred_start": null,
+  "country": "US",
+  "state": "IL",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "ShinyHunters (claimed)",
+  "data_involved": null,
+  "summary": "A security news report said ShinyHunters announced Illinois Central College among new victims on June 16, 2026.",
+  "limits": "Attacker claim only. No statement from the college or a regulator filing was found.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://securityaffairs.com/193777/data-breach/edtech-faces-a-cybersecurity-crisis-data-breaches-surge.html",
+    "publisher": "Security Affairs",
+    "title": "EdTech Faces a Cybersecurity Crisis: Data Breaches Surge",
+    "date": "2026-06-17",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "mount-royal-university-2026-06",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Mount Royal University",
+  "title": "Ransomware steals and deletes files at Mount Royal University",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-06-18",
+  "occurred": "June 17, 2026",
+  "occurred_start": "2026-06-17",
+  "country": "CA",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "CMD Organization (claimed)",
+  "data_involved": [
+   "files in shared-drive folders of students, employees and others"
+  ],
+  "summary": "Attackers disrupted university systems, took data from folders on a shared drive used by students and employees, and wiped drives. The university later confirmed it was a ransomware attack.",
+  "limits": "No total was published. CMD Organization's claim of over 10 TB and its ransom demand are not confirmed by the university.",
+  "lesson": "Compiler's reading: Offline or immutable backups protect against attackers who delete originals.",
+  "sources": [
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/mount-royal-university-confirms-breach-as-hackers-claim-attack/",
+    "publisher": "BleepingComputer",
+    "title": "Mount Royal University confirms breach as hackers claim attack",
+    "date": "2026-07-08",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securityweek.com/mount-royal-university-confirms-data-stolen-in-ransomware-attack/",
+    "publisher": "SecurityWeek",
+    "title": "Mount Royal University Confirms Data Stolen in Ransomware Attack",
+    "date": "2026-07-09",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "moody-bible-institute-2026-06",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Moody Bible Institute",
+  "title": "Moody Bible Institute says data was illegally acquired from its system",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-07-23",
+  "occurred": "On or about June 12, 2026",
+  "occurred_start": "2026-06-12",
+  "country": "US",
+  "state": "IL",
+  "people_affected": null,
+  "people_affected_note": "No total published. The Washington Attorney General listing shows 8,955 Washington residents.",
+  "actor": "ShinyHunters (claimed)",
+  "data_involved": [
+   "names",
+   "Social Security numbers",
+   "driver's license or state ID numbers",
+   "dates of birth"
+  ],
+  "summary": "Moody's July 23 notice letter says information was illegally acquired from its system through a vulnerability in software commonly used by educational institutions. Its June 22 public message had said criminals claimed to have hacked certain internal systems and that an investigation was under way.",
+  "limits": "No nationwide total was found. The letter does not name the software or the actor; ShinyHunters claimed the attack. The June 22 message did not itself state that data was acquired.",
+  "lesson": "Compiler's reading: Internet-facing campus software needs rapid patching and exposure review.",
+  "sources": [
+   {
+    "url": "https://www.moodybible.org/news/2026/data-investigation/",
+    "publisher": "Moody Bible Institute",
+    "title": "Moody Bible Institute Data Incident Investigation",
+    "date": "2026-06-22",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/system/files/CA%20Template%20Letter_Redacted.pdf",
+    "publisher": "California Attorney General (Moody notice letter)",
+    "title": "Notice of Data Breach",
+    "date": "2026-07-23",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-626988",
+    "publisher": "California Attorney General",
+    "title": "Submitted breach notification: The Moody Bible Institute of Chicago",
+    "date": "2026-07-23",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.atg.wa.gov/data-breach-notifications?page=1",
+    "publisher": "Washington Attorney General",
+    "title": "Data Breach Notifications (listing)",
+    "date": "2026-07-23",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://cyberinsider.com/moody-bible-institute-investigates-potential-data-breach-incident/",
+    "publisher": "CyberInsider",
+    "title": "Moody Bible Institute investigates potential data breach incident",
+    "date": "2026-06-18",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "glendale-cc-2026-06",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Glendale Community College (California)",
+  "title": "Glendale college says student records potentially copied",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-06-23",
+  "occurred": "College was notified June 16, 2026",
+  "occurred_start": "2026-06-15",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "ShinyHunters (attributed by Have I Been Pwned)",
+  "data_involved": [
+   "names",
+   "Social Security numbers",
+   "driver's license numbers",
+   "passport numbers",
+   "financial aid information",
+   "health related information"
+  ],
+  "summary": "The college said certain data related to student educational records was potentially copied without authorization. Information varies by person and may include Social Security, license and passport numbers, financial aid and health information.",
+  "limits": "The college's notice does not name an actor or give a total. The ShinyHunters attribution and the figure of almost 800,000 email addresses come from Have I Been Pwned's analysis of published data. The June 15 start date is Have I Been Pwned's breach date.",
+  "lesson": "Compiler's reading: Student information systems exposed to the internet need tight access limits and fast patching.",
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/system/files/CA%20AG_Glendale_Website%20notice.pdf",
+    "publisher": "California Attorney General (college notice)",
+    "title": "Notification of Data Security Incident",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-625293",
+    "publisher": "California Attorney General",
+    "title": "Submitted breach notification: Glendale Community College",
+    "date": "2026-06-23",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://haveibeenpwned.com/Breach/GlendaleCommunityCollege",
+    "publisher": "Have I Been Pwned",
+    "title": "Glendale Community College Data Breach",
+    "date": "2026-07-11",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "southeastern-oklahoma-state-2026-07",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Southeastern Oklahoma State University",
+  "title": "Cyber incident closes Southeastern Oklahoma State campus",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-07-30",
+  "occurred": "Detected July 30, 2026",
+  "occurred_start": "2026-07-30",
+  "country": "US",
+  "state": "OK",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The university took computers offline and closed its Durant campus while online courses continued. On completing its investigation it said an unauthorized actor gained access to some systems and may have acquired copies of files.",
+  "limits": "The number of people notified and data types were not reported. Ransomware was not confirmed.",
+  "lesson": "Compiler's reading: Online instruction hosted apart from campus systems can continue during containment.",
+  "sources": [
+   {
+    "url": "https://www.kxii.com/2026/07/31/southeastern-attacked-by-cyber-criminals-university-investigating-incident/",
+    "publisher": "KXII",
+    "title": "Southeastern Oklahoma State University to reopen Tuesday after cybersecurity incident",
+    "date": "2026-07-31",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.kxii.com/2026/09/10/southeastern-officials-provide-update-following-july-cybersecurity-incident-that-closed-campus/",
+    "publisher": "KXII",
+    "title": "Southeastern officials provide update following July cybersecurity incident that closed campus",
+    "date": "2026-09-10",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://dysruptionhub.com/southeastern-oklahoma-state-cyberattack/",
+    "publisher": "DysruptionHub",
+    "title": "Suspected cyber incident closes Southeastern Oklahoma State campus for two days",
+    "date": "2026-08-01",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "brazosport-college-2026-08",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Brazosport College",
+  "title": "Cyber incident delays Brazosport College fall terms",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-08-10",
+  "occurred": "Identified August 10, 2026",
+  "occurred_start": "2026-08-10",
+  "country": "US",
+  "state": "TX",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Qilin (claimed)",
+  "data_involved": null,
+  "summary": "A cyber incident took campus systems offline, including the student portal and learning platform. Summer deadlines were extended and two fall terms started a week late.",
+  "limits": "The college said it had no indication at the time that student or employee information was compromised. Qilin later listed the college; that claim is unverified.",
+  "lesson": "Compiler's reading: Term-start, payment and grading deadlines need manual fallbacks.",
+  "sources": [
+   {
+    "url": "https://www.brazosport.edu/bcalert/2026/network-outage-academic-deadlines-and-registration-update.php",
+    "publisher": "Brazosport College",
+    "title": "Network Outage, Academic Deadlines and Registration Update",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://thefacts.com/news/cause-unknown-in-brazosport-college-cyber-incident/article_9d52d9df-0260-4f23-b1e8-1f336bc44d09.html",
+    "publisher": "The Facts",
+    "title": "Cause unknown in Brazosport College cyber incident",
+    "date": "2026-08-13",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://dysruptionhub.com/brazosport-college-cyber-incident/",
+    "publisher": "DysruptionHub",
+    "title": "Brazosport College cybersecurity incident delays two fall terms in Texas",
+    "date": "2026-08-14",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://dysruptionhub.com/incidents/profiles/brazosport-college-2026-01/",
+    "publisher": "DysruptionHub",
+    "title": "Brazosport College cybersecurity incident",
+    "date": "2026-08-14",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27",
+  "access_stated": false
+ },
+ {
+  "id": "ut-san-antonio-2026-08",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "The University of Texas at San Antonio",
+  "title": "Intrusion forces UT San Antonio to delay start of fall semester",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-08-17",
+  "occurred": "Detected over the weekend of August 15-16, 2026",
+  "occurred_start": "2026-08-15",
+  "country": "US",
+  "state": "TX",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "UT San Antonio detected unauthorized activity at the edge of its network, took systems and services offline, and moved the first day of classes from August 19 to August 24. The chief of the Texas Cyber Command said the university had suffered a breach.",
+  "limits": "The university described attempted activity stopped before core systems and reported no evidence that data was accessed or taken, which differs in emphasis from the state official's wording. No actor was named. The start date reflects the weekend of detection.",
+  "lesson": "Compiler's reading: Continuity plans should assume containment itself can take down phones, password resets and payments.",
+  "sources": [
+   {
+    "url": "https://www.tpr.org/education/2026-08-17/ut-san-antonio-systems-go-offline-after-attempted-cybersecurity-breach",
+    "publisher": "Texas Public Radio",
+    "title": "UT San Antonio delays start of fall semester after cyber breach",
+    "date": "2026-08-18",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/08/20/cyber-threat-delays-start-classes-ut-san",
+    "publisher": "Inside Higher Ed",
+    "title": "Cyber Threat Delays Start of Classes at UT San Antonio",
+    "date": "2026-08-20",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://news4sanantonio.com/news/local/texas-cyber-command-confirms-breach-at-utsa-fall-semester-start-delayed-to-monday",
+    "publisher": "News 4 San Antonio",
+    "title": "Texas Cyber Command confirms breach at UTSA; fall semester start delayed to Monday",
+    "date": "2026-08-19",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27",
+  "access_stated": false
+ },
+ {
+  "id": "lmu-munich-2026-09",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Ludwig-Maximilians-Universität München (LMU Munich)",
+  "title": "Attacker accesses LMU Munich enrollment records",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-09-19",
+  "occurred": "Detected September 16, 2026; start of access not determined",
+  "occurred_start": null,
+  "country": "DE",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names and birth details",
+   "contact details",
+   "bank account data",
+   "possibly health insurance and student aid numbers",
+   "study history"
+  ],
+  "summary": "An unauthorized attacker accessed enrollment master data on a university IT system, and LMU said it had to assume the data was retrieved. Enrollment was briefly suspended.",
+  "limits": "How long access lasted, how many people are affected and who did it were not disclosed. No publication or misuse was known.",
+  "lesson": "Compiler's reading: Enrollment databases with bank details warrant strong segmentation and access logging.",
+  "sources": [
+   {
+    "url": "https://www.lmu.de/de/newsroom/newsuebersicht/news/information-ueber-einen-datenschutzvorfall-f446c16e.html",
+    "publisher": "LMU Munich",
+    "title": "Information über einen Datenschutzvorfall",
+    "date": "2026-09-19",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://therecord.media/cyberattack-hits-university-of-munich-potentially-exposing-data",
+    "publisher": "The Record",
+    "title": "Cyberattack hits University of Munich, potentially exposing student financial data",
+    "date": "2026-09-21",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "dtu-denmark-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Technical University of Denmark (DTU)",
+  "title": "DTU identity system data downloaded using compromised accounts",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-10-02",
+  "occurred": "Disclosed October 2, 2026; attack date not stated in sources read",
+  "occurred_start": null,
+  "country": "DK",
+  "state": null,
+  "people_affected": 200000,
+  "people_affected_note": "Upper bound stated by DTU (up to 200,000 current and former users may have been affected); actual number unknown.",
+  "actor": null,
+  "data_involved": [
+   "national identity (CPR) numbers",
+   "names",
+   "home and work contact details",
+   "profile pictures",
+   "next of kin details"
+  ],
+  "summary": "Attackers used compromised DTU profiles to enter the identity and access management system and downloaded a large amount of data reaching back to 2003.",
+  "limits": "DTU cannot determine exactly what was downloaded or how many people were affected. The attack date and actor are not stated.",
+  "lesson": "Compiler's reading: Identity systems need phishing-resistant sign-in and deletion of former users' data.",
+  "sources": [
+   {
+    "url": "https://www.dtu.dk/english/news/all-news/cyberattack-on-dtu-notification-of-a-personal-data-breach?id=769a9249-9c16-4b82-9573-563575853174",
+    "publisher": "Technical University of Denmark",
+    "title": "Cyberattack on DTU: Notification of a personal data breach",
+    "date": "2026-10-02",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/danish-university-dtu-breach-exposes-data-of-up-to-200-000-people/",
+    "publisher": "BleepingComputer",
+    "title": "Danish university DTU breach exposes data of up to 200,000 people",
+    "date": "2026-10-03",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "uic-college-of-medicine-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of Illinois Chicago (College of Medicine)",
+  "title": "Ransomware attack hits UIC College of Medicine; server data taken",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-10-02",
+  "occurred": "Not dated in the pages read; the university said on October 2, 2026 that it had recently identified the activity",
+  "occurred_start": null,
+  "country": "US",
+  "state": "IL",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Booba (claimed)",
+  "data_involved": null,
+  "summary": "UIC said a ransomware attack made some College of Medicine systems temporarily unavailable and that unauthorized actors obtained some data from college servers. It said the systems were restored, the main UIC network was not affected, and patient care at UI Health was not affected.",
+  "limits": "The attack date, the types of data taken and the number of people affected were not stated. The Booba group's claim of 344 GB is unverified.",
+  "lesson": "Compiler's reading: Separating a college's servers from the main campus network can limit how far an intrusion reaches.",
+  "sources": [
+   {
+    "url": "https://today.uic.edu/college-of-medicine-systems-compromised/",
+    "publisher": "UIC Today",
+    "title": "College of Medicine systems compromised",
+    "date": "2026-10-02",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://therecord.media/ransomware-university-illinois-chicago",
+    "publisher": "The Record",
+    "title": "University of Illinois Chicago affected by ransomware attack on medical school",
+    "date": "2026-10-05",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "unmc-brand-wise-2026-08",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of Nebraska Medical Center",
+  "title": "Attackers planted web shells on a UNMC WordPress server",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-10-05",
+  "occurred": "Site unavailable by August 12, 2026; intrusion date not stated",
+  "occurred_start": null,
+  "country": "US",
+  "state": "NE",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "UNMC said attackers exploited a WordPress vulnerability, gained access to a web server and deployed malicious web-shell files. Its brand website was rebuilt and returned in October.",
+  "limits": "UNMC reported no evidence of sensitive data loss. The intrusion date and actor were not stated; the August 12 outage date comes from a trade site's timeline.",
+  "lesson": "Compiler's reading: Departmental web platforms need the same patching and file monitoring as core systems.",
+  "sources": [
+   {
+    "url": "https://www.unmc.edu/newsroom/2026/10/05/brand-wise-site-is-back-after-cybersecurity-incident/",
+    "publisher": "UNMC Newsroom",
+    "title": "Brand Wise site is back after cybersecurity incident",
+    "date": "2026-10-05",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://dysruptionhub.com/incidents/profiles/university-of-nebraska-medical-center-2026-01/",
+    "publisher": "DysruptionHub",
+    "title": "UNMC Brand Wise WordPress cyber incident",
+    "date": "2026-10-05",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "osaka-metropolitan-university-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Osaka Metropolitan University",
+  "title": "Ransomware cancels classes at Osaka Metropolitan University",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-10-06",
+  "occurred": "Began early October 2, 2026",
+  "occurred_start": "2026-10-02",
+  "country": "JP",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "Not used: at least 130,000 possibly exposed, as reported by Japanese media citing university officials.",
+  "actor": null,
+  "data_involved": null,
+  "summary": "A ransomware attack on the university's virtualization infrastructure took down its network, email, websites and many academic and administrative systems, and classes were canceled for several days.",
+  "limits": "The university had not confirmed that personal data was stolen. Japanese media, citing university officials, said data on at least 130,000 people may have been exposed. The October 6 disclosure date reflects the earliest report read.",
+  "lesson": "Compiler's reading: Virtualization management systems are a single point of failure and need isolated administration and backups.",
+  "sources": [
+   {
+    "url": "https://therecord.media/osaka-university-cancels-classes-ransomware",
+    "publisher": "The Record",
+    "title": "Osaka Metropolitan University cancels classes after suspected ransomware attack",
+    "date": "2026-10-06",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://thecyberexpress.com/osaka-metropolitan-university-cyberattack/",
+    "publisher": "The Cyber Express",
+    "title": "Osaka Metropolitan University Hit By Ransomware Attack",
+    "date": "2026-10-07",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "university-of-copenhagen-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of Copenhagen",
+  "title": "Copenhagen test environment breach exposes about 525,000 people",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-10-23",
+  "occurred": "Detected October 20, 2026",
+  "occurred_start": "2026-10-20",
+  "country": "DK",
+  "state": null,
+  "people_affected": 525000,
+  "people_affected_note": "Stated by the university as approximately 525,000 individuals.",
+  "actor": null,
+  "data_involved": [
+   "full names",
+   "national identity numbers",
+   "telephone numbers",
+   "personal email addresses",
+   "ID card PIN codes (about 20,000 people)"
+  ],
+  "summary": "Hackers gained access to a university test environment and to information on about 525,000 individuals, including national identity numbers. ID card PIN codes for about 20,000 staff and students were also compromised and reissued.",
+  "limits": "The university was still analyzing the extent. It reported no sign that day-to-day systems were reached and named no actor.",
+  "lesson": "Compiler's reading: Test environments should not hold live personal data.",
+  "sources": [
+   {
+    "url": "https://news.ku.dk/all_news/2026/10/university-of-copenhagen-hit-by-cyber-attack/",
+    "publisher": "University of Copenhagen",
+    "title": "UPDATED: University of Copenhagen hit by cyber attack",
+    "date": "2026-10-23",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "unm-health-sciences-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of New Mexico Health Sciences Center",
+  "title": "Cyber incident cancels UNM health classes and diverts ambulances",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-10-26",
+  "occurred": "October 26, 2026",
+  "occurred_start": "2026-10-26",
+  "country": "US",
+  "state": "NM",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "BYOD (claimed)",
+  "data_involved": null,
+  "summary": "A cybersecurity event led UNM Health to divert ambulances for about two hours, suspend outpatient procedures and cancel health sciences classes. Systems were restored the next day and classes resumed October 28.",
+  "limits": "UNM said the event affected some end-user devices but did not penetrate core systems or servers, and that it made no concessions. The BYOD group's much broader encryption and data-theft claims are unverified; press describes it as ransomware.",
+  "lesson": "Compiler's reading: Containment and downtime procedures for academic health centers should cover both clinics and classes.",
+  "sources": [
+   {
+    "url": "https://hscnews.unm.edu/news/ambulance-traffic-diverted-clinical-appointments-cancelled-and-classes-cancelled-due-to-cybersecurity-issue-at-unm-hsc",
+    "publisher": "UNM Health Sciences Center",
+    "title": "UNM Warns Public Not to Engage with Any Groups Claiming Responsibility for Cybersecurity Threat",
+    "date": "2026-10-28",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/",
+    "publisher": "BleepingComputer",
+    "title": "UNM Health ransomware attack disrupts patient care, surgeries",
+    "date": "2026-10-27",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://therecord.media/new-mexico-cyberattack-hospital",
+    "publisher": "The Record",
+    "title": "University of New Mexico restores hospital systems, urges no contact with hackers",
+    "date": "2026-10-29",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "ut-arlington-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "The University of Texas at Arlington",
+  "title": "UT Arlington says personal information was accessed in cyber incident",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-10-29",
+  "occurred": "Discovered October 26, 2026",
+  "occurred_start": "2026-10-26",
+  "country": "US",
+  "state": "TX",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "Qilin (claimed)",
+  "data_involved": [
+   "personal information (types not yet stated)"
+  ],
+  "summary": "UT Arlington took its MachForms online forms service and some other systems offline. By November 13 it said its investigation indicated personal information was accessed.",
+  "limits": "The types of information and number of people had not been determined. Qilin's claim is unverified. The October 29 first-acknowledgment date comes from a trade site's timeline.",
+  "lesson": "Compiler's reading: Web form tools collect personal data and need patching, access review and retention limits.",
+  "sources": [
+   {
+    "url": "https://www.uta.edu/cybersecurity/faq",
+    "publisher": "UT Arlington",
+    "title": "Cybersecurity incident FAQs",
+    "date": "2026-11-13",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://therecord.media/university-of-texas-arlington-warns-data-breach",
+    "publisher": "The Record",
+    "title": "University of Texas at Arlington warns personal information stolen during cyberattack",
+    "date": "2026-11-13",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://dysruptionhub.com/incidents/profiles/the-university-of-texas-at-arlington-2026-01/",
+    "publisher": "DysruptionHub",
+    "title": "University of Texas at Arlington cybersecurity incident",
+    "date": "2026-11-04",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "michigan-state-university-2026-11",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Michigan State University",
+  "title": "BYOD claims Michigan State data; university says exposure possible",
+  "status": "claimed",
+  "type": "extortion",
+  "disclosed": "2026-11-01",
+  "occurred": "Around October 1, 2026, when campus-wide password resets were ordered",
+  "occurred_start": null,
+  "country": "US",
+  "state": "MI",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "BYOD (claimed)",
+  "data_involved": null,
+  "summary": "The BYOD group listed Michigan State on its leak site. The university linked the claim to suspicious activity that prompted campus-wide password resets, and later said contact and demographic information may have been exposed.",
+  "limits": "Kept as claimed because the university has described only suspicious activity, a potential credential compromise and possible exposure. The group's figure of 1.3 million students is unverified. Reports differ on how the November 3 and October dates relate.",
+  "lesson": "Compiler's reading: Forced password resets and longer passphrases are a quick response to suspected credential compromise.",
+  "sources": [
+   {
+    "url": "https://therecord.media/michigan-state-university-byod-gang-cyber-incident",
+    "publisher": "The Record",
+    "title": "Michigan State cyber incident claimed by ransomware gang behind recent hospital attack",
+    "date": "2026-11-02",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://statenews.com/article/2026/11/msu-working-with-fbi-to-investigate-nov-3-cybersecurity-threat",
+    "publisher": "The State News",
+    "title": "MSU working with FBI to investigate Nov. 3 cybersecurity threat",
+    "date": "2026-11-16",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://vanderbilthustler.com/2026/11/17/a-timeline-of-institutions-targeted-by-byod-since-october/",
+    "publisher": "The Vanderbilt Hustler",
+    "title": "A timeline of institutions targeted by BYOD since October",
+    "date": "2026-11-17",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "york-university-2026-10",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "York University",
+  "title": "Personal data stolen from York University online forms",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-11-06",
+  "occurred": "Discovered October 25, 2026",
+  "occurred_start": "2026-10-25",
+  "country": "CA",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "York ID numbers and contact details",
+   "academic and employment history",
+   "dates of birth",
+   "health information",
+   "government ID and financial account information for some"
+  ],
+  "summary": "An unauthorized actor accessed departmental online forms and stole personal information submitted through 14 university websites, in some cases dating back to 2007. York said it is notifying those affected.",
+  "limits": "No total or actor was published. When the access began is not stated; the date given is discovery.",
+  "lesson": "Compiler's reading: Old form submissions should be purged on a schedule.",
+  "sources": [
+   {
+    "url": "https://www.yorku.ca/uit/infosec/incident-faq/",
+    "publisher": "York University",
+    "title": "Cybersecurity Incident",
+    "date": "2026-11-06",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/york-university-breach-exposed-personal-information-dating-to-2007/",
+    "publisher": "BleepingComputer",
+    "title": "York University breach exposed personal information dating to 2007",
+    "date": "2026-11-09",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "uchicago-computer-science-2026-11",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "University of Chicago (Department of Computer Science)",
+  "title": "Cyberattacks on UChicago computer science lead to account lockouts",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-11-07",
+  "occurred": "First week of November 2026",
+  "occurred_start": null,
+  "country": "US",
+  "state": "IL",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "Department and university IT staff described a series of cyberattacks on the Computer Science department. University CNet accounts were disabled on a rolling basis and departmental email, research and coursework servers were taken down.",
+  "limits": "The confirmation comes from staff messages quoted by the student newspaper, not a public university notice. The attack method and actor were not disclosed; staff said no user data had been lost or compromised.",
+  "lesson": "Compiler's reading: A plan for re-verifying many identities at once shortens disruption when accounts must be locked.",
+  "sources": [
+   {
+    "url": "https://chicagomaroon.com/54546/news/cnet-ids-disabled-following-cyberattack-on-computer-science-department/",
+    "publisher": "Chicago Maroon",
+    "title": "CNet IDs Disabled Following Cyberattack on Computer Science Department",
+    "date": "2026-11-07",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27",
+  "access_stated": false
+ },
+ {
+  "id": "vanderbilt-university-2026-11",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Vanderbilt University",
+  "title": "Cyberattack takes Vanderbilt systems offline for weeks",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-11-09",
+  "occurred": "Detected November 9, 2026",
+  "occurred_start": "2026-11-09",
+  "country": "US",
+  "state": "TN",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": "BYOD (claimed)",
+  "data_involved": null,
+  "summary": "Vanderbilt reported an active cybersecurity incident, told people to shut down university devices, and required password resets. Most systems were back by November 19, while OneDrive, SharePoint and Teams remained disabled.",
+  "limits": "The university calls it a cyberattack and had not said what data, if any, was accessed. Ransomware is the description used by news outlets; the BYOD group's claim of more than a million Social Security numbers is unverified.",
+  "lesson": "Compiler's reading: Restorable file versions and a tested mass password reset matter when cloud files and identities are hit.",
+  "sources": [
+   {
+    "url": "https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/",
+    "publisher": "Vanderbilt University",
+    "title": "Active Cybersecurity Incident Updates",
+    "date": "2026-11-09",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://cyberscoop.com/vanderbilt-university-ransomware-attack-byod/",
+    "publisher": "CyberScoop",
+    "title": "Vanderbilt University reels following ransomware attack claimed by BYOD group",
+    "date": "2026-11-10",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/11/11/ransomware-gang-says-it-hacked-vanderbilt",
+    "publisher": "Inside Higher Ed",
+    "title": "Ransomware Gang Says It Hacked Vanderbilt University",
+    "date": "2026-11-11",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "waseda-university-2026-08",
+  "track": "education",
+  "sector": "higher-ed",
+  "organization": "Waseda University",
+  "title": "Records taken from Waseda University identity system",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-11-09",
+  "occurred": "Unauthorized access on August 31, 2026",
+  "occurred_start": "2026-08-31",
+  "country": "JP",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": "The university reported 3,342 records, which it says is not the number of individuals.",
+  "actor": null,
+  "data_involved": [
+   "names",
+   "university email addresses",
+   "staff ID numbers and departments",
+   "encrypted password information"
+  ],
+  "summary": "While reviewing systems for a PHP vulnerability, Waseda found that a third party had entered the system managing portal user information and obtained 3,342 records, including encrypted password information.",
+  "limits": "The record count is not a count of people. The investigation was continuing and no actor was named.",
+  "lesson": "Compiler's reading: Reviewing logs when a critical vulnerability is announced can reveal earlier compromise.",
+  "sources": [
+   {
+    "url": "https://www.waseda.jp/top/en/news/90064",
+    "publisher": "Waseda University",
+    "title": "Notice Regarding a Personal Information Breach Caused by Unauthorized Access",
+    "date": "2026-11-09",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-11-27"
+ }
+]

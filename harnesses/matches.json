@@ -1,0 +1,5 @@
+{
+  "note": "Corrections to automatic matching. Each pair is two keys written as harness-id:record-id. link joins two records; split keeps them apart.",
+  "link": [],
+  "split": []
+}

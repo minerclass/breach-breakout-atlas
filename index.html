@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Breach and Breakout Atlas</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Confirmed education cyber incidents and AI boundary cases since January 2026, compiled separately by several AI agent harnesses from one brief and compared side by side.">
+<script>
+(function(){try{document.documentElement.setAttribute("data-theme",localStorage.getItem("bba-theme")==="light"?"light":"dark")}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+/* Same drafting-sheet identity as the compilation pages. Default dark; light by toggle. */
+:root,:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0c1219; --sheet:#131b26; --ink:#e6ecf3; --ink-2:#a9b5c4; --muted:#8592a5;
+  --rule:#263244; --grid:#172030; --wash:#1a2431; --flag:#c98500;
+  --k12:#3987e5; --he:#d95926; --vend:#199e70; --ai:#9085e9; --ctx:#8592a5;
+  --f-display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --paper:#edf1f5; --sheet:#fbfcfd; --ink:#122033; --ink-2:#44526a; --muted:#66748a;
+  --rule:#d3dbe5; --grid:#e2e8ef; --wash:#e8edf3; --flag:#a86d00;
+  --k12:#2a78d6; --he:#eb6834; --vend:#1baf7a; --ai:#6250d6; --ctx:#66748a;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0; background-color:var(--paper); color:var(--ink);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; font-family:var(--f-body); font-size:16.5px; line-height:1.55}
+a{color:inherit; text-decoration-color:var(--muted); text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+.wrap{max-width:1200px; margin:0 auto; padding-inline:clamp(16px,3.5vw,40px); padding-block:clamp(26px,5vw,52px) 64px; display:grid; grid-template-columns:minmax(0,1fr); gap:22px}
+h1,h2,h3{font-family:var(--f-display); margin:0; text-wrap:balance}
+h1{font-size:clamp(2.4rem,6.5vw,4.8rem); font-weight:800; font-stretch:118%; line-height:.95; letter-spacing:-.015em}
+h2{font-size:clamp(1.4rem,3vw,1.95rem); font-weight:750; font-stretch:110%; line-height:1.1}
+h3{font-size:1.1rem; font-weight:700; font-stretch:104%}
+p{margin:0}
+.eyebrow{font-family:var(--f-mono); font-size:.72rem; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2)}
+.lede{font-size:clamp(1.05rem,1.8vw,1.2rem); color:var(--ink-2); max-width:68ch}
+.sub{color:var(--ink-2); max-width:74ch}
+.small{font-size:.86rem; color:var(--ink-2)}
+.mast{display:grid; gap:16px}
+.row{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px 16px}
+.sheet{background:var(--sheet); border:1px solid var(--rule); padding:clamp(16px,3vw,30px); display:grid; grid-template-columns:minmax(0,1fr); gap:16px; min-width:0}
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:14px}
+.card{border:1px solid var(--rule); padding:16px 18px; display:grid; gap:10px; align-content:start; min-width:0; background:var(--sheet)}
+.card.off{background:transparent; border-style:dashed}
+.card .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline; flex-wrap:wrap}
+.pill{font-family:var(--f-mono); font-size:.7rem; border:1px solid var(--rule); padding:1px 8px; border-radius:999px; color:var(--ink-2); white-space:nowrap}
+.pill.on{border-color:var(--ink); color:var(--ink)}
+.meta{font-family:var(--f-mono); font-size:.76rem; color:var(--ink-2); display:grid; gap:2px}
+.nums{display:flex; gap:20px; flex-wrap:wrap}
+.nums div{display:grid}
+.nums b{font-family:var(--f-display); font-size:1.7rem; font-weight:800; font-stretch:108%; line-height:1.1}
+.nums span{font-family:var(--f-display); font-size:.78rem; color:var(--ink-2)}
+.stack{display:flex; height:12px; gap:2px; border-radius:3px; overflow:hidden}
+.stack i{display:block; height:100%; min-width:2px}
+.leg{display:flex; flex-wrap:wrap; gap:4px 14px; font-family:var(--f-display); font-size:.8rem; color:var(--ink-2)}
+.leg span{display:inline-flex; gap:5px; align-items:center}
+.leg i,i.dot{width:10px; height:10px; border-radius:50%; display:inline-block; flex:none; background:var(--c)}
+.links{display:flex; gap:14px; flex-wrap:wrap; font-family:var(--f-display); font-weight:600; font-size:.9rem}
+.btn,select,input[type=search]{font-family:var(--f-display); font-size:.84rem; color:var(--ink); background:var(--sheet); border:1px solid var(--rule); border-radius:3px; padding:6px 10px; max-width:100%}
+.btn{font-weight:600; cursor:pointer}
+.btn:hover{border-color:var(--ink-2)}
+.controls{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+.cov{display:grid; gap:12px}
+.covrow{display:grid; grid-template-columns:minmax(0,13em) minmax(0,1fr); gap:6px 14px; align-items:start; font-family:var(--f-display); font-size:.86rem}
+.covbars{display:grid; gap:4px}
+.covbar{display:grid; grid-template-columns:7em minmax(40px,1fr) 5em; gap:10px; align-items:center; font-size:.78rem; color:var(--ink-2)}
+.covbar .tr{height:10px; background:var(--wash); border-radius:3px; overflow:hidden}
+.covbar .tr i{display:block; height:100%; background:var(--c)}
+.covbar .n{font-family:var(--f-mono); text-align:right}
+@media (max-width:640px){.covrow{grid-template-columns:minmax(0,1fr)}}
+.scrollx{overflow-x:auto; min-width:0}
+table{border-collapse:collapse; width:100%; font-size:.86rem; min-width:640px}
+th,td{padding:7px 9px; border-bottom:1px solid var(--rule); text-align:left; vertical-align:top}
+th{font-family:var(--f-display); font-weight:650; font-size:.78rem; color:var(--ink-2)}
+td.h{font-family:var(--f-mono); font-size:.76rem; min-width:110px}
+td.diff{outline:2px solid var(--flag); outline-offset:-2px}
+td.none{color:var(--muted)}
+.name{all:unset; cursor:pointer; font-family:var(--f-display); font-weight:650}
+.name:hover{text-decoration:underline}
+.name:focus-visible{outline:2px solid var(--ink)}
+.detail td{background:var(--wash)}
+.versions{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:14px}
+.versions article{display:grid; gap:6px; align-content:start; min-width:0; overflow-wrap:anywhere}
+.versions ul{margin:0; padding-left:18px}
+.empty{border:1px dashed var(--rule); padding:16px; color:var(--ink-2); font-size:.95rem}
+ol{margin:0; padding-left:20px; display:grid; gap:6px; color:var(--ink-2); max-width:80ch}
+code{font-family:var(--f-mono); font-size:.85em; background:var(--wash); padding:1px 5px; border-radius:3px; overflow-wrap:anywhere}
+footer{font-family:var(--f-mono); font-size:.72rem; color:var(--muted)}
+@media print{
+  :root,:root[data-theme="dark"],:root[data-theme="light"]{color-scheme:light; --paper:#fff; --sheet:#fff; --ink:#000; --ink-2:#222; --muted:#444; --rule:#bbb; --grid:#fff; --wash:#f4f4f4}
+  .btn,.controls{display:none!important}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="mast">
+    <div class="row">
+      <span class="eyebrow">One brief · several AI harnesses · incidents since January 2026</span>
+      <button type="button" id="theme" class="btn"></button>
+    </div>
+    <h1>Breach and Breakout Atlas</h1>
+    <p class="lede">Each AI agent harness gets the same request: collect confirmed cyber incidents since January 2026, with a focus on school districts, K-12 and higher education, beside cases of AI models leaving their test boundaries. Each publishes its own page. This hub combines the compilations, so you can see what they all found, what only one found, and where their facts disagree.</p>
+  </header>
+
+  <section class="sheet" aria-labelledby="h-harness">
+    <span class="eyebrow">Compilations</span>
+    <h2 id="h-harness">Harness pages</h2>
+    <div class="leg" id="grouplegend"></div>
+    <div class="cards" id="cards"><p class="empty">Loading harness list…</p></div>
+  </section>
+
+  <section class="sheet" aria-labelledby="h-comb">
+    <span class="eyebrow">Combined</span>
+    <h2 id="h-comb">All compilations together</h2>
+    <p class="sub" id="comb-sub"></p>
+    <div class="nums" id="totals"></div>
+    <div class="cov" id="coverage"></div>
+  </section>
+
+  <section class="sheet" aria-labelledby="h-compare">
+    <span class="eyebrow">Cross-check</span>
+    <h2 id="h-compare">Every incident, harness by harness</h2>
+    <p class="sub">One row per incident. Select a name to read each harness's version and its sources. A cell outlined in amber differs from another harness on status, date, category or the number of people affected. Matching is automatic and can be wrong, so check the sources before relying on a difference.</p>
+    <div class="controls">
+      <select id="f-group" aria-label="Sector"></select>
+      <select id="f-show" aria-label="Rows to show">
+        <option value="all">All incidents</option>
+        <option value="shared">Found by two or more</option>
+        <option value="single">Found by only one</option>
+        <option value="diff">With differences</option>
+        <option value="il">Illinois</option>
+      </select>
+      <input type="search" id="f-q" placeholder="Search organization or title" aria-label="Search">
+      <button type="button" class="btn" id="csv">Download combined CSV</button>
+      <span class="small" id="shown" aria-live="polite"></span>
+    </div>
+    <div class="scrollx" id="compare"></div>
+    <button type="button" class="btn" id="more" hidden></button>
+  </section>
+
+  <section class="sheet" aria-labelledby="h-add">
+    <span class="eyebrow">Contributing</span>
+    <h2 id="h-add">Adding a harness</h2>
+    <ol>
+      <li>Paste <a href="https://github.com/minerclass/breach-breakout-atlas/blob/main/HARNESS.md">HARNESS.md</a> into the harness. It carries Micah's request verbatim and the sourcing rules.</li>
+      <li>The harness compiles on its own and publishes a page, a data file and compilation notes, in its folder here or in its own repository.</li>
+      <li>It edits its own entry in <code>harnesses/manifest.json</code>, with Micah's approval. The hub then loads its data on each visit.</li>
+      <li>When Micah asks for an update, each harness changes only its own compilation.</li>
+    </ol>
+  </section>
+
+  <footer>Breach and Breakout Atlas · <a href="https://github.com/minerclass/breach-breakout-atlas">source</a> · a curated collection, not a census · facts belong to their publishers</footer>
+</main>
+
+<script>
+(function(){
+"use strict";
+const $ = id => document.getElementById(id);
+const GROUPS = {k12:"K-12", he:"Higher education", vend:"Ed vendors and agencies", ai:"AI cases", ctx:"Wider context"};
+const color = g => `var(--${g})`;
+
+function h(tag, attrs, ...kids){
+  const el = document.createElement(tag);
+  for(const [k,v] of Object.entries(attrs||{})){
+    if(v==null||v===false) continue;
+    if(k==="on") for(const [ev,fn] of Object.entries(v)) el.addEventListener(ev,fn);
+    else if(k==="vars") for(const [p,val] of Object.entries(v)) el.style.setProperty(p,val);
+    else el.setAttribute(k, v===true?"":v);
+  }
+  el.append(...kids.flat().filter(k=>k!=null&&k!==false));
+  return el;
+}
+const fill = (id,...kids) => $(id).replaceChildren(...kids.flat().filter(Boolean));
+const safeUrl = u => /^(https?:\/\/|(?![a-z][a-z0-9+.-]*:))/i.test(u||"") ? u : "#";
+const fmtDate = d => d ? new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"}) : "";
+
+/* Loaders: each turns one harness's data file into the hub's common record. A new format needs a loader here. */
+const LOADERS = {
+  "breach-breakout-atlas/1": bundle => (bundle.records||[]).map(r=>({
+    id:r.id,
+    group: r.track==="ai"?"ai":r.track==="context"?"ctx":r.sector==="k12"?"k12":r.sector==="higher-ed"?"he":"vend",
+    organization:r.organization, title:r.title, status:r.status, disclosed:r.disclosed,
+    people: r.people_affected ?? null,
+    category: r.track==="ai"?r.ai_category:r.type,
+    models: [].concat(r.models||[]),
+    state:r.state||null, summary:r.summary, limits:r.limits,
+    sources:(r.sources||[]).map(s=>({url:s.url,title:s.title,publisher:s.publisher,kind:s.kind,read:s.read})),
+    anchor:"#r="+r.id
+  }))
+};
+
+/* Matching */
+const STOP = new Set(["the","of","at","inc","llc","ltd","corp","corporation","company","school","schools","district","public","unit","no","sd","usd","isd","cusd","ccsd"]);
+const words = (text,stop) => new Set(String(text||"").toLowerCase().replace(/&/g," and ").replace(/\([^)]*\)/g," ").split(/[^a-z0-9]+/).filter(w=>w&&!(stop&&stop.has(w))));
+const overlap = (a,b) => { let n=0; for(const x of a) if(b.has(x)) n++; return n };
+function score(a,b){
+  if(a.group!==b.group && (a.group==="ai"||b.group==="ai"||a.group==="ctx"||b.group==="ctx")) return 0;
+  const oa=words(a.organization,STOP), ob=words(b.organization,STOP), common=overlap(oa,ob);
+  const equal = oa.size && common===oa.size && common===ob.size;
+  const subset = common>0 && common===Math.min(oa.size,ob.size) && (a.group==="ai" || common>=2);
+  const urls = new Set(a.sources.map(s=>s.url));
+  const sharedUrl = b.sources.some(s=>urls.has(s.url));
+  const model = overlap(words(a.models.join(" ")),words(b.models.join(" ")));
+  const ta=words(a.title,STOP), tb=words(b.title,STOP), title = overlap(ta,tb)/Math.max(1,new Set([...ta,...tb]).size);
+  if(!equal && !subset && !(sharedUrl && (model||title>=.25))) return 0;
+  const days = Math.abs(Date.parse(a.disclosed)-Date.parse(b.disclosed))/864e5;
+  if(days>75 && !sharedUrl) return 0;
+  /* One lab can report many AI cases, often on one page: require something specific to the case. */
+  if(a.group==="ai" && !model && title<.2) return 0;
+  let s = (equal?.5:subset?.35:0) + (sharedUrl?.4:0) + .2*Math.max(0,1-days/75) + .4*title;
+  if(a.group==="ai" && model) s += .2*model/Math.max(1,words(a.models.join(" ")).size);
+  return s;
+}
+function cluster(harnesses, manual){
+  const keyPair = (x,y) => [x,y].sort().join("|");
+  const link = new Set((manual.link||[]).map(p=>keyPair(...p))), split = new Set((manual.split||[]).map(p=>keyPair(...p)));
+  const clusters = [];
+  for(const hz of harnesses){
+    const candidates = [];
+    hz.records.forEach(r=>{
+      r.key = hz.id+":"+r.id;
+      clusters.forEach(c=>{
+        const others = Object.values(c.by);
+        if(others.some(o=>split.has(keyPair(r.key,o.key)))) return;
+        const forced = others.some(o=>link.has(keyPair(r.key,o.key)));
+        const s = forced ? 10 : Math.max(...others.map(o=>score(r,o)));
+        if(s>=.65) candidates.push({r,c,s});
+      });
+    });
+    candidates.sort((a,b)=>b.s-a.s);
+    const used = new Set();
+    for(const {r,c} of candidates) if(!used.has(r) && !c.by[hz.id]){ c.by[hz.id]=r; used.add(r) }
+    for(const r of hz.records) if(!used.has(r)) clusters.push({by:{[hz.id]:r}});
+  }
+  for(const c of clusters){
+    const list = Object.values(c.by);
+    c.first = list[0];
+    c.latest = list.map(r=>r.disclosed).sort().at(-1);
+    c.diff = new Set();
+    for(const [id,r] of Object.entries(c.by)) for(const o of list){
+      if(o===r) continue;
+      if(r.status!==o.status || r.category!==o.category || Math.abs(Date.parse(r.disclosed)-Date.parse(o.disclosed))>3*864e5 || (r.people!=null&&o.people!=null&&r.people!==o.people)) c.diff.add(id);
+    }
+  }
+  return clusters.sort((a,b)=>b.latest.localeCompare(a.latest));
+}
+
+let HZ = [], CL = [], shown = 60;
+const open = new Set();
+
+function bar(records){
+  return h("div",{class:"stack",role:"img","aria-label":Object.entries(GROUPS).map(([g,l])=>`${l} ${records.filter(r=>r.group===g).length}`).join(", ")},
+    Object.keys(GROUPS).map(g=>{ const n=records.filter(r=>r.group===g).length; return n?h("i",{vars:{flex:String(n),background:color(g)},title:`${GROUPS[g]}: ${n}`}):null }));
+}
+function renderCards(all){
+  fill("cards", all.map(e=>{
+    const ok = e.records;
+    const kids = [h("div",{class:"top"},h("h3",null,e.name),h("span",{class:"pill"+(ok?" on":"")},ok?`Compiled ${fmtDate(e.compiled)}`:e.error?"Could not load":e.note||"Not yet compiled")),
+      h("div",{class:"meta"},[e.model,e.computer].filter(Boolean).map(x=>h("span",null,x)))];
+    if(ok){
+      const src = ok.flatMap(r=>r.sources);
+      kids.push(h("div",{class:"nums"},[[ok.length,"records"],[ok.filter(r=>r.status==="confirmed"&&["k12","he","vend"].includes(r.group)).length,"confirmed education"],[ok.filter(r=>r.group==="ai").length,"AI cases"]].map(([n,l])=>h("div",null,h("b",null,String(n)),h("span",null,l)))),
+        bar(ok),
+        h("p",{class:"small"},`${src.length} citations: ${src.filter(s=>s.kind==="primary").length} primary, ${src.filter(s=>s.kind==="press").length} press, ${src.filter(s=>s.read).length} marked as opened.`));
+    }
+    if(e.error) kids.push(h("p",{class:"small"},e.error));
+    const links = [e.page?h("a",{href:safeUrl(e.page)},"Open page"):null, e.data&&ok?h("a",{href:safeUrl(e.data)},"Data"):null, e.notes?h("a",{href:safeUrl(e.notes)},"Compilation notes"):null].filter(Boolean);
+    if(links.length) kids.push(h("div",{class:"links"},links));
+    return h("article",{class:"card"+(ok?"":" off")},kids);
+  }));
+}
+function renderCombined(){
+  const n = HZ.length;
+  const nums = [[CL.length,"incidents in all"]];
+  if(n>1) nums.push([CL.filter(c=>Object.keys(c.by).length===n).length,`found by all ${n}`],[CL.filter(c=>Object.keys(c.by).length===1).length,"found by only one"],[CL.filter(c=>c.diff.size).length,"with differences"]);
+  fill("totals", nums.map(([v,l])=>h("div",null,h("b",null,String(v)),h("span",null,l))));
+  $("comb-sub").textContent = n>1 ? "Bars show how much of the combined list each harness found. A gap can mean a missed incident or a narrower scope; the compilation notes say which." :
+    n===1 ? "One compilation has loaded so far. Overlap and differences appear when a second joins." : "No compilation could be loaded.";
+  fill("coverage", Object.entries(GROUPS).map(([g,label])=>{
+    const total = CL.filter(c=>c.first.group===g);
+    if(!total.length) return null;
+    return h("div",{class:"covrow"},h("span",null,h("i",{class:"dot",vars:{"--c":color(g)}})," ",label),
+      h("div",{class:"covbars"},HZ.map(hz=>{ const k=total.filter(c=>c.by[hz.id]).length; return h("div",{class:"covbar",vars:{"--c":color(g)}},h("span",null,hz.short),h("span",{class:"tr"},h("i",{vars:{width:(k/total.length*100)+"%"}})),h("span",{class:"n"},`${k} / ${total.length}`)) })));
+  }));
+}
+function filtered(){
+  const g=$("f-group").value, mode=$("f-show").value, q=$("f-q").value.trim().toLowerCase();
+  return CL.filter(c=>{
+    const list=Object.values(c.by);
+    if(g && !list.some(r=>r.group===g)) return false;
+    if(mode==="shared" && list.length<2) return false;
+    if(mode==="single" && list.length!==1) return false;
+    if(mode==="diff" && !c.diff.size) return false;
+    if(mode==="il" && !list.some(r=>r.state==="IL")) return false;
+    return !q || list.some(r=>`${r.organization} ${r.title} ${r.models.join(" ")}`.toLowerCase().includes(q));
+  });
+}
+function versions(c){
+  return h("div",{class:"versions"},HZ.filter(hz=>c.by[hz.id]).map(hz=>{ const r=c.by[hz.id]; return h("article",null,
+    h("span",{class:"eyebrow"},hz.short),h("strong",null,r.title),
+    h("span",{class:"small"},[r.status,r.category,fmtDate(r.disclosed),r.people!=null?r.people.toLocaleString("en-US")+" people":null].filter(Boolean).join(" · ")),
+    r.summary?h("p",{class:"small"},r.summary):null,
+    r.limits?h("p",{class:"small"},"Limits: "+r.limits):null,
+    h("ul",{class:"small"},r.sources.map(s=>h("li",null,h("a",{href:safeUrl(s.url),target:"_blank",rel:"noopener noreferrer"},s.publisher||s.title||s.url)))),
+    hz.page&&r.anchor?h("a",{class:"small",href:safeUrl(hz.page+r.anchor)},"Open on this harness's page"):null) }));
+}
+function renderTable(){
+  const list = filtered();
+  $("shown").textContent = `${list.length} of ${CL.length}`;
+  $("more").hidden = list.length<=shown;
+  $("more").textContent = `Show ${Math.min(60,list.length-shown)} more of ${list.length-shown}`;
+  if(!list.length){ fill("compare",h("p",{class:"empty"},"No incidents match.")); return }
+  const body = [];
+  list.slice(0,shown).forEach(c=>{
+    const r = c.first, isOpen = open.has(r.key);
+    body.push(h("tr",null,
+      h("td",null,h("button",{type:"button",class:"name","aria-expanded":String(isOpen),on:{click:()=>{ isOpen?open.delete(r.key):open.add(r.key); renderTable() }}},r.organization),h("div",{class:"small"},r.title)),
+      h("td",null,h("span",{class:"leg"},h("span",null,h("i",{class:"dot",vars:{"--c":color(r.group)}}),GROUPS[r.group]))),
+      HZ.map(hz=>{ const v=c.by[hz.id]; return v ? h("td",{class:"h"+(c.diff.has(hz.id)?" diff":"")},fmtDate(v.disclosed),h("div",null,v.category),v.status!=="confirmed"?h("div",null,v.status):null,v.people!=null?h("div",null,v.people.toLocaleString("en-US")+" people"):null) : h("td",{class:"h none"},"Not listed") })));
+    if(isOpen) body.push(h("tr",{class:"detail"},h("td",{colspan:String(2+HZ.length)},versions(c))));
+  });
+  fill("compare",h("table",null,h("thead",null,h("tr",null,h("th",null,"Incident"),h("th",null,"Sector"),HZ.map(hz=>h("th",null,hz.short)))),h("tbody",null,body)));
+}
+function downloadCsv(){
+  const cell = v => { let x=v==null?"":String(v); if(/^[=+\-@\t\r]/.test(x)) x="'"+x; return '"'+x.replace(/"/g,'""')+'"' };
+  const cols = ["incident","harness","id","sector","organization","title","status","category","disclosed","people_affected","state","sources"];
+  const lines = [cols.join(",")];
+  filtered().forEach((c,i)=>HZ.forEach(hz=>{ const r=c.by[hz.id]; if(r) lines.push([i+1,hz.id,r.id,GROUPS[r.group],r.organization,r.title,r.status,r.category,r.disclosed,r.people,r.state,r.sources.map(s=>s.url).join(" ")].map(cell).join(",")) }));
+  const a = h("a",{href:URL.createObjectURL(new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv"})),download:"breach-breakout-atlas-combined.csv"});
+  document.body.append(a); a.click(); a.remove();
+}
+
+async function getJson(url){ const res = await fetch(url,{cache:"no-cache"}); if(!res.ok) throw new Error(`${res.status} for ${url}`); return res.json() }
+async function main(){
+  fill("grouplegend",Object.entries(GROUPS).map(([g,l])=>h("span",null,h("i",{vars:{"--c":color(g)}}),l)));
+  fill("f-group",h("option",{value:""},"All sectors"),Object.entries(GROUPS).map(([g,l])=>h("option",{value:g},l)));
+  for(const id of ["f-group","f-show"]) $(id).addEventListener("change",()=>{ shown=60; renderTable() });
+  $("f-q").addEventListener("input",()=>{ shown=60; renderTable() });
+  $("more").addEventListener("click",()=>{ shown+=60; renderTable() });
+  $("csv").addEventListener("click",downloadCsv);
+  let manifest;
+  try{ manifest = await getJson("harnesses/manifest.json") }
+  catch(e){ fill("cards",h("p",{class:"empty"},"The hub could not read its harness list. Opened as a local file, a browser blocks this. Serve the folder with ",h("code",null,"python3 -m http.server 8781")," and visit http://localhost:8781/, or open a compilation page directly: ",h("a",{href:"harnesses/claude-code/index.html"},"Claude Code"),".")); return }
+  const manual = await getJson("harnesses/matches.json").catch(()=>({}));
+  const all = await Promise.all(manifest.harnesses.map(async e=>{
+    if(e.status!=="compiled") return e;
+    try{
+      const load = LOADERS[e.format]; if(!load) throw new Error(`No loader for format ${e.format}`);
+      const records = load(await getJson(e.data)).filter(r=>r.id&&r.organization&&r.disclosed);
+      return {...e,records,short:e.short||e.name};
+    }catch(err){ return {...e,error:err.message} }
+  }));
+  HZ = all.filter(e=>e.records);
+  CL = cluster(HZ, manual);
+  renderCards(all); renderCombined(); renderTable();
+}
+const label = () => { $("theme").textContent = document.documentElement.getAttribute("data-theme")==="light"?"Dark mode":"Light mode" };
+$("theme").addEventListener("click",()=>{ const next=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light"; document.documentElement.setAttribute("data-theme",next); try{localStorage.setItem("bba-theme",next)}catch(e){} label() });
+label(); main();
+})();
+</script>
+</body>
+</html>

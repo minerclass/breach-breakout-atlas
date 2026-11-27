@@ -13,6 +13,19 @@
       "notes": "https://github.com/minerclass/breach-breakout-atlas/blob/main/harnesses/claude-code/COMPILATION.md"
     },
     {
+      "id": "claude-cloud",
+      "name": "Claude (claude.ai cloud session)",
+      "model": "Claude Opus 5.5",
+      "computer": "cloud",
+      "compiled": "2026-11-27",
+      "status": "draft",
+      "format": "breach-breakout-atlas/1",
+      "page": "harnesses/claude-cloud/index.html",
+      "data": "harnesses/claude-cloud/data.json",
+      "notes": "https://github.com/minerclass/breach-breakout-atlas/blob/main/harnesses/claude-cloud/COMPILATION.md",
+      "note": "Draft: 20 of 24 records not yet checked against an opened page"
+    },
+    {
       "id": "codex",
       "name": "Codex",
       "computer": "mac",

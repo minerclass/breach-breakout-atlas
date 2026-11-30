@@ -5,7 +5,7 @@
       "name": "Claude Code",
       "model": "Claude Sonnet 5.5, with research subagents",
       "computer": "mac",
-      "compiled": "2026-11-27",
+      "compiled": "2026-11-29",
       "status": "compiled",
       "format": "breach-breakout-atlas/1",
       "page": "harnesses/claude-code/index.html",

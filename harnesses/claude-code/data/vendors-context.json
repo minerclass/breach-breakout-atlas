@@ -17,7 +17,7 @@
   "state": null,
   "people_affected": null,
   "people_affected_note": "No all-institution total from Instructure or a US regulator was found. Local figures: New York City Public Schools reports about 740 students and 48,000 staff; RTHK reports Hong Kong's privacy commissioner found more than 150,000 students and staff at four institutions. Attacker totals are excluded.",
-  "actor": "ShinyHunters (claimed responsibility; named in the Federal Student Aid alert and FBI PSA)",
+  "actor": "ShinyHunters (claimed responsibility; named in the FBI PSA)",
   "data_involved": [
    "usernames",
    "names",
@@ -28,7 +28,7 @@
    "messages"
   ],
   "summary": "Instructure says a criminal group got into Canvas through Free-For-Teacher accounts, took user data, and on 7 May altered pages some users saw at login; Canvas was briefly taken offline and Free-For-Teacher was permanently discontinued. Instructure announced an agreement with the actor on 11 May, and ED's privacy office, Federal Student Aid, the FBI and House and Senate committee chairs issued letters or alerts. The vendor reported its forensic data review complete on 29 September and was delivering data to remaining affected institutions.",
-  "limits": "Instructure's statements read here do not say money was paid; ED's 12 May letter cites its 'understanding' that the company agreed to pay a ransom and says FERPA violations likely occurred (not a final finding). Data destruction rests on the actor's assurances. Message data was still under review in the vendor FAQ. Instructure says Parchment was not affected. The FBI PSA does not name Canvas. Outcomes of the ED inquiry and congressional requests were not found. 1 May as first disclosure is taken from a college notice quoting Instructure. 29 April is the detection date, not necessarily first access.",
+  "limits": "Instructure's statements read here do not say money was paid; ED's 12 May letter cites its 'understanding' that the company agreed to pay a ransom and says FERPA violations likely occurred (not a final finding). Data destruction rests on the actor's assurances. Message data was still under review in the vendor FAQ. Instructure says Parchment was not affected. The FBI PSA does not name Canvas. The Senate HELP letter repeats the actor's figure of over 275 million people; neither it nor any other count comes from Instructure or a regulator. Outcomes of the ED inquiry and congressional requests were not found. 1 May as first disclosure is taken from a college notice quoting Instructure. 29 April is the detection date, not necessarily first access.",
   "lesson": "Compiler's reading: Free or self-registered accounts that share a production platform need the same identity controls and monitoring as paid tenants, and the federal alert urged multi-factor authentication on all accounts.",
   "sources": [
    {
@@ -120,7 +120,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "ets-california-2026-05",
@@ -195,12 +195,12 @@
   "ai_category": null,
   "models": null,
   "disclosed": "2026-10-02",
-  "occurred": "Access began 14 August 2026; company says contained the next day",
+  "occurred": "Access began 14 August 2026; contained the next day, per SecurityWeek",
   "occurred_start": "2026-08-14",
   "country": "US",
   "state": null,
   "people_affected": 3085266,
-  "people_affected_note": "Total Frontline reported to the Indiana Attorney General, as reported by SecurityWeek (9 November). Earlier filings in other states summed to roughly 1.3 million.",
+  "people_affected_note": "Total affected listed for Frontline in the Indiana Attorney General breach report (66,157 Indiana residents); SecurityWeek reported the same figure on 9 November. Earlier filings in other states summed to roughly 1.3 million.",
   "actor": null,
   "data_involved": [
    "names",
@@ -212,7 +212,7 @@
    "email and home addresses"
   ],
   "summary": "Attackers exploited a flaw in third-party software to reach part of Frontline's environment holding data for its Frontline Central and School Health Management products. The company offered to notify individuals on behalf of districts.",
-  "limits": "The third-party product and the attacker are not named. Data types vary by person and district. The Indiana filing itself was not opened. The California AG copy of the individual notice is a sample marked Draft. First public date rests on press reporting of a district notice.",
+  "limits": "The third-party product and the attacker are not named. Data types vary by person and district. The California AG copy of the individual notice is a sample marked Draft. First public date rests on press reporting of a district notice.",
   "lesson": "Compiler's reading: Districts should know which vendor modules hold staff and student identifiers, how long they are kept, and who notifies families when the vendor is breached.",
   "sources": [
    {
@@ -246,9 +246,17 @@
     "date": "2026-10-26",
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/files/DB-Year-to-Date-Report-Novemver-2026.pdf",
+    "publisher": "Indiana Attorney General",
+    "title": "Data Breach Year to Date Report, November 2026",
+    "date": null,
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "florida-doe-student-aid-2026-10",
@@ -267,7 +275,7 @@
   "country": "US",
   "state": "FL",
   "people_affected": 4900000,
-  "people_affected_note": "Department statement quoted by press: approximately 4.9 million individuals may have been impacted; not all necessarily affected.",
+  "people_affected_note": "Press-reported: a department statement quoted by SecurityWeek and local press says approximately 4.9 million individuals may have been impacted; not all necessarily affected. The department page refused automated access.",
   "actor": null,
   "data_involved": [
    "names",
@@ -321,9 +329,17 @@
     "date": "2026-10-29",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://therecord.media/florida-warns-5-million-affected-financial-aid-site-breach",
+    "publisher": "The Record",
+    "title": "Florida warns that 4.9 million people had Social Security numbers leaked in financial aid site breach",
+    "date": "2026-10-30",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "infinite-campus-2026-03",
@@ -435,9 +451,17 @@
     "date": "2026-04-16",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://therecord.media/mcgraw-hill-data-leak-tied-to-salesforce-misconfiguration",
+    "publisher": "The Record",
+    "title": "Educational company McGraw Hill says Salesforce misconfiguration led to data leak",
+    "date": "2026-04-15",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "mathspace-2026-08",
@@ -570,8 +594,8 @@
   "data_involved": [
    "personal data of pupils at some schools (categories not confirmed)"
   ],
-  "summary": "The authority reset all passwords on the network that provides IT to Northern Ireland schools, locking users out ahead of exams, and later said a targeted attack on a small number of schools was believed to have compromised personal data. Police arrested a 16-year-old on suspicion of Computer Misuse Act offences, and the youth was released on bail.",
-  "limits": "An arrest is not a charge or conviction. The authority could not yet say what data was accessed as of late June. Its own update page refused automated access, so this rests on BBC reporting.",
+  "summary": "The authority reset all passwords on the network that provides IT to Northern Ireland schools, locking users out ahead of exams, and later said a targeted attack on a small number of schools was believed to have compromised personal data. Police arrested a 16-year-old on suspicion of Computer Misuse Act offences, and the youth was released pending further inquiries.",
+  "limits": "An arrest is not a charge or conviction. The authority's position moved from no evidence of data exfiltration (7 April) to some personal data believed compromised (15 April). The authority could not yet say what data was accessed as of late June. Its own update page refused automated access, so this rests on BBC reporting.",
   "lesson": "Compiler's reading: A shared schools network needs a recovery plan that keeps learning materials available during exam periods.",
   "sources": [
    {
@@ -639,7 +663,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "france-education-ministry-2026-07",
@@ -674,9 +698,17 @@
     "date": "2026-08-18",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-le-ministere-de-l-education-nationale-cible-par-une-attaque-100733.html",
+    "publisher": "Le Monde Informatique",
+    "title": "Le ministère de l'Éducation nationale ciblé par une attaque",
+    "date": "2026-08-04",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "bromcom-2026-09",
@@ -689,7 +721,7 @@
   "type": "data-theft",
   "ai_category": null,
   "models": null,
-  "disclosed": "2026-09-24",
+  "disclosed": "2026-10-06",
   "occurred": "Identified 6 September 2026; first access date not stated",
   "occurred_start": null,
   "country": "GB",
@@ -704,7 +736,7 @@
    "internal user and registration reference numbers"
   ],
   "summary": "Bromcom told customers an unauthorized party retrieved email addresses and limited sign-on registration data from a superseded component that was still running. It says its school management information system showed no evidence of compromise and no passwords or tokens were held in the affected component.",
-  "limits": "Number of schools affected not disclosed. Bromcom's FAQ page could not be opened; its statements are known through The Register. The company said it left regulator reporting to schools as data controllers.",
+  "limits": "Number of schools affected not disclosed. The Register mentions a 24 September customer post that was not opened, so the date used is The Register's 6 October report. Bromcom's FAQ page could not be opened; its statements are known through The Register. The company said it left regulator reporting to schools as data controllers.",
   "lesson": "Compiler's reading: Retired features should be switched off, and contracts should say who reports a processor's breach.",
   "sources": [
    {
@@ -724,7 +756,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "turnitin-2026-11",
@@ -762,12 +794,12 @@
     "url": "https://oit.colorado.edu/news/turnitin-security-incident",
     "publisher": "University of Colorado Boulder",
     "title": "Turnitin Security Incident",
-    "date": null,
+    "date": "2026-11-24",
     "kind": "primary",
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "odido-2026-02",
@@ -785,9 +817,9 @@
   "occurred_start": "2026-02-05",
   "country": "NL",
   "state": null,
-  "people_affected": 6200000,
-  "people_affected_note": "Odido figure as told to Dutch outlet Nu.nl and reported by BleepingComputer on 12 February; later revisions not checked.",
-  "actor": null,
+  "people_affected": 6390000,
+  "people_affected_note": "Odido's own update page says about 6.39 million people. The first figure, told to Nu.nl and reported by BleepingComputer on 12 February, was 6.2 million.",
+  "actor": "ShinyHunters (named by Odido)",
   "data_involved": [
    "names",
    "addresses",
@@ -799,7 +831,7 @@
    "passport or driver's license numbers and validity"
   ],
   "summary": "Attackers got into a customer contact system and downloaded personal data on millions of customers. Odido reported the breach to the Dutch data protection authority and said passwords, call records and billing data were not affected.",
-  "limits": "Actor not identified in the sources read, and developments after the first announcement were not checked. Which fields apply varies by customer.",
+  "limits": "Which fields apply varies by customer. Odido revised its count from 6.2 million to about 6.39 million people.",
   "lesson": "Compiler's reading: Customer service systems should not hold full identity document numbers longer than needed.",
   "sources": [
    {
@@ -817,9 +849,17 @@
     "date": null,
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://www.odido.nl/veiligheid/cyberaanval",
+    "publisher": "Odido",
+    "title": "Update over de cyberaanval",
+    "date": "2026-05-26",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "stryker-2026-03",
@@ -881,7 +921,7 @@
   "country": "US",
   "state": null,
   "people_affected": 3756469,
-  "people_affected_note": "US HHS breach tracker figure as reported by SecurityWeek on 19 August; state filings earlier summed to about 350,000.",
+  "people_affected_note": "US HHS breach tracker figure as quoted by SecurityWeek on 19 August; the portal itself did not load for the compiler. State filings earlier summed to about 350,000.",
   "actor": null,
   "data_involved": [
    "names",
@@ -921,7 +961,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "european-commission-cloud-2026-03",
@@ -1137,7 +1177,7 @@
     "url": "https://www.manchesterairport.co.uk/help/data-security-incident/",
     "publisher": "Manchester Airports Group",
     "title": "Manchester Airport Data Security Incident - Update & FAQs",
-    "date": null,
+    "date": "2026-08-27",
     "kind": "primary",
     "read": true
    },
@@ -1158,7 +1198,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "mckesson-2026-08",
@@ -1328,7 +1368,7 @@
     "url": "https://www.connectwise.com/company/trust/advisories",
     "publisher": "ConnectWise",
     "title": "Trust Center: Advisories (Cloud Backup updates from October 16, 2026)",
-    "date": null,
+    "date": "2026-10-16",
     "kind": "primary",
     "read": true
    },
@@ -1341,7 +1381,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "european-commission-ai-assisted-2026-10",
@@ -1392,9 +1432,25 @@
     "date": "2026-11-24",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.cp24.com/news/world/2026/11/19/a-cyberattack-using-artificial-intelligence-targeted-the-eu-in-october-official-says/",
+    "publisher": "CP24 (AP)",
+    "title": "A cyberattack using artificial intelligence targeted the EU in October, official says",
+    "date": "2026-11-19",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown",
+    "publisher": "Euronews",
+    "title": "EU Commission hit by large-scale cyberattack",
+    "date": "2026-11-19",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "kepco-2026-11",
@@ -1413,7 +1469,7 @@
   "country": "KR",
   "state": null,
   "people_affected": 1500000,
-  "people_affected_note": "Approximately 1.5 million, as reported from KEPCO's announcement; reported parts are 650,487 billing-portal customers, 426,827 company representatives and 442,934 listed as employees (SecurityWeek says staff and partner employees).",
+  "people_affected_note": "Approximately 1.5 million, as reported by BleepingComputer and SecurityWeek from KEPCO's announcement, which was not opened. Reported parts are 650,487 billing-portal customers, 426,827 company representatives and 442,934 listed as employees (SecurityWeek says staff and partner employees), which sum to 1,520,248.",
   "actor": null,
   "data_involved": [
    "names",
@@ -1425,7 +1481,7 @@
    "employee IDs"
   ],
   "summary": "An external attacker took data from KEPCO's customer billing portal and procurement system. KEPCO blocked access, suspended the services and reported to authorities, and the privacy commission opened an investigation.",
-  "limits": "Entry method not disclosed. KEPCO referred to advanced AI-driven threats, but SecurityWeek notes it did not confirm AI was used. A forum claimant has not been confirmed as responsible.",
+  "limits": "Entry method not disclosed. The 22 November date is derived from 'Sunday' in BleepingComputer's report; SecurityWeek says KEPCO confirmed the theft on 20 November. KEPCO referred to advanced AI-driven threats, but SecurityWeek notes it did not confirm AI was used. A forum claimant has not been confirmed as responsible.",
   "lesson": "Compiler's reading: Customer and supplier portals holding bank details need separation and export monitoring.",
   "sources": [
    {
@@ -1445,7 +1501,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "peninsula-energy-lance-2026-11",

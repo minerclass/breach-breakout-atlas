@@ -71,7 +71,7 @@
   "country": "US",
   "state": "TX",
   "people_affected": 26629,
-  "people_affected_note": "Texas Attorney General filing figure as reported by DysruptionHub; Comparitech reports the same number. Filing not opened by compiler.",
+  "people_affected_note": "Texas Attorney General filing figure as reported by DysruptionHub and Comparitech; Government Technology, citing the filing, says more than 26,000. The filing itself did not load for the compiler.",
   "actor": "Unresolved; Qilin and WorldLeaks each claimed (per DysruptionHub)",
   "data_involved": [
    "names",
@@ -107,9 +107,17 @@
     "date": "2026-07-22",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.govtech.com/education/k-12/cyber-attack-on-alamo-heights-isd-exposes-personal-data",
+    "publisher": "Government Technology",
+    "title": "Cyber Attack on Alamo Heights ISD Exposes Personal Data",
+    "date": "2026-06-25",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "spring-lake-park-schools-2026-04",
@@ -130,7 +138,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "An outside actor accessed district systems in what the district called a suspected ransomware incident, and staff shut systems down. Classes for about 6,000 students were canceled, along with child care and activities, and schools were reported closed for two days.",
-  "limits": "The district described ransomware as suspected. CBS reports a ransom demand and a district statement of no evidence that personal information was accessed; no actor was named.",
+  "limits": "Government Technology quotes the district describing ransomware as suspected. CBS reports a ransom demand and a district statement of no evidence that personal information was accessed; no actor was named.",
   "lesson": null,
   "sources": [
    {
@@ -153,12 +161,20 @@
     "url": "https://www.cbsnews.com/minnesota/news/delano-schools-closed-cyber-incident/",
     "publisher": "CBS Minnesota",
     "title": "Delano becomes latest Minnesota school district hit by ransomware attack",
-    "date": "2026-05-19",
+    "date": "2026-05-20",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.cbsnews.com/minnesota/news/spring-lake-park-schools-closed-ransomware-attack/",
+    "publisher": "CBS Minnesota",
+    "title": "Spring Lake Park schools to reopen Wednesday after cybersecurity incident",
+    "date": "2026-04-14",
     "kind": "press",
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "kentwood-public-schools-2026-04",
@@ -170,7 +186,7 @@
   "confirmed_by": "organization",
   "type": "insider",
   "disclosed": "2026-04-30",
-  "occurred": "April 2026; exact date not given",
+  "occurred": "Date not given; reported by April 30, 2026",
   "occurred_start": null,
   "country": "US",
   "state": "MI",
@@ -179,7 +195,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "The district said a student used malicious software designed to disrupt its network, affecting Wi-Fi across schools. Outside experts isolated the problem and police were investigating.",
-  "limits": "Single secondary source. The software, method, duration, any data access and any charges are not public in the page read.",
+  "limits": "District statement known through FOX 17 (undated) and DysruptionHub; the police report was not opened. The software, method, duration, any data access and any charges are not public in the page read.",
   "lesson": "Compiler's reading: Students are inside the network perimeter, so segmentation and monitoring of student wireless matter.",
   "sources": [
    {
@@ -189,9 +205,17 @@
     "date": "2026-04-30",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.fox17online.com/news/local-news/wyoming-kentwood-byron-center/kentwood-public-schools-experiencing-wi-fi-issues-after-students-used-malicious-software-on-the-system",
+    "publisher": "FOX 17",
+    "title": "Kentwood Public Schools experiencing Wi-Fi issues after student used 'malicious software' on the system",
+    "date": null,
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "belgrade-sd-44-2026-04",
@@ -212,14 +236,14 @@
   "actor": null,
   "data_involved": null,
   "summary": "The district said malware infected systems in its network, disrupting functions including lunch processing and assignments, with restoration expected to run into June. Trustees authorized $750,000 for security and restoration work.",
-  "limits": "The district was still reviewing whether personal data was affected; it reported no evidence of unauthorized access to its cloud student information system. Ransomware was not confirmed.",
+  "limits": "The district was still reviewing whether personal data was affected; it reported no evidence of unauthorized access to its cloud student information system. Ransomware was not confirmed. The $750,000 authorization rests on DysruptionHub; the board document was not opened. The disclosed date is the district email confirming malware, as reported by KXLF.",
   "lesson": null,
   "sources": [
    {
     "url": "https://www.kbzk.com/news/local-news/belgrade-schools-hit-by-malware-data-breach-under-investigation",
     "publisher": "KBZK",
     "title": "Belgrade schools hit by malware, data breach under investigation",
-    "date": "2026-05-19",
+    "date": null,
     "kind": "press",
     "read": true
    },
@@ -230,9 +254,17 @@
     "date": "2026-05-21",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.kxlf.com/news/local-news/a-look-into-the-malware-attack-budget-deficit-at-belgrade-school-district",
+    "publisher": "KXLF",
+    "title": "A look into the malware attack, budget deficit at Belgrade School District",
+    "date": null,
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "delano-public-schools-2026-05",
@@ -244,7 +276,7 @@
   "confirmed_by": "organization",
   "type": "ransomware",
   "disclosed": "2026-05-19",
-  "occurred": "May 19, 2026; classes canceled May 20",
+  "occurred": "Discovered May 19, 2026 (one outlet says it began Monday evening, May 18); classes canceled May 20",
   "occurred_start": "2026-05-19",
   "country": "US",
   "state": "MN",
@@ -253,14 +285,14 @@
   "actor": "LockBit (claimed; the district spokesperson referred to LockBit when explaining non-payment)",
   "data_involved": null,
   "summary": "District printers began producing ransom messages, systems shut off internet access and classes were canceled for a day. A spokesperson later told Comparitech the district refused a $1.2 million demand because LockBit is sanctioned.",
-  "limits": "Accounts of data theft differ: CBS reports a district update saying data was likely taken but not sensitive student data, while Comparitech quotes the district as confident student and staff data was not compromised.",
+  "limits": "The $1.2 million figure is Comparitech's report of the demand. Accounts of data theft differ: CBS reports a district update saying data was likely taken but not sensitive student data, while Comparitech quotes the district as confident student and staff data was not compromised.",
   "lesson": null,
   "sources": [
    {
     "url": "https://www.cbsnews.com/minnesota/news/delano-schools-closed-cyber-incident/",
     "publisher": "CBS Minnesota",
     "title": "Delano becomes latest Minnesota school district hit by ransomware attack",
-    "date": "2026-05-19",
+    "date": "2026-05-20",
     "kind": "press",
     "read": true
    },
@@ -279,9 +311,17 @@
     "date": "2026-06-10",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://krwc1360.com/delano-public-schools-closed-wednesday-due-to-cyber-incident/",
+    "publisher": "KRWC 1360",
+    "title": "Delano Public Schools Closed Wednesday Due to Cyber Incident",
+    "date": "2026-05-21",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "powys-schools-2026-04",
@@ -320,17 +360,9 @@
     "date": "2026-06-04",
     "kind": "press",
     "read": true
-   },
-   {
-    "url": "https://www.theregister.com/cyber-crime/2026/06/08/ransomware-attack-shuts-illinois-high-school-until-wednesday/5252322",
-    "publisher": "The Register",
-    "title": "Ransomware sends Illinois high school on an early summer vacation",
-    "date": "2026-06-08",
-    "kind": "press",
-    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "evanston-township-hsd-202-2026-06",
@@ -426,9 +458,17 @@
     "date": "2026-06-10",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.publicradioeast.org/2026-06-15/onslow-county-schools-rebuilding-it-network-infrastructure-following-sophisticated-criminal-cyberattack",
+    "publisher": "Public Radio East",
+    "title": "Onslow County Schools rebuilding IT network infrastructure following sophisticated criminal cyberattack.",
+    "date": "2026-06-15",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "reynella-east-college-2026-06",
@@ -441,7 +481,7 @@
   "type": "network-intrusion",
   "disclosed": "2026-06-09",
   "occurred": "June 2026; announced June 9",
-  "occurred_start": "2026-06-09",
+  "occurred_start": null,
   "country": "AU",
   "state": null,
   "people_affected": null,
@@ -449,7 +489,7 @@
   "actor": "Interlock (claimed)",
   "data_involved": null,
   "summary": "The school said a cyber security breach affected all of its computer systems, which were offline for about a week.",
-  "limits": "Single secondary source. The school had not confirmed data theft; the Interlock claim and its data volume are unverified.",
+  "limits": "Cyber Daily quotes the school's letters to families. The school had not confirmed data theft; the Interlock claim and its data volume are unverified.",
   "lesson": null,
   "sources": [
    {
@@ -459,9 +499,25 @@
     "date": "2026-06-23",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.cyberdaily.au/security/13731-parents-warned-after-cyber-security-breach-at-south-australia-s-reynella-east-college",
+    "publisher": "Cyber Daily",
+    "title": "Parents warned after ‘cyber security breach’ at South Australia’s Reynella East College",
+    "date": "2026-06-11",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.cyberdaily.au/security/13937-reynella-east-college-updates-parents-carers-following-june-data-breach",
+    "publisher": "Cyber Daily",
+    "title": "Reynella East College updates parents, carers following June data breach",
+    "date": "2026-07-21",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "peel-dsb-2026-06",
@@ -505,7 +561,7 @@
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "network-intrusion",
-  "disclosed": "2026-06-25",
+  "disclosed": "2026-07-02",
   "occurred": "June 23, 2026; buildings closed June 24",
   "occurred_start": "2026-06-23",
   "country": "US",
@@ -515,7 +571,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "A districtwide network outage that the district attributed to a cyber incident closed all buildings and canceled summer programs and athletics. Most programs resumed June 25.",
-  "limits": "Data access, method, actor and any ransom demand were not disclosed.",
+  "limits": "The district called it a network outage until a July 2 release described a cyber incident, per DysruptionHub's updated page; Signal Akron's 25 June 'cybersecurity breach' wording was the outlet's own. Data access, method, actor and any ransom demand were not disclosed.",
   "lesson": null,
   "sources": [
    {
@@ -535,7 +591,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "access_stated": false
  },
  {
@@ -580,7 +636,7 @@
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "network-intrusion",
-  "disclosed": "2026-07-21",
+  "disclosed": "2026-07-22",
   "occurred": "Unauthorized access discovered July 20, 2026",
   "occurred_start": "2026-07-20",
   "country": "US",
@@ -597,7 +653,7 @@
     "url": "https://www.newschannel5.com/news/first-day-of-school-pushed-back-in-tenn-co-due-to-cyber-attack",
     "publisher": "NewsChannel 5",
     "title": "First day of school pushed back in Tenn. Co. due to cyber attack",
-    "date": "2026-07-23",
+    "date": null,
     "kind": "press",
     "read": true
    },
@@ -608,9 +664,25 @@
     "date": "2026-07-22",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://wpln.org/post/data-breach-delays-start-of-sumner-county-school-year/",
+    "publisher": "WPLN",
+    "title": "Data breach delays start of Sumner County school year",
+    "date": "2026-07-22",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.wsmv.com/2026/07/22/sumner-county-schools-delays-start-year-after-network-data-breach/",
+    "publisher": "WSMV",
+    "title": "Sumner County Schools delays start of year after network data breach",
+    "date": "2026-07-22",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "adams-friendship-2026-08",
@@ -657,9 +729,17 @@
     "date": "2026-10-22",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.wpr.org/news/cybercrime-attacks-on-wisconsin-schools",
+    "publisher": "Wisconsin Public Radio",
+    "title": "A rural school district lost nearly $100K in ‘cybercrime,' 1 of dozens of attacks on Wisconsin schools this year",
+    "date": "2026-10-22",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "newton-county-schools-2026-07",
@@ -679,7 +759,7 @@
   "people_affected_note": null,
   "actor": "Qilin (claimed, per Comparitech)",
   "data_involved": null,
-  "summary": "The district reported a cybersecurity incident affecting its network and took systems offline days before students returned. Comparitech reports more than a week of disruption.",
+  "summary": "The district reported a cybersecurity incident affecting its network and took systems offline around the start of the school year. Comparitech reports more than a week of disruption.",
   "limits": "The district had not confirmed ransomware or data exposure in the pages read; the Qilin attribution is a claim.",
   "lesson": null,
   "sources": [
@@ -698,9 +778,25 @@
     "date": "2026-10-20",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.fox5atlanta.com/news/newton-county-schools-hacking-incident-fbi-joins-investigation",
+    "publisher": "FOX 5 Atlanta",
+    "title": "Newton County Schools hacking incident: FBI joins investigation",
+    "date": "2026-07-27",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.atlantanewsfirst.com/2026/07/28/cybersecurity-incident-impacts-newton-county-schools-digital-network-district-says/",
+    "publisher": "Atlanta News First",
+    "title": "Newton County Schools’ phone service goes out, then is restored on first day of school",
+    "date": "2026-07-28",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "springfield-public-schools-2026-09",
@@ -768,10 +864,10 @@
   "track": "education",
   "sector": "k12",
   "organization": "Slate Valley Unified Union School District",
-  "title": "Vermont district refuses ransom after server attack",
+  "title": "Vermont district refuses ransom after network attack",
   "status": "confirmed",
   "confirmed_by": "organization",
-  "type": "ransomware",
+  "type": "extortion",
   "disclosed": "2026-09-29",
   "occurred": "Began September 3, 2026",
   "occurred_start": "2026-09-03",
@@ -783,8 +879,8 @@
   "data_involved": [
    "current and former teacher personal information"
   ],
-  "summary": "A ransomware group breached a district server, cutting internet and internal platforms for about a week. The district said teachers' personal information was compromised and its board voted not to pay.",
-  "limits": "Attribution rests on the group's own messages. The attacker's headcount figure is excluded, and the number affected had not been established.",
+  "summary": "A group that calls itself a ransomware operation breached the district network, cutting internet and internal platforms for about a week. The district called it an extortion attempt, said teachers' personal information was compromised, and its board voted not to pay.",
+  "limits": "No source read says files were encrypted, so this is classed as extortion. Attribution rests on the group's own messages. The attacker's headcount figure is excluded, and the number affected had not been established.",
   "lesson": null,
   "sources": [
    {
@@ -810,9 +906,17 @@
     "date": "2026-10-20",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.wcax.com/2026/10/02/slate-valley-school-district-refuses-ransom-following-cyberattack/",
+    "publisher": "WCAX",
+    "title": "Slate Valley school district refuses ransom following cyberattack",
+    "date": "2026-10-02",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "spokane-public-schools-2026-09",
@@ -867,9 +971,17 @@
     "date": "2026-10-08",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.govtech.com/education/k-12/spokane-schools-cyber-attack-may-have-compromised-data",
+    "publisher": "Government Technology",
+    "title": "Spokane Schools Cyber Attack May Have Compromised Data",
+    "date": "2026-10-09",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "burnaby-sd-41-2026-09",
@@ -896,7 +1008,7 @@
    "student support and assessment records"
   ],
   "summary": "The district confirmed a ransomware attack in which files with student, family, staff and former-employee information were copied and stolen, including some student support and assessment records. The attackers later claimed to have published files.",
-  "limits": "Number affected is not stated. The district was still confirming what was published. The disclosed date is the district's first website statement about a cyber incident, as reported by CTV on 24 September. Unauthorized activity was reported on 29 September and the data theft on 15 October.",
+  "limits": "Number affected is not stated. The district was still confirming what was published. The disclosed date is the superintendent's 22 September email to families, reported by the Penticton Herald; the district's website statement was first posted on 23 September. Unauthorized activity was reported on 29 September and the data theft on 15 October.",
   "lesson": "Compiler's reading: Years of registration and student-support files increase harm, which argues for retention limits and tighter access.",
   "sources": [
    {
@@ -938,9 +1050,17 @@
     "date": "2026-09-29",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.pentictonherald.ca/spare_news/article_72490107-1159-5314-8698-f7fad3507a87.html",
+    "publisher": "Penticton Herald",
+    "title": "Police and privacy officials alerted to cyber incident at Burnaby school district",
+    "date": "2026-09-25",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "south-carolina-estf-2026-09",
@@ -960,7 +1080,7 @@
   "people_affected_note": null,
   "actor": null,
   "data_involved": null,
-  "summary": "Phishing messages impersonating the state education department or the ClassWallet payment platform targeted providers in the Education Scholarship Trust Fund program, and The 74 reports hackers gained access to some providers' banking information. The department locked accounts for review, delaying payments and access for providers and families.",
+  "summary": "Phishing messages impersonating the state education department or the ClassWallet payment platform targeted providers in the Education Scholarship Trust Fund program, and hackers tried to obtain providers' banking information; how many entered details is not known. The department locked accounts for review, delaying payments and access for providers and families.",
   "limits": "The department said the full impact was still being verified. DysruptionHub, summarising Post and Courier reporting, gives an official estimate of about $100,000 diverted; the compiler did not open the Post and Courier story. Nothing read says ClassWallet itself was breached.",
   "lesson": null,
   "sources": [
@@ -979,9 +1099,17 @@
     "date": "2026-10-13",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.wspa.com/news/links-we-mentioned/sc-dept-of-education-investigating-after-vendor-targeted-by-phishing-campaign/amp/",
+    "publisher": "WSPA 7NEWS",
+    "title": "SC Dept of Education investigating after vendor targeted by phishing campaign",
+    "date": null,
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "jerome-sd-261-2026-10",
@@ -1043,7 +1171,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "The district confirmed a cybersecurity incident and shut off internet access, which also limited phones, email and online learning tools while schools stayed open. Employees reported on-screen messages threatening to leak data.",
-  "limits": "The district had not confirmed data theft, ransomware or an actor in the pages read, and the compiler did not check later updates.",
+  "limits": "The district's 12 November notice says personal information may have been exposed and lists the categories; it does not mention ransomware, and no actor is confirmed. The on-screen leak threats come from DysruptionHub's reporting.",
   "lesson": null,
   "sources": [
    {
@@ -1061,9 +1189,17 @@
     "date": "2026-10-21",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.rvaschools.net/notice-of-cyber-incident",
+    "publisher": "Richmond Public Schools",
+    "title": "Notice of Cyber Incident",
+    "date": "2026-11-12",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "access_stated": false
  },
  {
@@ -1082,10 +1218,10 @@
   "state": "NY",
   "people_affected": null,
   "people_affected_note": null,
-  "actor": null,
+  "actor": "Shiba (claimed, per Government Technology)",
   "data_involved": null,
   "summary": "The superintendent identified a ransomware attack after what first looked like internal technology problems. Classes were canceled Friday and Monday while staff contained the access.",
-  "limits": "Single secondary source citing local outlets. Data affected, actor and any ransom demand are not known.",
+  "limits": "A group calling itself Shiba claimed the attack by email on October 27, and the district said it was dealing with the group directly; its claimed theft of student, parent and staff records is unverified. Data affected and any ransom amount are not confirmed.",
   "lesson": null,
   "sources": [
    {
@@ -1095,9 +1231,25 @@
     "date": "2026-10-22",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.wktv.com/news/crime/oneonta-city-school-district-closed-friday-and-monday-due-to-ransomeware-attack/article_b3e7934d-e73d-4079-9bbc-e12dd041c5b0.html",
+    "publisher": "WKTV",
+    "title": "Oneonta City School District Closed Friday and Monday Due to Ransomeware Attack",
+    "date": "2026-10-22",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.govtech.com/education/k-12/ransomware-group-claims-responsibility-for-oneonta-city-schools-hack",
+    "publisher": "Government Technology",
+    "title": "Ransomware Group Claims Responsibility for Oneonta City Schools Hack",
+    "date": "2026-10-28",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "bristol-trading-with-schools-2026-09",
@@ -1117,8 +1269,8 @@
   "people_affected_note": null,
   "actor": null,
   "data_involved": null,
-  "summary": "An attack on the council's school IT service led to the theft of about 320,000 files that were published online. The council believes 39 schools using its network were affected.",
-  "limits": "Affected people and data types were not yet established. The attack may have been acknowledged before November 4; that earlier notice was not checked.",
+  "summary": "An attack on the council's school IT service led to the theft of about 320,000 files that were published online. The council told 39 schools using its network that they could be affected.",
+  "limits": "Affected people and data types were not yet established. The council says it disconnected all 88 affected schools after the September attack, learned on 30 October that data had been published, and told parents through schools on 3 November. An earlier public acknowledgement of the September attack was not found.",
   "lesson": null,
   "sources": [
    {
@@ -1128,9 +1280,17 @@
     "date": "2026-11-04",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.bristol.gov.uk/school-it-incident",
+    "publisher": "Bristol City Council",
+    "title": "School IT incident",
+    "date": null,
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "new-plymouth-sd-372-2026-11",
@@ -1158,7 +1318,7 @@
     "url": "https://www.npschools.us/apps/news/article/2254438?categoryId=18269",
     "publisher": "New Plymouth School District #372",
     "title": "Cybersecurity Incident",
-    "date": null,
+    "date": "2026-11-10",
     "kind": "primary",
     "read": true
    },
@@ -1171,7 +1331,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "access_stated": false
  },
  {
@@ -1211,9 +1371,17 @@
     "date": "2026-11-16",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.cleveland19.com/2026/11/16/cyber-incident-closes-stark-county-school-district/",
+    "publisher": "Cleveland 19 News",
+    "title": "Stark County school district reopens after ‘cyber incident’",
+    "date": "2026-11-16",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "wilmington-209u-2026-11",
@@ -1283,7 +1451,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "Staff learned from a circulating TikTok video that someone appeared to be accessing files on a Board of Education server. The district disconnected the server and is working with police to determine the extent of the breach.",
-  "limits": "When the access happened, who did it, which files were involved and whether anything was copied are unknown. Nothing read says a student or employee was responsible.",
+  "limits": "When the access happened, who did it, which files were involved and whether anything was copied are unknown. November 21 and 22 are derived from 'Saturday' and 'Sunday evening' in the reports. Nothing read says a student or employee was responsible.",
   "lesson": null,
   "sources": [
    {
@@ -1303,6 +1471,6 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  }
 ]

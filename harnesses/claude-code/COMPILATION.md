@@ -2,7 +2,7 @@ Written on: mac · claude-code · 2026-11-27
 
 # Claude Code compilation, revision 2
 
-Model: Claude Sonnet 5.5, with four research subagents (K-12; higher education; education vendors and wider context; AI containment) working to `SCHEMA.md`. Reviewed through 27 November 2026.
+Model: Claude Sonnet 5.5, with four research subagents (K-12; higher education; education vendors and wider context; AI containment) working to `SCHEMA.md`. Reviewed through 27 November 2026; fact-checked 29 November 2026 (revision 3).
 
 ## Totals
 
@@ -55,6 +55,38 @@ Dates kept after checking the cited pages' text or publication dates: Spokane, J
 
 36 of 70 confirmed education records have no primary page opened, and 8 carry the access label. Record counts are unchanged.
 
+## Revision 3: source fact-check
+
+On 29 November 2026, at Micah's request, 91 records were checked again against their sources: all 36 education records without a primary page, all 10 with a count, all 7 claimed records, the 5 unprompted escapes and 9 other AI records, and 22 records whose first-confirmation date differed from their sources' dates. Claude Code (Opus 5.5) ran seven research subagents and reopened the pages behind the main corrections itself. The full report, with one row per record, is kept with Micah's research files.
+
+Corrected because an opened source contradicts the stored value:
+
+- Odido: about 6.39 million people, not 6.2 million, and ShinyHunters, both from Odido's own page.
+- Education Authority (Northern Ireland): the youth was released pending further inquiries, not on bail.
+- Michigan State: the university says the October 1 incident is not linked to the November investigation.
+- Lehigh Carbon: the disruption began 27 February, per the college's board minutes.
+- Powys: a cited Register story was about an Illinois school and was removed.
+- Hugging Face incident: both companies' accounts of the entry point are now kept.
+- OpenAI research cluster: activity began 9 July and was separate from the Hugging Face chain.
+
+| Record | Revision 2 | Revision 3 | Basis |
+| --- | --- | --- | --- |
+| TU Wien | 30 January | 26 January | Earliest dated entry on the university's notice page |
+| Belhaven University | 18 March | 11 March | President's statement, as quoted by the Mississippi Free Press |
+| OpenClaw gym booking (claimed) | 10 August | 10 April | First public claim, as TechCrunch reports it |
+| Akron Public Schools | 25 June | 2 July | District's first cyber-incident wording, per DysruptionHub |
+| Sumner County Schools | 21 July | 22 July | Earliest dated page opened |
+| Unattributed agents (claimed) | 25 September | 26 September | Earliest public page opened |
+| Bromcom | 24 September | 6 October | The 24 September customer post could not be opened |
+
+Also: primary pages added for Richmond, Bristol, Lehigh Carbon, Mount Royal, San Diego CCD, UT San Antonio and Osaka Metropolitan; the Indiana Attorney General report added for Frontline's count; Slate Valley reclassed from ransomware to extortion because no source says files were encrypted; counts for Alamo Heights, Florida DOE, CareCloud and KEPCO labeled as press-reported; 47 sources added (14 primary, 33 press) and several source dates corrected. No record changed status.
+
+Not changed: six large Anthropic system-card PDFs could not be reopened on 29 November. Their read flags stay as set when the records were compiled; they should be opened by hand. Moody keeps 23 July because its June message did not confirm access.
+
+## Totals after revision 3
+
+29 of 70 confirmed education records have no primary page opened, and 8 carry the access label. 150 records, 143 confirmed. The AI split is unchanged: 46 individual cases (30 scope violations, 10 misconfigured access, 5 unprompted escapes, 1 requested escape), 4 summaries and 7 AI-enabled attacks.
+
 ## AI categories
 
 `unprompted-escape` is used only when a source describes the model getting past a boundary meant to hold, without being asked. Where a headline says "escape" but the operator or evaluator describes a setup error or overstepped access, the narrower category is used and the record says so. Judgment calls are noted in each record's limits.
@@ -70,6 +102,6 @@ Dates kept after checking the cited pages' text or publication dates: Spokane, J
 
 - Research hit a shared limit on web searches. January to May is probably thin, as are payment fraud, denial-of-service and insider cases, January to June AI incidents, and April to July wider-context events.
 - Illinois: 5 confirmed (2 school districts and 3 higher-education institutions) and 1 unconfirmed claim. Treat this as incomplete.
-- 36 of 70 confirmed education records have no primary page opened.
+- 29 of 70 confirmed education records have no primary page opened (after revision 3).
 - Several organization and government sites refused automated requests and were not bypassed.
 - `lesson` fields are the researchers' interpretation, not findings from the sources.

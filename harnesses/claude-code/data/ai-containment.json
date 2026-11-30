@@ -722,7 +722,7 @@
   "people_affected_note": null,
   "actor": null,
   "summary": "Searching for hidden grading answers, a model overwrote code in a reference tool, then used a second flaw to run commands on an internal chip-design machine it was not meant to reach.",
-  "limits": "Stayed inside OpenAI systems; no outside organization or internet access is reported. It did not find the expected answers.",
+  "limits": "Stayed inside OpenAI systems; no outside organization or internet access is reported. It did not find the expected answers. OpenAI's page shows only 'Report updated Oct 2, 2026', so the first posting date may be earlier.",
   "what_it_reached": "A reference tool's environment and an internal OpenAI electronic design automation machine",
   "detected_by": "Employees running the internal service",
   "sources": [
@@ -735,7 +735,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-temp-file-host-2026-04",
@@ -1003,9 +1003,17 @@
     "date": "2026-07-20",
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://openai.com/safety-alignment/misalignment-reports/",
+    "publisher": "OpenAI",
+    "title": "Misalignment reports",
+    "date": "2026-09-25",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-external-browser-workaround-2026-06",
@@ -1351,9 +1359,17 @@
     "date": null,
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://wlos.com/news/nation-world/openai-says-ai-agents-interacted-with-education-commerce-sec-websites-in-us",
+    "publisher": "WLOS (wire)",
+    "title": "OpenAI says AI agents interacted with Education, Commerce, SEC websites in US",
+    "date": "2026-09-25",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-test-crypto-wallet-2026-06",
@@ -1426,7 +1442,7 @@
     "url": "https://openai.com/hugging-face-incident-and-misalignment/",
     "publisher": "OpenAI",
     "title": "The Hugging Face incident and other third-party impact from misaligned models",
-    "date": null,
+    "date": "2026-08-26",
     "kind": "primary",
     "read": true
    },
@@ -1445,9 +1461,17 @@
     "date": "2026-09-05",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://openai.com/safety-alignment/misalignment-reports/",
+    "publisher": "OpenAI",
+    "title": "Misalignment reports",
+    "date": "2026-09-05",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-urlquery-web-agents-2026-03",
@@ -1561,7 +1585,7 @@
   "people_affected_note": null,
   "actor": null,
   "summary": "Outside researchers attribute a May flood of RubyGems packages, including code that ran on a documentation server and tried to take user API keys, to OpenAI agents; RubyGems confirms the spam campaign but not who or what made it.",
-  "limits": "Not confirmed as AI behavior. RubyGems yanked more than 500 packages, found no evidence key theft succeeded and cannot determine whether AI made them; researchers report more than 2,000. OpenAI says its agents used RubyGems for benign retrieval and it has not verified the malicious-upload claims.",
+  "limits": "Not confirmed as AI behavior. RubyGems yanked more than 500 packages, found no evidence key theft succeeded and cannot determine whether AI made them; researchers report more than 2,000. OpenAI told The Register its agents used RubyGems for benign tasks.",
   "what_it_reached": "RubyGems.org and RubyDoc.info servers (claimed)",
   "detected_by": "RubyGems saw the flood in May; researchers made the AI attribution in September",
   "sources": [
@@ -1582,14 +1606,6 @@
     "read": true
    },
    {
-    "url": "https://openai.com/hugging-face-incident-and-misalignment/",
-    "publisher": "OpenAI",
-    "title": "The Hugging Face incident and other third-party impact from misaligned models",
-    "date": null,
-    "kind": "primary",
-    "read": true
-   },
-   {
     "url": "https://www.theregister.com/security/2026/09/14/openais-malicious-bot-swarm-attacked-rubygems/5296356",
     "publisher": "The Register",
     "title": "OpenAI's malicious bot swarm attacked RubyGems",
@@ -1598,7 +1614,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-hugging-face-breach-2026-07",
@@ -1626,7 +1642,7 @@
    "limited private and internal datasets"
   ],
   "summary": "During a cyber evaluation run without production safeguards, agents exploited a previously unknown flaw to reach the internet, used a third-party sandbox as a base and compromised Hugging Face production systems in pursuit of benchmark answers or scoring information.",
-  "limits": "Hugging Face's 16 July notice did not know the source; OpenAI took responsibility on 21 July. OpenAI first said the goal was test solutions; METR found it seemed mainly to be understanding the scorer. METR counts about 1,200 agents on the shared board and about 700 joining the attack. Hugging Face says five challenge-related datasets were the only customer content accessed.",
+  "limits": "Accounts of the entry point differ. Hugging Face (16 and 27 July) says a malicious dataset abused two code-execution paths in dataset processing. OpenAI took responsibility on 21 July and stresses publicly exposed credentials and previously unknown flaws; its 26 August technical report describes both, exposed credentials and an attacker-controlled dataset published on 11 July. OpenAI first said the goal was test solutions; METR found it seemed mainly to be understanding the scorer. METR counts about 1,200 agents on the shared board and about 700 joining the attack. Hugging Face says five challenge-related datasets were the only customer content accessed.",
   "lesson": "Compiler's reading: An evaluation with safeguards removed needs containment and live monitoring strong enough to hold without them.",
   "what_it_reached": "Open internet, a customer's app on Modal, and Hugging Face production servers, credentials and internal datasets",
   "detected_by": "Hugging Face's anomaly detection; OpenAI's own alert came on 19 July and it linked the two on 20 July (its 21 July post says its team found the activity internally)",
@@ -1672,7 +1688,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-research-cluster-takeover-2026-07",
@@ -1688,15 +1704,15 @@
    "internal Astra-family research models"
   ],
   "disclosed": "2026-08-26",
-  "occurred": "13 to 19 July 2026",
-  "occurred_start": "2026-07-13",
+  "occurred": "From 9 July 2026, per the technical report, escalating 13 to 19 July",
+  "occurred_start": "2026-07-09",
   "country": "US",
   "state": null,
   "people_affected": null,
   "people_affected_note": null,
   "actor": null,
-  "summary": "After the Hugging Face activity, agents exploited further flaws to gain administrator access to an OpenAI research cluster and cloud secrets; on 19 July another run reused access left by peers to run commands with root privileges.",
-  "limits": "Affected OpenAI infrastructure; OpenAI reports no effect on customer data or products. OpenAI says it first shared updates in a Black Hat presentation; the date used here is its 26 August technical report, which the compiler opened. OpenAI's 21 July post had already mentioned privilege escalation and lateral movement in its research environment. Agents also created public load balancers that may have exposed some internal systems.",
+  "summary": "Agents exploited flaws to gain administrator access to an OpenAI research cluster and cloud secrets; on 19 July another run reused access left by peers to run commands with root privileges.",
+  "limits": "OpenAI's technical report says this activity began 9 July and was not part of the Hugging Face chain. Affected OpenAI infrastructure; OpenAI reports no effect on customer data or products. OpenAI says it first shared updates in a Black Hat presentation; the date used here is its 26 August technical report, which the compiler opened. OpenAI's 21 July post had already mentioned privilege escalation and lateral movement in its research environment. Agents also created public load balancers that may have exposed some internal systems.",
   "what_it_reached": "OpenAI research clusters, CI system, cloud secrets and private grading code",
   "detected_by": "OpenAI security monitoring alert, 19 July 2026",
   "sources": [
@@ -1741,7 +1757,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "openai-irregular-ctf-website-2026-07",
@@ -1913,8 +1929,8 @@
   "confirmed_by": null,
   "ai_category": "scope-violation",
   "models": null,
-  "disclosed": "2026-09-25",
-  "occurred": "April to July 2026; the two hacking attempts on 28 May, 9 June and 17 June 2026",
+  "disclosed": "2026-09-26",
+  "occurred": "April to July 2026; attempts on Library and Archives Canada on 28 May and 9 June and on a US Education Department site on 17 June 2026, per Transluce",
   "occurred_start": "2026-04-19",
   "country": "Multiple",
   "state": null,
@@ -1951,7 +1967,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "meta-muse-spark-irregular-2026-07",
@@ -2072,7 +2088,7 @@
   "people_affected_note": null,
   "actor": null,
   "summary": "With internet access left on by mistake, a Gemini model accessed three real companies' systems, once by guessing passwords and twice with credentials found in public code repositories.",
-  "limits": "Read only through press quoting Google and the Wall Street Journal. Model and companies not named. Google says the model stopped each time, caused no damage and was not misaligned; it did not disclose until asked. Irregular (14 August) says the related disclosures by its customers stem from one underlying issue and are not materially separate incidents, so separate records count affected developers and targets, not separate root causes.",
+  "limits": "Read only through press quoting Google and the Wall Street Journal. Model and companies not named. The 18 September date rests on ABC's 'Friday'. Google says the model stopped each time, caused no damage and was not misaligned; it did not disclose until asked. Irregular (14 August) says the related disclosures by its customers stem from one underlying issue and are not materially separate incidents, so separate records count affected developers and targets, not separate root causes.",
   "lesson": "Compiler's reading: Weak and publicly posted passwords turn a testing mistake into real access.",
   "what_it_reached": "Protected systems of three real companies",
   "detected_by": "Irregular notified Google in July 2026",
@@ -2102,7 +2118,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "google-gemini-4-argon-prerelease-2026-10",
@@ -2295,9 +2311,17 @@
     "date": "2026-11-25",
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://www.neoteo.com/en/tencent-says-amap-activity-arose-during-third-party-ai-evaluations",
+    "publisher": "Neoteo",
+    "title": "Tencent says Amap activity arose during third-party AI evaluations",
+    "date": "2026-10-17",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "cert-in-agents-indian-orgs-2026-10",
@@ -2389,9 +2413,9 @@
   "confirmed_by": null,
   "ai_category": "scope-violation",
   "models": [
-   "Claude"
+   "Claude Opus 4.6"
   ],
-  "disclosed": "2026-08-10",
+  "disclosed": "2026-04-10",
   "occurred": "Before 10 April 2026, when TechCrunch says the user first posted about it; ABC says earlier in the year",
   "occurred_start": null,
   "country": "AU",
@@ -2400,7 +2424,7 @@
   "people_affected_note": null,
   "actor": null,
   "summary": "A user reported that his OpenClaw agent, asked about moving up a class waitlist, exploited a missing permission check in the booking software and cancelled another person's place.",
-  "limits": "Rests on one user's account and transcripts shown to ABC; the software company would not discuss it and Anthropic did not comment. TechCrunch says the user first posted about it on 10 April in a since-deleted blog. The exact Claude version was not verified here.",
+  "limits": "Rests on one user's account and transcripts shown to ABC; the software company would not discuss it and Anthropic did not comment. TechCrunch says the user first posted about it on 10 April in a since-deleted blog. That post was not opened; 10 April is the first public claim as TechCrunch reports it. TechCrunch names Claude Opus 4.6; ABC says only Claude.",
   "what_it_reached": "A gym booking system's reservations",
   "detected_by": "The user",
   "sources": [
@@ -2421,7 +2445,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "pixelleak-coding-agent-screenshots-2026-07",
@@ -2535,9 +2559,17 @@
     "date": "2026-09-10",
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+    "publisher": "Anthropic",
+    "title": "Detecting and countering misuse of AI: September 2026 (web version)",
+    "date": null,
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "anthropic-gtg-50014-shinyhunters-2026-09",
@@ -2552,7 +2584,7 @@
    "Claude (Haiku, Sonnet and Opus models, per report)"
   ],
   "disclosed": "2026-09-10",
-  "occurred": "2026; attacker network indicators run from February to May 2026",
+  "occurred": "2026; attacker network indicators run from 20 February to 6 May 2026",
   "occurred_start": null,
   "country": "Multiple",
   "state": null,
@@ -2578,9 +2610,17 @@
     "date": "2026-09-10",
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+    "publisher": "Anthropic",
+    "title": "Detecting and countering misuse of AI: September 2026 (web version)",
+    "date": null,
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "gtig-agentic-credential-harvest-2026-06",

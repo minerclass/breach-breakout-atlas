@@ -8,7 +8,7 @@
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "account-compromise",
-  "disclosed": "2026-01-30",
+  "disclosed": "2026-01-26",
   "occurred": "On or before January 21, 2026; detected January 23",
   "occurred_start": "2026-01-21",
   "country": "AT",
@@ -23,7 +23,7 @@
    "staff job and work contact details"
   ],
   "summary": "An attacker gained unauthorized access to administrative Active Directory accounts. The university reset all central staff and student passwords on January 30.",
-  "limits": "The investigation found no indication of large-scale data access but could not rule it out. No actor was named. The disclosure date is the earliest dated entry on the notice page.",
+  "limits": "The investigation found no indication of large-scale data access but could not rule it out. No actor was named. The disclosure date is the earliest dated entry on the notice page (26 January), which says accounts were blocked and the incident reported to the data protection authority.",
   "lesson": "Compiler's reading: Administrator accounts in the directory service need separate, strongly authenticated access and monitoring.",
   "sources": [
    {
@@ -33,9 +33,17 @@
     "date": null,
     "kind": "primary",
     "read": true
+   },
+   {
+    "url": "https://www.notebookcheck.com/Angreifer-hacken-Netzwerk-der-TU-Wien.1217040.0.html",
+    "publisher": "Notebookcheck",
+    "title": "Angreifer hacken Netzwerk der TU Wien",
+    "date": "2026-01-31",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "sapienza-rome-2026-02",
@@ -94,7 +102,7 @@
   "confirmed_by": "organization",
   "type": "ransomware",
   "disclosed": "2026-02-19",
-  "occurred": "Unauthorized access between February 11 and February 19, 2026",
+  "occurred": "Breach dates listed as February 11 and February 19, 2026",
   "occurred_start": "2026-02-11",
   "country": "US",
   "state": "MS",
@@ -156,9 +164,17 @@
     "date": "2026-02-20",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.mississippifreepress.org/university-of-mississippi-medical-center-hit-by-ransomware-attack-closes-clinics-and-cancels-services/",
+    "publisher": "Mississippi Free Press",
+    "title": "Surgeries Canceled, Clinics Closed After University of Mississippi Medical Center Suffers Ransomware Attack",
+    "date": "2026-02-19",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "ccbc-2026-03",
@@ -219,8 +235,8 @@
   "confirmed_by": "organization",
   "type": "network-intrusion",
   "disclosed": "2026-03-10",
-  "occurred": "IT disruption beginning about March 4, 2026",
-  "occurred_start": null,
+  "occurred": "IT disruption beginning February 27, 2026, per the college board minutes; sites closed from March 4",
+  "occurred_start": "2026-02-27",
   "country": "US",
   "state": "PA",
   "people_affected": null,
@@ -228,7 +244,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "The college closed its sites and moved classes online during an IT disruption. A trustee told a school board a data breach caused it, and the college cited an ongoing forensic investigation with cyber specialists.",
-  "limits": "The word breach comes from a trustee's remarks reported by local television; the college's quoted statements say IT disruption. Whether data was lost was unknown, and no actor was confirmed.",
+  "limits": "The word breach comes from a trustee's remarks reported by local television; the college's quoted statements and its March board minutes say IT disruption. Whether data was lost was unknown, and no actor was confirmed.",
   "lesson": "Compiler's reading: Cloud tools that stay available can keep instruction going while campus systems are rebuilt.",
   "sources": [
    {
@@ -246,9 +262,25 @@
     "date": "2026-03-11",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.lccc.edu/wp-content/uploads/Board-Meeting-Minutes-March-2026-with-Resolutions.pdf",
+    "publisher": "Lehigh Carbon Community College",
+    "title": "Minutes of the Meeting of the Board of Trustees, March 5, 2026",
+    "date": "2026-03-05",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.tnonline.com/?p=280830",
+    "publisher": "The Times News",
+    "title": "LCCC main campus open, other sites remain online",
+    "date": "2026-03-10",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "access_stated": false
  },
  {
@@ -260,7 +292,7 @@
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "network-intrusion",
-  "disclosed": "2026-03-18",
+  "disclosed": "2026-03-11",
   "occurred": "Identified March 6, 2026",
   "occurred_start": "2026-03-06",
   "country": "US",
@@ -270,7 +302,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "Belhaven suspended access to parts of its internal network after identifying a cybersecurity incident and engaged specialists and law enforcement. Some services were still unavailable on March 18, when online classes were set to resume the next day.",
-  "limits": "The university reported no evidence at that stage that personal information was compromised. Attack type and actor were not confirmed. An earlier public notice may predate the March 18 report.",
+  "limits": "The university reported no evidence at that stage that personal information was compromised. Attack type and actor were not confirmed. The March 11 date is the president's statement as quoted by the Mississippi Free Press; the original statement was not opened.",
   "lesson": "Compiler's reading: Online course delivery needs a fallback that does not depend on the campus network.",
   "sources": [
    {
@@ -280,9 +312,17 @@
     "date": "2026-03-18",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.mississippifreepress.org/belhaven-resuming-online-classes-after-cyberattack/",
+    "publisher": "Mississippi Free Press",
+    "title": "Belhaven Resuming Online Classes After Cyberattack",
+    "date": "2026-03-18",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "access_stated": false
  },
  {
@@ -361,7 +401,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "The district disabled its network after attacks that it believes entered through a vendor, during finals week. Network access was restored in phases starting May 13.",
-  "limits": "The district said no personal information was accessed. The vendor and actor were not named. It is separate from the Canvas vendor breach the same week.",
+  "limits": "The district said no personal information was accessed. The vendor and actor were not named; the vendor entry point comes from the district as quoted by Times of San Diego. It is separate from the Canvas vendor breach the same week.",
   "lesson": "Compiler's reading: Vendor connections into the district network need segmentation and monitoring, and a first containment should be verified before reconnecting.",
   "sources": [
    {
@@ -379,9 +419,17 @@
     "date": "2026-05-18",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://mysdccd.atlassian.net/wiki/spaces/MYS/pages/3293511703/San+Diego+Community+College+District+Cybersecurity+Update",
+    "publisher": "San Diego Community College District",
+    "title": "San Diego Community College District Cybersecurity Update",
+    "date": "2026-05-04",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "southern-california-uhs-2026-03",
@@ -540,9 +588,17 @@
     "date": "2026-06-12",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.ladbible.com/news/university-nottingham-cyber-attack-students-098853-20260610",
+    "publisher": "LADbible",
+    "title": "Thousands of university students placed at financial risk after vicious cyber attack",
+    "date": "2026-06-10",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "houston-city-college-2026-06",
@@ -626,7 +682,7 @@
   "confirmed_by": "organization",
   "type": "ransomware",
   "disclosed": "2026-06-18",
-  "occurred": "June 17, 2026",
+  "occurred": "Identified June 17, 2026; the university says unauthorized activity began earlier",
   "occurred_start": "2026-06-17",
   "country": "CA",
   "state": null,
@@ -634,10 +690,10 @@
   "people_affected_note": null,
   "actor": "CMD Organization (claimed)",
   "data_involved": [
-   "files in shared-drive folders of students, employees and others"
+   "data in certain folders on the university H drive, including employee and student data"
   ],
-  "summary": "Attackers disrupted university systems, took data from folders on a shared drive used by students and employees, and wiped drives. The university later confirmed it was a ransomware attack.",
-  "limits": "No total was published. CMD Organization's claim of over 10 TB and its ransom demand are not confirmed by the university.",
+  "summary": "Attackers disrupted university systems, took data from certain folders on the university's H drive and deleted a departmental J drive. The university later confirmed it was a ransomware attack.",
+  "limits": "No total was published. The university says it has no evidence the deleted J drive data was accessed. CMD Organization's claim of over 10 TB and its ransom demand are not confirmed by the university.",
   "lesson": "Compiler's reading: Offline or immutable backups protect against attackers who delete originals.",
   "sources": [
    {
@@ -655,9 +711,17 @@
     "date": "2026-07-09",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.mtroyal.ca/CyberIncident",
+    "publisher": "Mount Royal University",
+    "title": "Cyber incident information",
+    "date": null,
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "moody-bible-institute-2026-06",
@@ -725,9 +789,17 @@
     "date": "2026-06-18",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.theregister.com/a/5266827",
+    "publisher": "The Register",
+    "title": "Moody Bible Institute breach leaves 2.3M accounts needing salvation, says cyber expert",
+    "date": "2026-07-06",
+    "kind": "press",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "glendale-cc-2026-06",
@@ -795,8 +867,8 @@
   "confirmed_by": "organization",
   "type": "network-intrusion",
   "disclosed": "2026-07-30",
-  "occurred": "Detected July 30, 2026",
-  "occurred_start": "2026-07-30",
+  "occurred": "Network disruption announced July 30, 2026; detection date not stated",
+  "occurred_start": null,
   "country": "US",
   "state": "OK",
   "people_affected": null,
@@ -832,7 +904,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "brazosport-college-2026-08",
@@ -897,7 +969,7 @@
   "track": "education",
   "sector": "higher-ed",
   "organization": "The University of Texas at San Antonio",
-  "title": "Intrusion forces UT San Antonio to delay start of fall semester",
+  "title": "Attempted intrusion forces UT San Antonio to delay fall semester",
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "network-intrusion",
@@ -911,7 +983,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "UT San Antonio detected unauthorized activity at the edge of its network, took systems and services offline, and moved the first day of classes from August 19 to August 24. The chief of the Texas Cyber Command said the university had suffered a breach.",
-  "limits": "The university described attempted activity stopped before core systems and reported no evidence that data was accessed or taken, which differs in emphasis from the state official's wording. No actor was named. The start date reflects the weekend of detection.",
+  "limits": "The university described attempted activity stopped before core systems and reported no evidence that data was accessed or taken, which differs in emphasis from the state official's wording. The Texas Cyber Command statement is known only through News 4 San Antonio. No actor was named. The start date reflects the weekend of detection.",
   "lesson": "Compiler's reading: Continuity plans should assume containment itself can take down phones, password resets and payments.",
   "sources": [
    {
@@ -937,9 +1009,17 @@
     "date": "2026-08-19",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://news.utsa.edu/2026/08/university-leaders-provide-important-update-on-university-technology-solutions/",
+    "publisher": "UT San Antonio",
+    "title": "University leaders provide important update on university technology solutions",
+    "date": "2026-08-17",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "access_stated": false
  },
  {
@@ -1123,7 +1203,7 @@
   "track": "education",
   "sector": "higher-ed",
   "organization": "Osaka Metropolitan University",
-  "title": "Ransomware cancels classes at Osaka Metropolitan University",
+  "title": "Suspected ransomware cancels classes at Osaka Metropolitan University",
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "ransomware",
@@ -1137,7 +1217,7 @@
   "actor": null,
   "data_involved": null,
   "summary": "A ransomware attack on the university's virtualization infrastructure took down its network, email, websites and many academic and administrative systems, and classes were canceled for several days.",
-  "limits": "The university had not confirmed that personal data was stolen. Japanese media, citing university officials, said data on at least 130,000 people may have been exposed. The October 6 disclosure date reflects the earliest report read.",
+  "limits": "The university's 2 October notice described a large-scale failure with the cause under investigation; ransomware is the university's stated belief as reported. The university had not confirmed that personal data was stolen. Japanese media, citing university officials, said data on at least 130,000 people may have been exposed. The October 6 disclosure date reflects the earliest report read.",
   "lesson": "Compiler's reading: Virtualization management systems are a single point of failure and need isolated administration and backups.",
   "sources": [
    {
@@ -1155,9 +1235,17 @@
     "date": "2026-10-07",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://e.omu.ac.jp/announce/?p=1",
+    "publisher": "Osaka Metropolitan University",
+    "title": "基盤及び各種学内システムの障害について（大規模障害発生）",
+    "date": "2026-10-02",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "university-of-copenhagen-2026-10",
@@ -1268,7 +1356,7 @@
    "personal information (types not yet stated)"
   ],
   "summary": "UT Arlington took its MachForms online forms service and some other systems offline. By November 13 it said its investigation indicated personal information was accessed.",
-  "limits": "The types of information and number of people had not been determined. Qilin's claim is unverified. The October 29 first-acknowledgment date comes from a trade site's timeline.",
+  "limits": "The types of information and number of people had not been determined. Qilin's claim is unverified. The October 29 first acknowledgment is the earliest entry on the university's cybersecurity updates page.",
   "lesson": "Compiler's reading: Web form tools collect personal data and need patching, access review and retention limits.",
   "sources": [
    {
@@ -1294,9 +1382,17 @@
     "date": "2026-11-04",
     "kind": "press",
     "read": true
+   },
+   {
+    "url": "https://www.uta.edu/cybersecurity",
+    "publisher": "UT Arlington",
+    "title": "Cybersecurity updates",
+    "date": "2026-10-29",
+    "kind": "primary",
+    "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "michigan-state-university-2026-11",
@@ -1307,7 +1403,7 @@
   "status": "claimed",
   "type": "extortion",
   "disclosed": "2026-11-01",
-  "occurred": "Around October 1, 2026, when campus-wide password resets were ordered",
+  "occurred": "Under investigation as a November 3 incident; MSU says it has no reason to believe an October 1 password-reset incident is linked",
   "occurred_start": null,
   "country": "US",
   "state": "MI",
@@ -1315,8 +1411,8 @@
   "people_affected_note": null,
   "actor": "BYOD (claimed)",
   "data_involved": null,
-  "summary": "The BYOD group listed Michigan State on its leak site. The university linked the claim to suspicious activity that prompted campus-wide password resets, and later said contact and demographic information may have been exposed.",
-  "limits": "Kept as claimed because the university has described only suspicious activity, a potential credential compromise and possible exposure. The group's figure of 1.3 million students is unverified. Reports differ on how the November 3 and October dates relate.",
+  "summary": "The BYOD group listed Michigan State on its leak site. The university, working with the FBI on a November 3 cybersecurity threat, later said contact and demographic information may have been exposed, and said an earlier October 1 incident did not appear to be linked.",
+  "limits": "Kept as claimed because the university has described possible exposure, not confirmed theft, and said it had no evidence other data was accessed. The group's figure of 1.3 million students is unverified. Reports place the leak-site listing on 1 or 2 November.",
   "lesson": "Compiler's reading: Forced password resets and longer passphrases are a quick response to suspected credential compromise.",
   "sources": [
    {
@@ -1344,7 +1440,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "york-university-2026-10",
@@ -1371,14 +1467,14 @@
    "government ID and financial account information for some"
   ],
   "summary": "An unauthorized actor accessed departmental online forms and stole personal information submitted through 14 university websites, in some cases dating back to 2007. York said it is notifying those affected.",
-  "limits": "No total or actor was published. When the access began is not stated; the date given is discovery.",
+  "limits": "No total or actor was published. The 6 November date rests on BleepingComputer saying York announced on a Friday. When the access began is not stated; the date given is discovery.",
   "lesson": "Compiler's reading: Old form submissions should be purged on a schedule.",
   "sources": [
    {
     "url": "https://www.yorku.ca/uit/infosec/incident-faq/",
     "publisher": "York University",
     "title": "Cybersecurity Incident",
-    "date": "2026-11-06",
+    "date": null,
     "kind": "primary",
     "read": true
    },
@@ -1391,7 +1487,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "uchicago-computer-science-2026-11",

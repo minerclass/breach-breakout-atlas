@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-11-27",
-  "revision": 2,
+  "asOf": "2026-11-29",
+  "revision": 3,
   "eyebrow": "Claude Code compilation · public sources · incidents since January 2026",
   "lede": "Confirmed cyber incidents at school districts, colleges and the vendors they depend on, set beside documented cases of AI models crossing the boundaries of their tests. Each record says who confirmed it, what is still unknown, and where to read it.",
-  "scope": "A curated collection reviewed through 27 November 2026. It is not a census, so counts show what was gathered, not how often attacks happen.",
+  "scope": "A curated collection reviewed through 29 November 2026. It is not a census, so counts show what was gathered, not how often attacks happen.",
   "findings": [
     {
       "title": "One vendor can reach many schools",
-      "text": "The Canvas intrusions drew letters and alerts from federal education offices and congressional committee chairs, with no all-institution count found. Frontline's Indiana filing, as reported by press, lists 3,085,266 people.",
+      "text": "The Canvas intrusions drew letters and alerts from federal education offices and congressional committee chairs, with no all-institution count from Instructure or a regulator. Frontline's total in the Indiana Attorney General's breach report is 3,085,266 people.",
       "records": [
         "instructure-canvas-2026-04",
         "frontline-education-2026-08"
@@ -15,7 +15,7 @@
     },
     {
       "title": "School confirmations are often thin",
-      "text": "36 of 70 confirmed education records rest on press reporting with no primary page opened. In 8, the institution or a source describes an incident without establishing that anyone got into systems or data.",
+      "text": "29 of 70 confirmed education records rest on press reporting with no primary page opened. In 8, the institution or a source describes an incident without establishing that anyone got into systems or data.",
       "records": []
     },
     {
@@ -42,7 +42,7 @@
     "One record per incident. School notices that stem from a vendor breach sit with the vendor. A record that summarizes several AI incidents is labeled and left out of AI case counts.",
     "AI involvement in a school incident is never inferred. It appears only where a source says so.",
     "Dots and lists use the date of first public confirmation as the compiler found it. The event itself is often earlier.",
-    "Research was done by Claude Code subagents and checked by an automated re-fetch for organization names and stated counts, plus a manual sample. That check does not prove every sentence; open the sources before relying on a record.",
+    "Research was done by Claude Code subagents and checked by an automated re-fetch for organization names and stated counts, plus a manual sample. On 29 November 2026, 91 records were checked again against their sources (see the changelog). That check does not prove every sentence; open the sources before relying on a record.",
     "To update: follow UPDATING.md, which includes a paste-ready request. Updates are manual."
   ],
   "changelog": [
@@ -55,6 +55,11 @@
       "revision": 2,
       "date": "2026-11-27",
       "note": "Cross-checked dates that differ from the Codex, Cursor and Antigravity collections. Moved three first-confirmation dates earlier (Burnaby, Infinite Campus, CareCloud), added the Spokane district's 8 October statement on compromised data, and corrected Vanderbilt's type before first publication."
+    },
+    {
+      "revision": 3,
+      "date": "2026-11-29",
+      "note": "Fact-checked 91 records against their sources. Corrected values an opened source contradicts (Odido's count and actor, the Northern Ireland arrest outcome, Michigan State's dates, Lehigh Carbon's start date, a Powys source about another incident, the Hugging Face entry-point accounts), moved first-confirmation dates for seven records, reclassed Slate Valley as extortion, added primary pages for seven education records and the Indiana filing for Frontline, and labeled press-reported counts."
     }
   ],
   "footer": "facts belong to their publishers",

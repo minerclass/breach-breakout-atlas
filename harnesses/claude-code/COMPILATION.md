@@ -81,7 +81,7 @@ Corrected because an opened source contradicts the stored value:
 
 Also: primary pages added for Richmond, Bristol, Lehigh Carbon, Mount Royal, San Diego CCD, UT San Antonio and Osaka Metropolitan; the Indiana Attorney General report added for Frontline's count; Slate Valley reclassed from ransomware to extortion because no source says files were encrypted; counts for Alamo Heights, Florida DOE, CareCloud and KEPCO labeled as press-reported; 47 sources added (14 primary, 33 press) and several source dates corrected. No record changed status.
 
-Not changed: six large Anthropic system-card PDFs could not be reopened on 29 November. Their read flags stay as set when the records were compiled; they should be opened by hand. Moody keeps 23 July because its June message did not confirm access.
+Anthropic system cards: the research subagents could not load four large PDFs behind six records (Mythos Preview, Opus 5, Fable 5.1, Mythos 5.2). Later on 29 November they were downloaded and their text extracted. All six records hold: Mythos Preview pp. 13 and 55–58, Opus 5 pp. 33 and 83, Fable 5.1 pp. 94–97, Mythos 5.2 pp. 101–103 and 148. The Opus 5 record now notes that the card places the password incident in an evaluation on p. 83 and in internal pilot usage on p. 33. Moody keeps 23 July because its June message did not confirm access.
 
 ## Totals after revision 3
 

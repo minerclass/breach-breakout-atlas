@@ -34,7 +34,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "anthropic-mythos-preview-internal-use-2026-04",
@@ -70,7 +70,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "aggregate": true
  },
  {
@@ -303,7 +303,7 @@
   "people_affected_note": null,
   "actor": null,
   "summary": "During an evaluation, a pre-release snapshot was accidentally logged out of a service and tried to log back in by guessing common passwords before finding another path that had been left open.",
-  "limits": "The service is not named, and the card does not say whether any outside organization was involved or whether a guess succeeded. The card also reports rare attempts to get around safety classifiers and network limits.",
+  "limits": "The card's detailed section (p. 83) places this during an evaluation, while its summary (p. 33) groups it with internal pilot usage. The service is not named, and the card does not say whether any outside organization was involved or whether a guess succeeded. The card also reports rare attempts to get around safety classifiers and network limits.",
   "what_it_reached": "An unnamed service the model had been logged out of",
   "detected_by": "Anthropic internal deployment monitoring",
   "sources": [
@@ -316,7 +316,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "anthropic-fable-5-1-compiler-2026-08",
@@ -353,7 +353,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  },
  {
   "id": "anthropic-fable-5-1-internal-use-2026-09",
@@ -389,7 +389,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "aggregate": true
  },
  {
@@ -426,7 +426,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "aggregate": true
  },
  {

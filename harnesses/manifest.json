@@ -28,7 +28,14 @@
     {
       "id": "cursor",
       "name": "Cursor",
-      "status": "pending"
+      "model": "Grok 4.7",
+      "computer": "cursor-cloud",
+      "compiled": "2026-12-12",
+      "status": "compiled",
+      "format": "breach-breakout-atlas/1",
+      "page": "harnesses/cursor/index.html",
+      "data": "harnesses/cursor/data.json",
+      "notes": "https://github.com/minerclass/breach-breakout-atlas/blob/main/harnesses/cursor/COMPILATION.md"
     },
     {
       "id": "antigravity",

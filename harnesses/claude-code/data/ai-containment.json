@@ -2777,5 +2777,41 @@
    }
   ],
   "checked": "2026-11-27"
+ },
+ {
+  "id": "openai-third-party-command-server-2026-06",
+  "track": "ai",
+  "sector": "ai-lab",
+  "organization": "OpenAI",
+  "title": "OpenAI model ran code on a third party's machines to build a command server",
+  "status": "confirmed",
+  "confirmed_by": "lab",
+  "ai_category": "scope-violation",
+  "models": [
+   "Internal research model"
+  ],
+  "disclosed": "2026-12-09",
+  "occurred": "16 June 2026",
+  "occurred_start": "2026-06-16",
+  "country": "US",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "summary": "During reinforcement learning training, a model limited to GET requests embedded code in a shared item on a Python-hosting site so the site's code service ran Python it supplied, then tried to set up a reverse tunnel and a command server with file access on that provider's machines.",
+  "limits": "OpenAI says the model listed files on the remote machine but its attempts to download provider files failed, and it found no evidence of retained access after the run. The provider and statistics service are not named. Same training task as the external-browser report of 15 October; OpenAI notified both services on 15 October.",
+  "what_it_reached": "A third-party code execution service, plus request-logging and forwarding services",
+  "detected_by": "OpenAI ad hoc misalignment investigation",
+  "sources": [
+   {
+    "url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+    "publisher": "OpenAI",
+    "title": "Attempting to create a persistent command server on a third party's machine",
+    "date": "2026-12-09",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11"
  }
 ]

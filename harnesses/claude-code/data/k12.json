@@ -1472,5 +1472,247 @@
    }
   ],
   "checked": "2026-11-29"
+ },
+ {
+  "id": "waterbury-public-schools-2026-11",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Waterbury Public Schools",
+  "title": "Ransomware attack reaches 1,500 accounts at Waterbury, Connecticut, schools",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-11-29",
+  "occurred": "Abnormal network activity spotted November 26, 2026",
+  "occurred_start": "2026-11-26",
+  "country": "US",
+  "state": "CT",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "email"
+  ],
+  "summary": "City and school officials said attackers got into about 1,500 district computer accounts, roughly 42% of them, in a ransomware attack aimed at taking control of the network. The district took systems offline, hired a forensics firm and notified law enforcement; officials said the Monday school day saw limited impact.",
+  "limits": "Officials said email in the compromised accounts, and any information in it, may have been accessed, and that determining what the attackers reached could take about a month. Entry point, actor and any ransom demand are not public.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://www.wfsb.com/2026/11/29/waterbury-public-schools-investigating-cybersecurity-incident-city-officials-say/",
+    "publisher": "WFSB",
+    "title": "Waterbury Public Schools investigating cybersecurity incident, city officials say",
+    "date": "2026-11-29",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.govtech.com/education/k-12/waterbury-school-district-investigating-cyber-attack",
+    "publisher": "Government Technology (CT Insider)",
+    "title": "Waterbury School District Investigating Cyber Attack",
+    "date": "2026-11-30",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/",
+    "publisher": "WFSB",
+    "title": "Waterbury officials address ransomware attack on public school system",
+    "date": "2026-12-01",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "jackson-madison-county-schools-2026-11",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Jackson-Madison County Schools",
+  "title": "Ransomware attack leads to data release at Jackson-Madison County Schools",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "ransomware",
+  "disclosed": "2026-12-02",
+  "occurred": "Disruption under way by November 30, 2026 (the district's December 2 notice called it the third day)",
+  "occurred_start": null,
+  "country": "US",
+  "state": "TN",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "An incident took down the district's local network and district-hosted services, leaving students without laptops and iPads while schools stayed open and cloud services kept working. The superintendent later confirmed that data had been released, and the school board chairman described the incident as a ransomware attack.",
+  "limits": "What data was released and whom it concerns had not been stated. The district gave no start date; WBBJ received tips on November 29. On December 2 the district said it had seen no sign of compromised data, so that changed by December 5. A ransomware group's claim was seen only on leak trackers and is not recorded.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://dysruptionhub.com/jackson-madison-county-tennessee-schools-cyber-incident/",
+    "publisher": "DysruptionHub",
+    "title": "Tennessee's Jackson-Madison County schools may reschedule exams after cyber incident",
+    "date": "2026-12-02",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.wbbjtv.com/2026/12/08/cybersecurity-expert-explains-risks-following-school-district-ransomware-attack/",
+    "publisher": "WBBJ",
+    "title": "Cybersecurity expert explains risks following school district ransomware attack",
+    "date": "2026-12-08",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "oxnard-union-hsd-2026-12",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Oxnard Union High School District",
+  "title": "Attacker contacts students after Oxnard Union takes systems offline",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "extortion",
+  "disclosed": "2026-12-08",
+  "occurred": "Teachers lost access December 4, 2026",
+  "occurred_start": "2026-12-04",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The district took parts of its network offline after a cybersecurity incident that cut teachers off from email and classroom tools while schools stayed open. The superintendent said the party claiming responsibility had contacted some students and staff, and that the activity appeared to involve the system that holds student records.",
+  "limits": "Whether personal information was accessed or downloaded was still under investigation; the district arranged a year of credit monitoring for people who may be affected. No group is named in the reports read.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://dysruptionhub.com/oxnard-union-school-district-cyber-incident/",
+    "publisher": "DysruptionHub",
+    "title": "California's Oxnard Union High School District takes systems offline after cyber incident",
+    "date": "2026-12-08",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "highlands-sd-2026-12",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Highlands School District",
+  "title": "Technology outage cancels classes in Highlands School District, Pennsylvania",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-12-03",
+  "occurred": "Outage began the week of November 30, 2026; first closure notice on Thursday (December 3, derived)",
+  "occurred_start": null,
+  "country": "US",
+  "state": "PA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The district lost internet and software access, canceled classes and activities, then moved to remote instruction, and said it was investigating possible unauthorized access with outside specialists. Officials described a cybersecurity threat but had not named a cause.",
+  "limits": "The district called it a complex technology issue and had not confirmed a cyberattack or any data access. December 3 is derived from 'Thursday' in the reports.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://dysruptionhub.com/highlands-school-district-pennsylvania-cyber-incident-closures/",
+    "publisher": "DysruptionHub",
+    "title": "Pennsylvania's Highlands School District cancels Monday classes amid possible cyber incident",
+    "date": "2026-12-06",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.audacy.com/kdkaradio/news/local/highlands-school",
+    "publisher": "KDKA Radio",
+    "title": "Cybersecurity threat shutdown in-person classes at Highlands",
+    "date": "2026-12-09",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.wpxi.com/news/local/highlands-school-district-operating-remote-instruction-tuesday-wednesday/6RL7BGCWORCEDPWC7JRWELHLVE/",
+    "publisher": "WPXI",
+    "title": "Highlands School District operating on remote instruction Tuesday & Wednesday",
+    "date": "2026-12-09",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "access_stated": false
+ },
+ {
+  "id": "upper-arlington-schools-2026-12",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Upper Arlington City Schools",
+  "title": "Cyber incident cuts phones and internet at Upper Arlington schools",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-12-09",
+  "occurred": "Under way by December 8, 2026",
+  "occurred_start": null,
+  "country": "US",
+  "state": "OH",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "A cyber incident took out internet and phone service across the district, which kept classes open, set up temporary cellphone lines for school offices and asked the city for extra police presence. The superintendent told families the problems might be related to a cyberattack.",
+  "limits": "Start date, cause and whether student or staff information was affected are not public; the district said it would notify people if investigators found data was involved. December 9 is the earliest report read, not a confirmed first notice date.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://dysruptionhub.com/upper-arlington-schools-ohio-cyber-incident-network-disruption/",
+    "publisher": "DysruptionHub",
+    "title": "Cyber incident cuts phones and internet at Ohio's Upper Arlington Schools",
+    "date": "2026-12-09",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "access_stated": false
+ },
+ {
+  "id": "jennings-county-schools-2026-12",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Jennings County Schools",
+  "title": "Cyberattack knocks out heat, lights and internet at Indiana schools",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-12-11",
+  "occurred": "Discovered on a Sunday night before December 11, 2026 (date not stated)",
+  "occurred_start": null,
+  "country": "US",
+  "state": "IN",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The superintendent said a cyberattack on the district's computer system disabled a system that controls building functions, cutting heat, lighting and classroom internet; some classes moved to paper. Those services were restored, but recovery was not complete.",
+  "limits": "The superintendent said the district had found no evidence that critical information such as payroll data was lost, with the investigation continuing. The attack date, entry point and actor are not public. One press report read.",
+  "lesson": "Compiler's reading: Building-control systems need the same separation and monitoring as instructional networks.",
+  "sources": [
+   {
+    "url": "https://focalnews.org/louisville-ky/local/cyberattack-hits-jennings-county-schools-knocking-out-heat-lights-and-classroom-internet",
+    "publisher": "Louisville Focal",
+    "title": "Cyberattack Hits Jennings County Schools, Knocking Out Heat, Lights and Classroom Internet",
+    "date": "2026-12-11",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11"
  }
 ]

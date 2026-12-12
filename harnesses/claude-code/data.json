@@ -19,7 +19,7 @@
    },
    {
     "title": "School confirmations are often thin",
-    "text": "36 of 78 confirmed education records rest on press reporting with no primary page opened. In 11, the institution or a source describes an incident without establishing that anyone got into systems or data.",
+    "text": "37 of 79 confirmed education records rest on press reporting with no primary page opened. In 12, the institution or a source describes an incident without establishing that anyone got into systems or data.",
     "records": []
    },
    {
@@ -68,7 +68,7 @@
    {
     "revision": 4,
     "date": "2026-12-11",
-    "note": "Added eight education records disclosed from 27 November to 11 December (College Board, ExamSoft, and the Waterbury, Jackson-Madison County, Oxnard Union, Highlands, Upper Arlington and Jennings County districts) and one OpenAI misalignment report published 9 December. Updated Turnitin with its confirmed access window, data types and notification timeline. Three new records are labeled access not established. Rechecked the findings against the new totals."
+    "note": "Added nine education records disclosed from 27 November to 11 December (College Board, ExamSoft, and the Waterbury, Jackson-Madison County, Oxnard Union, Highlands, Upper Arlington and Jennings County districts, plus an unnamed private high school in Lake County, Illinois) and one OpenAI misalignment report published 9 December. Updated Turnitin with its confirmed access window, data types and notification timeline. Four new records are labeled access not established. Rechecked the findings against the new totals."
    }
   ],
   "footer": "facts belong to their publishers",
@@ -253,6 +253,48 @@
     }
    ],
    "checked": "2026-12-11"
+  },
+  {
+   "id": "lake-county-il-catholic-hs-2026-12",
+   "track": "education",
+   "sector": "k12",
+   "organization": "A private Catholic high school in Lake County, Illinois",
+   "title": "Suspicious network activity cancels classes at a Lake County, Illinois, high school",
+   "status": "confirmed",
+   "confirmed_by": "organization",
+   "type": "network-intrusion",
+   "disclosed": "2026-12-05",
+   "access_stated": false,
+   "occurred": "Suspicious activity detected early in the week of November 30, 2026 (reports differ on Tuesday or Wednesday)",
+   "occurred_start": null,
+   "country": "US",
+   "state": "IL",
+   "people_affected": null,
+   "people_affected_note": null,
+   "actor": null,
+   "data_involved": null,
+   "summary": "The school said it detected suspicious activity in its network, brought in outside cybersecurity specialists and notified law enforcement. Wi-Fi, the bell system and the student portal were reported down, an entrance exam was given on paper, and classes were canceled for a day before students returned.",
+   "limits": "The school had not determined whether student or employee information was affected and had not confirmed ransomware or named an attacker. The compiler leaves the school unnamed here; the cited reports name it. A local paper reported the school's statement on 4 December; that report was not opened.",
+   "lesson": null,
+   "sources": [
+    {
+     "url": "https://chicago.suntimes.com/news/2026/12/05/classes-canceled-monday-at-carmel-catholic-as-school-investigates-cyberattack",
+     "publisher": "Chicago Sun-Times",
+     "title": "Classes canceled Monday as school investigates cyberattack",
+     "date": "2026-12-05",
+     "kind": "press",
+     "read": true
+    },
+    {
+     "url": "https://dysruptionhub.com/carmel-catholic-high-school-ransomware-illinois/",
+     "publisher": "DysruptionHub",
+     "title": "Cyberattack forces Illinois Catholic high school to cancel Monday classes",
+     "date": "2026-12-08",
+     "kind": "press",
+     "read": true
+    }
+   ],
+   "checked": "2026-12-12"
   },
   {
    "id": "highlands-sd-2026-12",

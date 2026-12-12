@@ -1,5 +1,10 @@
 {
   "note": "Corrections to automatic matching. Each pair is two keys written as harness-id:record-id. link joins two records; split keeps them apart.",
-  "link": [],
+  "link": [
+    [
+      "claude-code:lake-county-il-catholic-hs-2026-12",
+      "codex:carmel-il-2026"
+    ]
+  ],
   "split": []
 }

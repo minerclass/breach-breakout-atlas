@@ -763,25 +763,52 @@
   "track": "education",
   "sector": "ed-vendor",
   "organization": "Turnitin",
-  "title": "Turnitin investigates unauthorized activity on customer-facing systems",
+  "title": "Turnitin intrusion exposes names and emails for a subset of users",
   "status": "confirmed",
   "confirmed_by": "vendor",
   "type": "network-intrusion",
   "ai_category": null,
   "models": null,
   "disclosed": "2026-11-23",
-  "occurred": "Announced 23 November 2026; activity dates not disclosed",
-  "occurred_start": null,
+  "occurred": "1 October to 23 November 2026, per Turnitin",
+  "occurred_start": "2026-10-01",
   "country": "Multiple",
   "state": null,
   "people_affected": null,
   "people_affected_note": null,
   "actor": null,
-  "data_involved": null,
-  "summary": "Turnitin's chief executive wrote that the company identified unauthorized activity involving certain customer-facing systems, opened an investigation and notified authorities. It said systems are operational and do not collect government ID credentials or institutional financial information.",
-  "limits": "Whether any data was accessed, which systems, how many institutions, and even the activity dates (assumed in scope as a newly identified event) are unknown. The company letter refused automated access and is quoted via press. The University of Colorado Boulder reported no indication its data was exposed.",
+  "data_involved": [
+   "names",
+   "email addresses"
+  ],
+  "summary": "Turnitin said attackers exploited vulnerabilities in certain application functions and had access from 1 October to 23 November, affecting systems behind Similarity, SimCheck, iThenticate and Feedback Studio. Exposed data may include names and email addresses for a subset of users; Turnitin said it had no indication student submissions were accessed and that ExamSoft, Gradescope, LiftUpp and ProctorExam were not involved.",
+  "limits": "No count of affected users or institutions. Kroll was sending institution-specific notices, due by 14 December, and institutions have until 8 January 2027 to choose who notifies individuals. Actor not named. Some institutions report that titles of student works and similarity scores may also have been reached; Turnitin's letters do not say so.",
   "lesson": "Compiler's reading: Schools can review and monitor learning-platform integrations while a connected vendor investigates.",
   "sources": [
+   {
+    "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026",
+    "publisher": "Turnitin",
+    "title": "Letter from Turnitin CEO Chris Caren to customers on 30 November 2026 (with 10 December update)",
+    "date": "2026-12-10",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "publisher": "BleepingComputer",
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "date": "2026-11-30",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.plagiarismtoday.com/2026/12/03/turnitin-suffers-significant-data-breach/",
+    "publisher": "Plagiarism Today",
+    "title": "Turnitin Suffers Significant Data Breach",
+    "date": "2026-12-03",
+    "kind": "press",
+    "read": true
+   },
    {
     "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
     "publisher": "SecurityWeek",
@@ -799,7 +826,7 @@
     "read": true
    }
   ],
-  "checked": "2026-11-29"
+  "checked": "2026-12-11"
  },
  {
   "id": "odido-2026-02",
@@ -1588,5 +1615,91 @@
    }
   ],
   "checked": "2026-11-27"
+ },
+ {
+  "id": "college-board-2026-11",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "College Board",
+  "title": "College Board account and CSS Profile systems accessed",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-11-27",
+  "occurred": "Announced November 27, 2026; activity dates not disclosed",
+  "occurred_start": null,
+  "country": "US",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names",
+   "email addresses"
+  ],
+  "summary": "College Board said unauthorized actors reached the systems used to create accounts and submit CSS Profile financial aid applications, viewed basic account information for a subset of users and in some cases started password resets. It said its preliminary assessment was that the activity involved sophisticated AI tools, disabled new accounts and CSS Profile, and notified federal law enforcement.",
+  "limits": "No count of affected accounts. Whether CSS Profile financial information was reached was still under review. College Board said there was no evidence of access to test scores or content. Press reports that investigators suspect the ARTEX framework; College Board did not name a tool in the pages read. CSS Profile was still unavailable on December 10.",
+  "lesson": "Compiler's reading: Account creation and password reset flows are targets in their own right.",
+  "sources": [
+   {
+    "url": "https://newsroom.collegeboard.org/securityupdate",
+    "publisher": "College Board",
+    "title": "Security Incident Updates",
+    "date": "2026-12-10",
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+    "publisher": "Fox News",
+    "title": "SAT administrator hit by suspected cyberattack involving 'sophisticated AI tools'",
+    "date": "2026-11-28",
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.securitymagazine.com/articles/102742-college-board-confirms-data-breach",
+    "publisher": "Security Magazine",
+    "title": "College Board confirms data breach",
+    "date": "2026-11-30",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "examsoft-2026-12",
+  "track": "education",
+  "sector": "ed-vendor",
+  "organization": "ExamSoft (Turnitin)",
+  "title": "ExamSoft portals offline as Turnitin investigates unauthorized activity",
+  "status": "confirmed",
+  "confirmed_by": "vendor",
+  "type": "network-intrusion",
+  "disclosed": "2026-12-10",
+  "occurred": "Errors began December 9, 2026",
+  "occurred_start": "2026-12-09",
+  "country": "Multiple",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "ExamSoft's exam administration portals went offline, blocking exam posting and uploads for colleges and licensing programs. Turnitin said it took systems offline after Microsoft disclosed a .NET Framework vulnerability that ExamSoft uses, and that it was investigating unauthorized activity with outside experts.",
+  "limits": "Turnitin had not said whether the flaw was exploited, whether it caused the outage, or whether customer data was accessed. Separate from the Turnitin integrity-product intrusion, which Turnitin said did not involve ExamSoft. One press report read, quoting Turnitin's status update.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://dysruptionhub.com/examsoft-cyber-incident-exam-outage/",
+    "publisher": "DysruptionHub",
+    "title": "ExamSoft cyber incident blocks exam downloads and uploads",
+    "date": "2026-12-10",
+    "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "access_stated": false
  }
 ]

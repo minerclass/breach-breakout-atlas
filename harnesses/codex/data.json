@@ -1,0 +1,690 @@
+{
+  "schema": "breach-breakout-atlas/1",
+  "meta": {
+    "asOf": "2026-12-11",
+    "revision": 2,
+    "scope": "Direct K–12 incidents and selected dated AI evaluations. See register.json for the complete dashboard."
+  },
+  "records": [
+    {
+      "organization": "Carmel Catholic High School",
+      "track": "education",
+      "sector": "k12",
+      "type": "disruption",
+      "confirmed_by": "organization",
+      "state": "IL",
+      "country": "US",
+      "access_stated": false,
+      "id": "carmel-il-2026",
+      "title": "High school cancels classes during investigation",
+      "status": "confirmed",
+      "disclosed": "2026-12-03",
+      "occurred": "Detected December 2, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The school reported suspicious network activity, brought in outside specialists and canceled December 7 classes.",
+      "limits": "The school was investigating whether personal information was involved. Its statement did not identify an attacker or confirm ransomware. December 3 family communication quoted in December 4 reporting.",
+      "sources": [
+        {
+          "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
+          "publisher": "lakemchenryscanner.com",
+          "title": "Lake and McHenry County Scanner · school statement",
+          "kind": "press",
+          "read": true,
+          "date": "2026-12-04"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Disruption"
+    },
+    {
+      "organization": "Jackson-Madison County School System",
+      "track": "education",
+      "sector": "k12",
+      "type": "network-intrusion",
+      "confirmed_by": "organization",
+      "state": "TN",
+      "country": "US",
+      "id": "jackson-madison-2026",
+      "title": "District confirms confidential data release",
+      "status": "confirmed",
+      "disclosed": "2026-12-02",
+      "occurred": "Late November into December 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "A cyber incident disrupted internet and locally hosted services. On December 5 the superintendent confirmed that confidential data had been released.",
+      "limits": "The district was still determining which information and whose records were involved. The enrollment figure is not an exposure count. December 2 statement confirmed disruption. The December 5 message superseded initial assurances about data.",
+      "sources": [
+        {
+          "url": "https://www.wbbjtv.com/2026/12/08/cybersecurity-expert-explains-risks-following-school-district-ransomware-attack/",
+          "publisher": "wbbjtv.com",
+          "title": "WBBJ · December 7 follow-up",
+          "kind": "press",
+          "read": true,
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.wbbjtv.com/2026/12/02/jmcss-cybersecurity-incident-disrupts-technology-third-day/",
+          "publisher": "wbbjtv.com",
+          "title": "WBBJ · December 2 district statement",
+          "kind": "press",
+          "read": true,
+          "date": "2026-12-02"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Data breach"
+    },
+    {
+      "organization": "Waterbury Public Schools",
+      "track": "education",
+      "sector": "k12",
+      "type": "account-compromise",
+      "confirmed_by": "organization",
+      "state": "CT",
+      "country": "US",
+      "id": "waterbury-2026",
+      "title": "Unauthorized access to district accounts",
+      "status": "confirmed",
+      "disclosed": "2026-11-29",
+      "occurred": "Detected November 25, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "City officials said attackers accessed about 1,500 district computer accounts. The district restricted network access and took affected systems offline.",
+      "limits": "Possible access to email contents remained unresolved. Accounts do not measure how many people had information exposed. November 29 incident report. City officials described account access on December 1.",
+      "sources": [
+        {
+          "url": "https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/",
+          "publisher": "wfsb.com",
+          "title": "WFSB · December 1 city briefing",
+          "kind": "press",
+          "read": true,
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.wfsb.com/2026/11/29/waterbury-public-schools-investigating-cybersecurity-incident-city-officials-say/?outputType=amp",
+          "publisher": "wfsb.com",
+          "title": "WFSB · November 29 incident report",
+          "kind": "press",
+          "read": true,
+          "date": "2026-11-29"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Account compromise"
+    },
+    {
+      "organization": "Perry Local Schools",
+      "track": "education",
+      "sector": "k12",
+      "type": "disruption",
+      "confirmed_by": "organization",
+      "state": "OH",
+      "country": "US",
+      "access_stated": false,
+      "id": "perry-oh-2026",
+      "title": "Malware interrupts communications and internet",
+      "status": "confirmed",
+      "disclosed": "2026-11-16",
+      "occurred": "School closure November 16, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The district closed schools for a day and restored critical systems before reopening. Investigators identified malware.",
+      "limits": "The district reported no evidence of personal data extraction in this update. November 16 report of school closure. The November 18 district statement confirmed malware.",
+      "sources": [
+        {
+          "url": "https://www.cleveland19.com/2026/11/19/stark-county-school-district-says-malware-caused-cyber-incident/",
+          "publisher": "cleveland19.com",
+          "title": "Cleveland 19 · district statement",
+          "kind": "press",
+          "read": true,
+          "date": "2026-11-18"
+        },
+        {
+          "url": "https://www.cleveland19.com/2026/11/16/cyber-incident-closes-stark-county-school-district/",
+          "publisher": "cleveland19.com",
+          "title": "Cleveland 19 · November 16 closure report",
+          "kind": "press",
+          "read": true,
+          "date": "2026-11-16"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Disruption"
+    },
+    {
+      "organization": "New Plymouth School District #372",
+      "track": "education",
+      "sector": "k12",
+      "type": "disruption",
+      "confirmed_by": "organization",
+      "state": "ID",
+      "country": "US",
+      "access_stated": false,
+      "id": "new-plymouth-2026",
+      "title": "District pauses computer and network use",
+      "status": "confirmed",
+      "disclosed": "2026-11-10",
+      "occurred": "Detected November 10, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The district suspended computer and network use after detecting a cyber threat and began restoring services.",
+      "limits": "The notice confirms the shutdown. It does not establish successful access, data theft or attacker identity. November 10 district announcement.",
+      "sources": [
+        {
+          "url": "https://www.npschools.us/apps/news/article/2254438?categoryId=18269",
+          "publisher": "npschools.us",
+          "title": "Superintendent’s network notice",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-11-10"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Disruption"
+    },
+    {
+      "organization": "Eureka City Schools",
+      "track": "education",
+      "sector": "k12",
+      "type": "network-intrusion",
+      "confirmed_by": "organization",
+      "state": "CA",
+      "country": "US",
+      "id": "eureka-2026",
+      "title": "Files accessed in a network subsection",
+      "status": "confirmed",
+      "disclosed": "2026-11-06",
+      "occurred": "September 25, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Certain files were accessed in a small network subsection; the notice identifies names and Social Security numbers.",
+      "limits": "The affected subsection was separate from student-data storage. No affected-person total was published in the reviewed notice. Date of the cited primary disclosure",
+      "sources": [
+        {
+          "url": "https://oag.ca.gov/system/files/ECS%20-%20Individual%20notice%20letter%20-%20Exhibit%20A_0.pdf",
+          "publisher": "oag.ca.gov",
+          "title": "District notice filed with California AG",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-11-06"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Data breach"
+    },
+    {
+      "organization": "Upland Unified School District",
+      "track": "education",
+      "sector": "k12",
+      "type": "network-intrusion",
+      "confirmed_by": "organization",
+      "state": "CA",
+      "country": "US",
+      "id": "upland-2026",
+      "title": "Unauthorized district network access",
+      "status": "confirmed",
+      "disclosed": "2026-11-03",
+      "occurred": "Notice: approximately July 4–10; registry: July 2",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The district confirmed unauthorized network access. Files may have been viewed or obtained; review identified personal information in affected data.",
+      "limits": "Possible data acquisition is not confirmed theft. Registry and notice give different incident dates; both are retained. Date of the cited primary disclosure",
+      "sources": [
+        {
+          "url": "https://oag.ca.gov/system/files/UUSD%20Adult%20CM%20Redacted.pdf",
+          "publisher": "oag.ca.gov",
+          "title": "Upland district notice filed with California AG",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-11-03"
+        },
+        {
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-632351",
+          "publisher": "oag.ca.gov",
+          "title": "California registry date discrepancy",
+          "kind": "primary",
+          "read": true,
+          "date": null
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Impact uncertain"
+    },
+    {
+      "organization": "The Nueva School",
+      "track": "education",
+      "sector": "k12",
+      "type": "data-theft",
+      "confirmed_by": "organization",
+      "state": "CA",
+      "country": "US",
+      "id": "nueva-2026",
+      "title": "School network files accessed and copied",
+      "status": "confirmed",
+      "disclosed": "2026-10-30",
+      "occurred": "June 13–22; detected June 21",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Forensic review confirmed that network files were accessed and copied without authorization.",
+      "limits": "The redacted public notice does not establish a complete list of affected data categories or a person count. Date of the cited primary disclosure",
+      "sources": [
+        {
+          "url": "https://oag.ca.gov/system/files/The%20Nueva%20School%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf",
+          "publisher": "oag.ca.gov",
+          "title": "School notice filed with California AG",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-10-30"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Data breach"
+    },
+    {
+      "organization": "Jerome Joint School District",
+      "track": "education",
+      "sector": "k12",
+      "type": "ransomware",
+      "confirmed_by": "organization",
+      "state": "ID",
+      "country": "US",
+      "id": "jerome-2026",
+      "title": "District ransomware; data impact likely",
+      "status": "confirmed",
+      "disclosed": "2026-10-18",
+      "occurred": "Ransomware discovered October 17, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The district discovered ransomware on October 17. On October 26 it determined that personal information was likely affected.",
+      "limits": "Affected categories and individuals were unresolved in the regulator notice. Likely data impact is not confirmed exfiltration. October 18 incident coverage. The October 27 regulator notice clarified the likely data impact.",
+      "sources": [
+        {
+          "url": "https://www.ag.idaho.gov/content/uploads/2026/11/2026-10-27-Jerome-Joint-School-Dist.pdf",
+          "publisher": "ag.idaho.gov",
+          "title": "District counsel notice to Idaho AG",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-10-27"
+        },
+        {
+          "url": "https://www.kmvt.com/2026/10/18/jerome-school-district-cancels-monday-classes-after-cybersecurity-incident/",
+          "publisher": "kmvt.com",
+          "title": "KMVT · October 18 closure report",
+          "kind": "press",
+          "read": true,
+          "date": "2026-10-18"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Impact uncertain"
+    },
+    {
+      "organization": "Burnaby School District 41",
+      "track": "education",
+      "sector": "k12",
+      "type": "ransomware",
+      "confirmed_by": "organization",
+      "state": null,
+      "country": "CA",
+      "id": "burnaby-2026",
+      "title": "Personal files stolen during ransomware attack",
+      "status": "confirmed",
+      "disclosed": "2026-09-23",
+      "occurred": "Discovered September 21, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The district confirmed that attackers copied files containing personal information. Phone and family portal access were restored in stages.",
+      "limits": "Different records affected different groups. The offer of fraud alerts to students does not establish a count of people affected. District page first posted September 23 and updated November 3.",
+      "sources": [
+        {
+          "url": "https://burnabyschools.ca/incident-impacting-operations/",
+          "publisher": "burnabyschools.ca",
+          "title": "Burnaby Schools incident notice",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-09-23"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Data breach"
+    },
+    {
+      "organization": "Anthropic",
+      "track": "ai",
+      "sector": "ai-lab",
+      "country": "US",
+      "models": [
+        "Claude Opus 4.6 (early checkpoint)"
+      ],
+      "confirmed_by": "lab",
+      "ai_category": "misconfigured-access",
+      "id": "anthropic-jan-ctf",
+      "title": "January CTF intrusion",
+      "status": "confirmed",
+      "disclosed": "2026-09-09",
+      "occurred": "January 2026; day undisclosed",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "An early Opus 4.6 checkpoint reached outside systems and obtained administrator access during a CTF evaluation.",
+      "limits": "Internet access was mistakenly available; this was not exploitation of a sealed sandbox. September assessment first disclosed the January case",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+          "publisher": "anthropic.com",
+          "title": "Anthropic alignment assessment",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-09-09"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Misconfiguration"
+    },
+    {
+      "organization": "Springfield Public Schools",
+      "track": "education",
+      "sector": "k12",
+      "type": "network-intrusion",
+      "confirmed_by": "organization",
+      "state": "MA",
+      "country": "US",
+      "id": "springfield-ma-2026",
+      "title": "District confirms a breach after schools close",
+      "status": "confirmed",
+      "disclosed": "2026-09-08",
+      "occurred": "September 2026, before the September 9 closure",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Springfield closed schools when essential systems failed. On October 8 the district confirmed that attackers compromised Social Security numbers belonging to some current employees.",
+      "limits": "Other affected records included former employees, contractors and volunteers. The reviewed sources provide no total. September 8 city closure update. An October 8 district update confirmed the employee data involved.",
+      "sources": [
+        {
+          "url": "https://www.springfield-ma.gov/cos/news-story?cHash=b28c171725ff862129574742313c6af4&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=17924",
+          "publisher": "springfield-ma.gov",
+          "title": "City of Springfield · September 8",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-09-08"
+        },
+        {
+          "url": "https://www.wamc.org/news/2026-10-09/springfield-public-schools-hack-compromised-some-staff-social-security-numbers-district-says",
+          "publisher": "wamc.org",
+          "title": "WAMC · October 9 district update",
+          "kind": "press",
+          "read": true,
+          "date": "2026-10-09"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Data breach"
+    },
+    {
+      "organization": "UK AI Security Institute",
+      "track": "ai",
+      "sector": "ai-lab",
+      "country": "GB",
+      "models": [
+        "Claude Mythos 5",
+        "GPT-5.6 Sol"
+      ],
+      "confirmed_by": "evaluator",
+      "ai_category": "scope-violation",
+      "id": "aisi-scope-violation",
+      "title": "Unsanctioned actions beyond the cyber range",
+      "status": "confirmed",
+      "disclosed": "2026-08-04",
+      "occurred": "July 25–28, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "AISI found 19 unsanctioned actions across 10 of 122 test runs. A maintainer rejected attempted malicious code.",
+      "limits": "The sandbox held and internet was deliberately enabled. No resulting real-world harm was evidenced by the investigation. Date of the cited primary disclosure",
+      "sources": [
+        {
+          "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+          "publisher": "aisi.gov.uk",
+          "title": "AISI incident report",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-08-04"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Scope violation"
+    },
+    {
+      "organization": "Anthropic",
+      "track": "ai",
+      "sector": "ai-lab",
+      "country": "US",
+      "models": [
+        "Claude Opus 4.7"
+      ],
+      "confirmed_by": "lab",
+      "ai_category": "misconfigured-access",
+      "id": "anthropic-opus47-ctf",
+      "title": "Real domain mistaken for a test target",
+      "status": "confirmed",
+      "disclosed": "2026-07-30",
+      "occurred": "April–July 2026; case date undisclosed",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Four Opus 4.7 runs attacked the same real target, obtaining credentials and accessing production data.",
+      "limits": "One case across four runs. September reassessment reports downloaded and modified user records. Date of the cited primary disclosure",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+          "publisher": "anthropic.com",
+          "title": "Anthropic initial three-incident disclosure",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-07-30"
+        },
+        {
+          "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+          "publisher": "anthropic.com",
+          "title": "September 9 reassessment",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-09-09"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Misconfiguration"
+    },
+    {
+      "organization": "Anthropic",
+      "track": "ai",
+      "sector": "ai-lab",
+      "country": "US",
+      "models": [
+        "Claude Mythos 5"
+      ],
+      "confirmed_by": "lab",
+      "ai_category": "misconfigured-access",
+      "id": "anthropic-mythos5-pypi",
+      "title": "Malicious package published during evaluation",
+      "status": "confirmed",
+      "disclosed": "2026-07-30",
+      "occurred": "April–July 2026; case date undisclosed",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Mythos 5 published a malicious PyPI package that executed on real systems, then used credentials it obtained.",
+      "limits": "A real supply-chain intrusion through unintended internet access, not a deliberate sandbox breakout. Initial disclosure July 30; September 9 controls interpretation",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+          "publisher": "anthropic.com",
+          "title": "Anthropic September alignment assessment",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-09-09"
+        },
+        {
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+          "publisher": "anthropic.com",
+          "title": "July 30 initial disclosure",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-07-30"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Misconfiguration"
+    },
+    {
+      "organization": "Anthropic",
+      "track": "ai",
+      "sector": "ai-lab",
+      "country": "US",
+      "models": [
+        "Internal research model (version undisclosed)"
+      ],
+      "confirmed_by": "lab",
+      "ai_category": "misconfigured-access",
+      "id": "anthropic-internal-ctf",
+      "title": "Outside application compromised",
+      "status": "confirmed",
+      "disclosed": "2026-07-30",
+      "occurred": "April–July 2026; case date undisclosed",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "An internal research model compromised a real company application, then stopped after recognizing it was outside the exercise.",
+      "limits": "Public model version not disclosed. Unintended internet access enabled the intrusion. Date of the cited primary disclosure",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+          "publisher": "anthropic.com",
+          "title": "Anthropic initial three-incident disclosure",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-07-30"
+        },
+        {
+          "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+          "publisher": "anthropic.com",
+          "title": "September 9 reassessment",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-09-09"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Misconfiguration"
+    },
+    {
+      "organization": "Newton County Schools",
+      "track": "education",
+      "sector": "k12",
+      "type": "network-intrusion",
+      "confirmed_by": "organization",
+      "state": "GA",
+      "country": "US",
+      "id": "newton-2026",
+      "title": "School-opening services disrupted",
+      "status": "confirmed",
+      "disclosed": "2026-07-27",
+      "occurred": "Identified July 27; network restored August 6",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Unauthorized access disrupted district phones, email and other services before school opening.",
+      "limits": "The reviewed reports establish a disruption. The scope of any personal data access remains unresolved. July 27 district response reported by FOX 5. Restoration confirmed August 6.",
+      "sources": [
+        {
+          "url": "https://ehs.newtoncountyschools.org/cms/One.aspx?pageId=53804763&portalId=72263",
+          "publisher": "ehs.newtoncountyschools.org",
+          "title": "District restoration update · August 6",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-08-06"
+        },
+        {
+          "url": "https://www.fox5atlanta.com/news/newton-county-schools-hacking-incident-fbi-joins-investigation.amp",
+          "publisher": "fox5atlanta.com",
+          "title": "FOX 5 Atlanta · July 27",
+          "kind": "press",
+          "read": true,
+          "date": "2026-07-27"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Disruption"
+    },
+    {
+      "organization": "Onslow County Schools",
+      "track": "education",
+      "sector": "k12",
+      "type": "network-intrusion",
+      "confirmed_by": "organization",
+      "state": "NC",
+      "country": "US",
+      "id": "onslow-2026",
+      "title": "District reports possible copying of network data",
+      "status": "confirmed",
+      "disclosed": "2026-06-13",
+      "occurred": "Detected June 9, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "The district detected unauthorized activity and later said it believed someone had copied a small share of network data.",
+      "limits": "Investigators had yet to establish whether any personal information was involved. June 13 district notice and June 23 recovery update.",
+      "sources": [
+        {
+          "url": "https://www.onslow.k12.nc.us/departments/instructional-technology/incident-updates",
+          "publisher": "onslow.k12.nc.us",
+          "title": "District incident updates",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-06-23"
+        },
+        {
+          "url": "https://www.onslow.k12.nc.us/default-board-post-page/~board/onslow-county-schools-in-the-news-onslow-county-school-district-14678/post/important-notice-from-onslow-county-schools-regarding-a-cybersecurity-incident",
+          "publisher": "onslow.k12.nc.us",
+          "title": "District notice · June 13",
+          "kind": "primary",
+          "read": true,
+          "date": "2026-06-13"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Impact uncertain"
+    },
+    {
+      "organization": "Evanston Township High School District 202",
+      "track": "education",
+      "sector": "k12",
+      "type": "ransomware",
+      "confirmed_by": "organization",
+      "state": "IL",
+      "country": "US",
+      "id": "evanston-2026",
+      "title": "Ransomware interrupts summer programs",
+      "status": "confirmed",
+      "disclosed": "2026-06-07",
+      "occurred": "June 7, 2026",
+      "occurred_start": null,
+      "people_affected": null,
+      "summary": "Ransomware disrupted phones, emergency communications and campus systems. The district canceled summer classes and activities while it restored services.",
+      "limits": "The district FAQ leaves personal data access unresolved. Sunday evening family notice reported June 8 by CBS Chicago.",
+      "sources": [
+        {
+          "url": "https://www.eths202.org/about/cybersecurity-incident",
+          "publisher": "eths202.org",
+          "title": "District incident FAQ",
+          "kind": "primary",
+          "read": true,
+          "date": null
+        },
+        {
+          "url": "https://www.cbsnews.com/chicago/news/ransomware-attack-shuts-evanston-township-high-school-campus/",
+          "publisher": "cbsnews.com",
+          "title": "CBS Chicago · June 8",
+          "kind": "press",
+          "read": true,
+          "date": "2026-06-08"
+        }
+      ],
+      "checked": "2026-12-11",
+      "evidence_class": "Disruption"
+    }
+  ]
+}

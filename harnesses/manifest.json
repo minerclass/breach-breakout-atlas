@@ -16,8 +16,14 @@
       "id": "codex",
       "name": "Codex",
       "computer": "mac",
-      "status": "pending",
-      "note": "Not yet published"
+      "status": "compiled",
+      "note": "Direct K–12 incidents and selected AI evaluations. Full dashboard includes education vendors, higher education and context.",
+      "model": "GPT-6",
+      "compiled": "2026-12-11",
+      "format": "breach-breakout-atlas/1",
+      "page": "harnesses/codex/index.html",
+      "data": "harnesses/codex/data.json",
+      "notes": "harnesses/codex/COMPILATION.md"
     },
     {
       "id": "cursor",

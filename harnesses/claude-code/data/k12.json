@@ -1724,10 +1724,10 @@
   "status": "confirmed",
   "confirmed_by": "organization",
   "type": "network-intrusion",
-  "disclosed": "2026-12-05",
+  "disclosed": "2026-12-03",
   "access_stated": false,
-  "occurred": "Suspicious activity detected early in the week of November 30, 2026 (reports differ on Tuesday or Wednesday)",
-  "occurred_start": null,
+  "occurred": "Suspicious activity detected December 2, 2026",
+  "occurred_start": "2026-12-02",
   "country": "US",
   "state": "IL",
   "people_affected": null,
@@ -1735,9 +1735,17 @@
   "actor": null,
   "data_involved": null,
   "summary": "The school said it detected suspicious activity in its network, brought in outside cybersecurity specialists and notified law enforcement. Wi-Fi, the bell system and the student portal were reported down, an entrance exam was given on paper, and classes were canceled for a day before students returned.",
-  "limits": "The school had not determined whether student or employee information was affected and had not confirmed ransomware or named an attacker. The compiler leaves the school unnamed here; the cited reports name it. A local paper reported the school's statement on 4 December; that report was not opened.",
+  "limits": "The school had not determined whether student or employee information was affected and had not confirmed ransomware or named an attacker. The compiler leaves the school unnamed here; the cited reports name it. The school's message to families went out on 3 December; the Sun-Times account says the activity was detected on a Tuesday, the school's message says Wednesday.",
   "lesson": null,
   "sources": [
+   {
+    "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
+    "publisher": "Lake and McHenry County Scanner",
+    "title": "School cancels classes as it investigates (quotes the school's 3 December message)",
+    "date": "2026-12-04",
+    "kind": "press",
+    "read": true
+   },
    {
     "url": "https://chicago.suntimes.com/news/2026/12/05/classes-canceled-monday-at-carmel-catholic-as-school-investigates-cyberattack",
     "publisher": "Chicago Sun-Times",
@@ -1752,6 +1760,116 @@
     "title": "Cyberattack forces Illinois Catholic high school to cancel Monday classes",
     "date": "2026-12-08",
     "kind": "press",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-12"
+ },
+ {
+  "id": "eureka-city-schools-2026-09",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Eureka City Schools",
+  "title": "Files with Social Security numbers accessed at Eureka City Schools",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "network-intrusion",
+  "disclosed": "2026-11-06",
+  "occurred": "September 25, 2026",
+  "occurred_start": "2026-09-25",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": [
+   "names",
+   "Social Security numbers"
+  ],
+  "summary": "The district's notice says unauthorized activity in a small part of its network, separate from where student data is stored, led to certain files being accessed on 25 September; a review finished on 20 October found names and Social Security numbers.",
+  "limits": "No count of affected people in the notice read. Actor and entry point are not stated.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/system/files/ECS%20-%20Individual%20notice%20letter%20-%20Exhibit%20A_0.pdf",
+    "publisher": "Eureka City Schools (filed with California Attorney General)",
+    "title": "Notice of data breach",
+    "date": "2026-11-06",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-12"
+ },
+ {
+  "id": "nueva-school-2026-06",
+  "track": "education",
+  "sector": "k12",
+  "organization": "The Nueva School",
+  "title": "Files copied from Nueva School network over nine days",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "disclosed": "2026-10-30",
+  "occurred": "June 13 to 22, 2026; suspicious activity noticed June 21",
+  "occurred_start": "2026-06-13",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "The school's notice says files in a limited part of its network were accessed and copied without authorization between 13 and 22 June; it secured the network, hired forensic specialists and found personal information in the files reviewed.",
+  "limits": "The public sample notice leaves the data types and resident count as unfilled placeholders, so neither is known. Actor not stated.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/system/files/The%20Nueva%20School%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf",
+    "publisher": "The Nueva School (filed with California Attorney General)",
+    "title": "Notice of data event",
+    "date": "2026-10-30",
+    "kind": "primary",
+    "read": true
+   }
+  ],
+  "checked": "2026-12-12"
+ },
+ {
+  "id": "upland-usd-2026-07",
+  "track": "education",
+  "sector": "k12",
+  "organization": "Upland Unified School District",
+  "title": "Upland Unified reports a data breach to California's attorney general",
+  "status": "confirmed",
+  "confirmed_by": "regulator",
+  "type": "network-intrusion",
+  "disclosed": "2026-11-03",
+  "occurred": "July 2, 2026, per the state breach registry",
+  "occurred_start": "2026-07-02",
+  "country": "US",
+  "state": "CA",
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "data_involved": null,
+  "summary": "California's breach registry lists a 2 July data breach at Upland Unified, with a district notice offering a year of credit monitoring to affected people.",
+  "limits": "The redacted notice opened here does not describe the incident, the data involved or a count; another compilation reports that the notice gives dates of about 4 to 10 July. 3 November is the registry page's publication date, not a stated filing date.",
+  "lesson": null,
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-632351",
+    "publisher": "California Attorney General",
+    "title": "Data breach report: Upland Unified School District",
+    "date": null,
+    "kind": "primary",
+    "read": true
+   },
+   {
+    "url": "https://oag.ca.gov/system/files/UUSD%20Adult%20CM%20Redacted.pdf",
+    "publisher": "Upland Unified School District (filed with California Attorney General)",
+    "title": "Notice to affected individuals",
+    "date": null,
+    "kind": "primary",
     "read": true
    }
   ],

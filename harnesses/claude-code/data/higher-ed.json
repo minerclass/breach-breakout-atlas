@@ -1609,5 +1609,91 @@
    }
   ],
   "checked": "2026-11-27"
+ },
+ {
+  "track": "education",
+  "sector": "higher-ed",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "state": null,
+  "people_affected": null,
+  "people_affected_note": null,
+  "actor": null,
+  "lesson": null,
+  "checked": "2026-12-12",
+  "id": "james-cook-university-2026-11",
+  "organization": "James Cook University",
+  "country": "Multiple",
+  "title": "James Cook University confirms access to student personal data",
+  "disclosed": "2026-12-10",
+  "occurred": "Detected 24 November 2026; start not stated",
+  "occurred_start": null,
+  "data_involved": [
+   "names",
+   "contact details",
+   "residential addresses",
+   "passport, NRIC and FIN numbers"
+  ],
+  "summary": "The university said it detected unauthorized activity in several systems in Australia and Singapore on 24 November, brought in CyberCX, and confirmed that personal data of some current and former students in certain Singapore systems was accessed. It notified Singapore's data protection, cyber and skills agencies and wrote to people identified as potentially affected on 10 December.",
+  "limits": "No count. The university says there is no evidence of a bulk download but treats it as a breach because it cannot be sure the data stayed in its control. Press reports that the campus described query patterns consistent with an AI agent; the notice read does not say so, so AI use is not recorded.",
+  "sources": [
+   {
+    "url": "https://www.jcu.edu.sg/personal-data-breach-notice",
+    "publisher": "James Cook University Singapore",
+    "title": "Personal Data Breach Notice",
+    "date": "2026-12-11",
+    "kind": "primary",
+    "read": true
+   }
+  ]
+ },
+ {
+  "track": "education",
+  "sector": "higher-ed",
+  "status": "confirmed",
+  "confirmed_by": "organization",
+  "type": "data-theft",
+  "state": null,
+  "people_affected": 44000,
+  "people_affected_note": "Stated by the institution's IT chief to TV 2 Fyn",
+  "actor": null,
+  "lesson": null,
+  "checked": "2026-12-12",
+  "id": "ucl-denmark-2026-03",
+  "organization": "UCL Erhvervsakademi og Professionshøjskole",
+  "country": "DK",
+  "title": "Danish university college says hackers reached 44,000 people's records",
+  "disclosed": "2026-11-11",
+  "occurred": "Access from March 2026 until discovered in November, per the institution's email",
+  "occurred_start": null,
+  "data_involved": [
+   "names",
+   "national identity (CPR) numbers",
+   "addresses",
+   "workplaces",
+   "email addresses",
+   "phone numbers"
+  ],
+  "summary": "UCL told affected people that a hacker had exploited a vulnerability to reach the database behind its continuing-education site and had access since March. Its IT chief said 44,000 current and former students and course participants were affected; UCL reported the breach to the Danish Data Protection Agency.",
+  "limits": "The exact start date in March is not stated. TV 2 Fyn's page shows no publication date; 11 November is DR's report date as recorded by the Cursor compilation, and DR's page could not be opened here. Not University College London.",
+  "sources": [
+   {
+    "url": "https://www.tv2fyn.dk/fyn/hackere-har-haft-adgang-til-cpr-numre-siden-marts-26754",
+    "publisher": "TV 2 Fyn",
+    "title": "44.000 ramt: Hackere har haft adgang til CPR-numre siden marts",
+    "date": null,
+    "kind": "press",
+    "read": true
+   },
+   {
+    "url": "https://www.dr.dk/nyheder/seneste/stor-uddannelsesinstitution-ramt-af-hackerangreb",
+    "publisher": "DR",
+    "title": "Stor uddannelsesinstitution ramt af hackerangreb",
+    "date": "2026-11-11",
+    "kind": "press",
+    "read": false
+   }
+  ]
  }
 ]
